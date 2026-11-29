@@ -10801,9 +10801,10 @@
     "storeUrl": "https://www.youtube.com/@bradsbrickpost",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-29T08:44:35.220Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-29T13:33:31.253Z"
   },
   {
     "id": "8f061c3d648b04437e10",
@@ -10816,8 +10817,9 @@
     "storeUrl": "https://www.youtube.com/@LolElekktro",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-29T08:44:35.467Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-29T13:33:31.253Z"
   }
 ]
