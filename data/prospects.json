@@ -10835,9 +10835,10 @@
     "storeUrl": "https://www.youtube.com/ooziie",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-29T17:48:43.178Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-29T21:49:56.917Z"
   },
   {
     "id": "b3139e5970a10e78c983",
@@ -10850,8 +10851,9 @@
     "storeUrl": "https://www.youtube.com/shorts/IE1IgN1Iofo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-29T17:48:43.532Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-29T21:49:56.918Z"
   }
 ]
