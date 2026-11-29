@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "d3f87ae7ce1e66cd5b11",
+    "email": "bbpconnection@gmail.com",
+    "audience": "creator",
+    "creatorName": "Brad's Brick Post",
+    "creatorUrl": "https://www.youtube.com/@bradsbrickpost",
+    "creatorType": "youtuber",
+    "storeName": "Brad's Brick Post",
+    "storeUrl": "https://www.youtube.com/@bradsbrickpost",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-29T08:44:35.220Z"
+  },
+  {
+    "id": "8f061c3d648b04437e10",
+    "email": "elekktro.business@gmail.com",
+    "audience": "creator",
+    "creatorName": "LolElekktro",
+    "creatorUrl": "https://www.youtube.com/@LolElekktro",
+    "creatorType": "youtuber",
+    "storeName": "LolElekktro",
+    "storeUrl": "https://www.youtube.com/@LolElekktro",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-29T08:44:35.467Z"
+  }
+]
