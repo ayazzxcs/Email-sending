@@ -10801,10 +10801,11 @@
     "storeUrl": "https://www.youtube.com/@bradsbrickpost",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-29T08:44:35.220Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-29T13:33:31.253Z"
+    "approvedAt": "2026-11-29T13:33:31.253Z",
+    "lastSentAt": "2026-11-29T17:52:06.565Z"
   },
   {
     "id": "8f061c3d648b04437e10",
@@ -10817,9 +10818,40 @@
     "storeUrl": "https://www.youtube.com/@LolElekktro",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-29T08:44:35.467Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-29T13:33:31.253Z"
+    "approvedAt": "2026-11-29T13:33:31.253Z",
+    "lastSentAt": "2026-11-29T17:52:52.157Z"
+  },
+  {
+    "id": "469234108e166992a009",
+    "email": "ooziiebusiness@gmail.com",
+    "creatorName": "ooziie",
+    "creatorUrl": "https://www.youtube.com/ooziie",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "ooziie",
+    "storeUrl": "https://www.youtube.com/ooziie",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-29T17:48:43.178Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "b3139e5970a10e78c983",
+    "email": "kngintlbuisness@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/IE1IgN1Iofo",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/IE1IgN1Iofo",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-29T17:48:43.532Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

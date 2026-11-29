@@ -5234,5 +5234,19 @@
     "status": "sent",
     "sentAt": "2026-11-29T09:29:09.569Z",
     "messageId": "<39da64d8-525b-7bae-46df-14125785e912@quvirl.com>"
+  },
+  {
+    "prospectId": "d3f87ae7ce1e66cd5b11",
+    "email": "bbpconnection@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-11-29T17:52:06.565Z",
+    "messageId": "<44aaa386-c64b-f5d1-e8e4-91ade6fabe85@quvirl.com>"
+  },
+  {
+    "prospectId": "8f061c3d648b04437e10",
+    "email": "elekktro.business@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-11-29T17:52:52.157Z",
+    "messageId": "<8644d3a7-390b-9b33-654c-21c2facdab9e@quvirl.com>"
   }
 ]

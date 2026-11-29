@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "469234108e166992a009",
+    "email": "ooziiebusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "ooziie",
+    "creatorUrl": "https://www.youtube.com/ooziie",
+    "creatorType": "youtuber",
+    "storeName": "ooziie",
+    "storeUrl": "https://www.youtube.com/ooziie",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-29T17:48:43.178Z"
+  },
+  {
+    "id": "b3139e5970a10e78c983",
+    "email": "kngintlbuisness@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/IE1IgN1Iofo",
+    "creatorType": "youtuber",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/IE1IgN1Iofo",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-29T17:48:43.532Z"
+  }
+]
