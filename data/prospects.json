@@ -10954,9 +10954,10 @@
     "storeUrl": "https://www.youtube.com/@Fanum",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.162Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.914Z"
   },
   {
     "id": "6e4d8fce9903897dccb5",
@@ -10969,9 +10970,10 @@
     "storeUrl": "https://www.instagram.com/zayd0lla",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.162Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.915Z"
   },
   {
     "id": "cd6b49c6632564211686",
@@ -10984,9 +10986,10 @@
     "storeUrl": "https://www.youtube.com/shorts/7CAis9zYVTQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.483Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.915Z"
   },
   {
     "id": "12c3bbdf38fdeee1fb5b",
@@ -10999,9 +11002,10 @@
     "storeUrl": "https://www.instagram.com/mck395",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.730Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.915Z"
   },
   {
     "id": "a0822e2e874f8281fe90",
@@ -11014,9 +11018,10 @@
     "storeUrl": "https://www.youtube.com/shorts/nzvBEen-kgY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.730Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.915Z"
   },
   {
     "id": "b1f7d97710c32c6da23f",
@@ -11029,9 +11034,10 @@
     "storeUrl": "https://www.instagram.com/helmsworld",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.730Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.915Z"
   },
   {
     "id": "360c0b7e1b95378411fe",
@@ -11044,9 +11050,10 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-11-30T08:20:41.805Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.915Z"
   },
   {
     "id": "bfd43519a5066753cfb9",
@@ -11059,8 +11066,9 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-11-30T08:20:41.806Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-11-30T15:44:59.915Z"
   }
 ]
