@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "3021362e49105a1f85fe",
+    "email": "bizarresworld@gmail.com",
+    "audience": "creator",
+    "creatorName": "Bizarre D12 / X",
+    "creatorUrl": "https://x.com/bizarresworld",
+    "creatorType": "creator",
+    "storeName": "Bizarre D12 / X",
+    "storeUrl": "https://x.com/bizarresworld",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:50.662Z"
+  },
+  {
+    "id": "22591f33e4ef8e8a6d12",
+    "email": "therealsaberspark@gmail.com",
+    "audience": "creator",
+    "creatorName": "Saberspark",
+    "creatorUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
+    "creatorType": "podcaster",
+    "storeName": "Saberspark",
+    "storeUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:51.422Z"
+  },
+  {
+    "id": "c5d97216ea0428aa5936",
+    "email": "mattharnacke@gmail.com",
+    "audience": "creator",
+    "creatorName": "Matt Harnacke",
+    "creatorUrl": "https://www.instagram.com/matt_harnacke",
+    "creatorType": "influencer",
+    "storeName": "Matt Harnacke",
+    "storeUrl": "https://www.instagram.com/matt_harnacke",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:51.793Z"
+  },
+  {
+    "id": "c0b5d44d4ae527bb184b",
+    "email": "dbhype101@gmail.com",
+    "audience": "creator",
+    "creatorName": "Hype / X",
+    "creatorUrl": "https://x.com/DbsHype",
+    "creatorType": "youtuber",
+    "storeName": "Hype / X",
+    "storeUrl": "https://x.com/DbsHype",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:51.793Z"
+  },
+  {
+    "id": "b97498ee8fa66556e884",
+    "email": "mrllamasc@gmail.com",
+    "audience": "creator",
+    "creatorName": "MrLlamaSC",
+    "creatorUrl": "https://x.com/MrLlamaSC",
+    "creatorType": "streamer",
+    "storeName": "MrLlamaSC",
+    "storeUrl": "https://x.com/MrLlamaSC",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:52.085Z"
+  },
+  {
+    "id": "dd516c4755c55f661974",
+    "email": "luvnslim@gmail.com",
+    "audience": "creator",
+    "creatorName": "Luv N Slim",
+    "creatorUrl": "https://www.instagram.com/luvnslim",
+    "creatorType": "influencer",
+    "storeName": "Luv N Slim",
+    "storeUrl": "https://www.instagram.com/luvnslim",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:52.086Z"
+  }
+]

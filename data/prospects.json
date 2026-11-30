@@ -10954,10 +10954,11 @@
     "storeUrl": "https://www.youtube.com/@Fanum",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.162Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.914Z"
+    "approvedAt": "2026-11-30T15:44:59.914Z",
+    "lastSentAt": "2026-11-30T21:32:58.628Z"
   },
   {
     "id": "6e4d8fce9903897dccb5",
@@ -10970,10 +10971,11 @@
     "storeUrl": "https://www.instagram.com/zayd0lla",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.162Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.915Z"
+    "approvedAt": "2026-11-30T15:44:59.915Z",
+    "lastSentAt": "2026-11-30T21:33:44.911Z"
   },
   {
     "id": "cd6b49c6632564211686",
@@ -10986,10 +10988,11 @@
     "storeUrl": "https://www.youtube.com/shorts/7CAis9zYVTQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.483Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.915Z"
+    "approvedAt": "2026-11-30T15:44:59.915Z",
+    "lastSentAt": "2026-11-30T21:34:31.114Z"
   },
   {
     "id": "12c3bbdf38fdeee1fb5b",
@@ -11002,10 +11005,11 @@
     "storeUrl": "https://www.instagram.com/mck395",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.730Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.915Z"
+    "approvedAt": "2026-11-30T15:44:59.915Z",
+    "lastSentAt": "2026-11-30T21:35:17.198Z"
   },
   {
     "id": "a0822e2e874f8281fe90",
@@ -11018,10 +11022,11 @@
     "storeUrl": "https://www.youtube.com/shorts/nzvBEen-kgY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.730Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.915Z"
+    "approvedAt": "2026-11-30T15:44:59.915Z",
+    "lastSentAt": "2026-11-30T21:36:03.101Z"
   },
   {
     "id": "b1f7d97710c32c6da23f",
@@ -11034,10 +11039,11 @@
     "storeUrl": "https://www.instagram.com/helmsworld",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T08:17:09.730Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.915Z"
+    "approvedAt": "2026-11-30T15:44:59.915Z",
+    "lastSentAt": "2026-11-30T21:36:49.025Z"
   },
   {
     "id": "360c0b7e1b95378411fe",
@@ -11050,10 +11056,11 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-11-30T08:20:41.805Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.915Z"
+    "approvedAt": "2026-11-30T15:44:59.915Z",
+    "lastSentAt": "2026-11-30T21:37:35.385Z"
   },
   {
     "id": "bfd43519a5066753cfb9",
@@ -11066,9 +11073,100 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-11-30T08:20:41.806Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T15:44:59.915Z"
+    "approvedAt": "2026-11-30T15:44:59.915Z",
+    "lastSentAt": "2026-11-30T21:38:21.244Z"
+  },
+  {
+    "id": "3021362e49105a1f85fe",
+    "email": "bizarresworld@gmail.com",
+    "creatorName": "Bizarre D12 / X",
+    "creatorUrl": "https://x.com/bizarresworld",
+    "creatorType": "creator",
+    "audience": "creator",
+    "storeName": "Bizarre D12 / X",
+    "storeUrl": "https://x.com/bizarresworld",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:50.662Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "22591f33e4ef8e8a6d12",
+    "email": "therealsaberspark@gmail.com",
+    "creatorName": "Saberspark",
+    "creatorUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Saberspark",
+    "storeUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:51.422Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "c5d97216ea0428aa5936",
+    "email": "mattharnacke@gmail.com",
+    "creatorName": "Matt Harnacke",
+    "creatorUrl": "https://www.instagram.com/matt_harnacke",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Matt Harnacke",
+    "storeUrl": "https://www.instagram.com/matt_harnacke",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:51.793Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "c0b5d44d4ae527bb184b",
+    "email": "dbhype101@gmail.com",
+    "creatorName": "Hype / X",
+    "creatorUrl": "https://x.com/DbsHype",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Hype / X",
+    "storeUrl": "https://x.com/DbsHype",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:51.793Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "b97498ee8fa66556e884",
+    "email": "mrllamasc@gmail.com",
+    "creatorName": "MrLlamaSC",
+    "creatorUrl": "https://x.com/MrLlamaSC",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "MrLlamaSC",
+    "storeUrl": "https://x.com/MrLlamaSC",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:52.085Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "dd516c4755c55f661974",
+    "email": "luvnslim@gmail.com",
+    "creatorName": "Luv N Slim",
+    "creatorUrl": "https://www.instagram.com/luvnslim",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Luv N Slim",
+    "storeUrl": "https://www.instagram.com/luvnslim",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T21:28:52.086Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
