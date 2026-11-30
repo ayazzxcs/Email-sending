@@ -10869,10 +10869,11 @@
     "storeUrl": "https://www.youtube.com/c/UR2SLOW",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T00:10:53.979Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T03:32:37.531Z"
+    "approvedAt": "2026-11-30T03:32:37.531Z",
+    "lastSentAt": "2026-11-30T08:20:49.052Z"
   },
   {
     "id": "2c6bcb1c7b2fc01d7c81",
@@ -10885,10 +10886,11 @@
     "storeUrl": "https://www.instagram.com/kylajackson15",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T00:10:54.211Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T03:32:37.531Z"
+    "approvedAt": "2026-11-30T03:32:37.531Z",
+    "lastSentAt": "2026-11-30T08:21:35.157Z"
   },
   {
     "id": "60462afd30d382f8257c",
@@ -10901,10 +10903,11 @@
     "storeUrl": "https://www.youtube.com/@champsensei",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T00:10:54.446Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T03:32:37.531Z"
+    "approvedAt": "2026-11-30T03:32:37.531Z",
+    "lastSentAt": "2026-11-30T08:22:20.802Z"
   },
   {
     "id": "2bacad9a14267203b37c",
@@ -10917,10 +10920,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T00:10:54.721Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T03:32:37.531Z"
+    "approvedAt": "2026-11-30T03:32:37.531Z",
+    "lastSentAt": "2026-11-30T08:23:06.388Z"
   },
   {
     "id": "d8a5d90105898b61d133",
@@ -10933,9 +10937,130 @@
     "storeUrl": "https://www.youtube.com/shorts/2-fSPcmMjV0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T00:10:54.721Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-11-30T03:32:37.531Z"
+    "approvedAt": "2026-11-30T03:32:37.531Z",
+    "lastSentAt": "2026-11-30T08:23:51.973Z"
+  },
+  {
+    "id": "441e61fb29ae51f2609d",
+    "email": "fanumbusiness@gmail.com",
+    "creatorName": "JustFanum",
+    "creatorUrl": "https://www.youtube.com/@Fanum",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "JustFanum",
+    "storeUrl": "https://www.youtube.com/@Fanum",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T08:17:09.162Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "6e4d8fce9903897dccb5",
+    "email": "zaydollafit@gmail.com",
+    "creatorName": "Izahya Thomas",
+    "creatorUrl": "https://www.instagram.com/zayd0lla",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Izahya Thomas",
+    "storeUrl": "https://www.instagram.com/zayd0lla",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T08:17:09.162Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "cd6b49c6632564211686",
+    "email": "izzitechng@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/7CAis9zYVTQ",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/7CAis9zYVTQ",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T08:17:09.483Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "12c3bbdf38fdeee1fb5b",
+    "email": "itzbatrush@gmail.com",
+    "creatorName": "TheKoreanSavage",
+    "creatorUrl": "https://www.instagram.com/mck395",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "TheKoreanSavage",
+    "storeUrl": "https://www.instagram.com/mck395",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T08:17:09.730Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a0822e2e874f8281fe90",
+    "email": "gatorex02@gmail.com",
+    "creatorName": "I NEED This New Zinnia Card",
+    "creatorUrl": "https://www.youtube.com/shorts/nzvBEen-kgY",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "I NEED This New Zinnia Card",
+    "storeUrl": "https://www.youtube.com/shorts/nzvBEen-kgY",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T08:17:09.730Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "b1f7d97710c32c6da23f",
+    "email": "helmsworld4@gmail.com",
+    "creatorName": "Helms World",
+    "creatorUrl": "https://www.instagram.com/helmsworld",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Helms World",
+    "storeUrl": "https://www.instagram.com/helmsworld",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-11-30T08:17:09.730Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "360c0b7e1b95378411fe",
+    "email": "sale@okeypets.com",
+    "creatorName": "Okeypets",
+    "creatorUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Okeypets",
+    "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-11-30T08:20:41.805Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "bfd43519a5066753cfb9",
+    "email": "sale@okeypets.com.html",
+    "creatorName": "Okeypets",
+    "creatorUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Okeypets",
+    "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-11-30T08:20:41.806Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
