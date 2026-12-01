@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "eeb95a1063551115ec80",
+    "email": "dmggamingpodcast@gmail.com",
+    "audience": "creator",
+    "creatorName": "Top 10 Gooner Games",
+    "creatorUrl": "https://music.youtube.com/podcast/pwUP9PCkqIE",
+    "creatorType": "youtuber",
+    "storeName": "Top 10 Gooner Games",
+    "storeUrl": "https://music.youtube.com/podcast/pwUP9PCkqIE",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-01T10:54:03.395Z"
+  },
+  {
+    "id": "a943b10515f5e10c8822",
+    "email": "jadenhannah06@gmail.com",
+    "audience": "creator",
+    "creatorName": "Jaden Hannah",
+    "creatorUrl": "https://www.instagram.com/jadenhannah_",
+    "creatorType": "influencer",
+    "storeName": "Jaden Hannah",
+    "storeUrl": "https://www.instagram.com/jadenhannah_",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-01T10:54:03.682Z"
+  }
+]

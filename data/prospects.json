@@ -11090,10 +11090,11 @@
     "storeUrl": "https://x.com/bizarresworld",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T21:28:50.662Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-01T07:02:21.679Z"
+    "approvedAt": "2026-12-01T07:02:21.679Z",
+    "lastSentAt": "2026-12-01T10:58:31.057Z"
   },
   {
     "id": "22591f33e4ef8e8a6d12",
@@ -11106,10 +11107,11 @@
     "storeUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T21:28:51.422Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-01T07:02:21.679Z"
+    "approvedAt": "2026-12-01T07:02:21.679Z",
+    "lastSentAt": "2026-12-01T10:59:17.279Z"
   },
   {
     "id": "c5d97216ea0428aa5936",
@@ -11122,10 +11124,11 @@
     "storeUrl": "https://www.instagram.com/matt_harnacke",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T21:28:51.793Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-01T07:02:21.679Z"
+    "approvedAt": "2026-12-01T07:02:21.679Z",
+    "lastSentAt": "2026-12-01T11:00:03.631Z"
   },
   {
     "id": "c0b5d44d4ae527bb184b",
@@ -11138,10 +11141,11 @@
     "storeUrl": "https://x.com/DbsHype",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T21:28:51.793Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-01T07:02:21.679Z"
+    "approvedAt": "2026-12-01T07:02:21.679Z",
+    "lastSentAt": "2026-12-01T11:00:50.138Z"
   },
   {
     "id": "b97498ee8fa66556e884",
@@ -11154,10 +11158,11 @@
     "storeUrl": "https://x.com/MrLlamaSC",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T21:28:52.085Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-01T07:02:21.679Z"
+    "approvedAt": "2026-12-01T07:02:21.679Z",
+    "lastSentAt": "2026-12-01T11:01:36.704Z"
   },
   {
     "id": "dd516c4755c55f661974",
@@ -11170,9 +11175,40 @@
     "storeUrl": "https://www.instagram.com/luvnslim",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-11-30T21:28:52.086Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-01T07:02:21.679Z"
+    "approvedAt": "2026-12-01T07:02:21.679Z",
+    "lastSentAt": "2026-12-01T11:02:23.013Z"
+  },
+  {
+    "id": "eeb95a1063551115ec80",
+    "email": "dmggamingpodcast@gmail.com",
+    "creatorName": "Top 10 Gooner Games",
+    "creatorUrl": "https://music.youtube.com/podcast/pwUP9PCkqIE",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Top 10 Gooner Games",
+    "storeUrl": "https://music.youtube.com/podcast/pwUP9PCkqIE",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-01T10:54:03.395Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a943b10515f5e10c8822",
+    "email": "jadenhannah06@gmail.com",
+    "creatorName": "Jaden Hannah",
+    "creatorUrl": "https://www.instagram.com/jadenhannah_",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Jaden Hannah",
+    "storeUrl": "https://www.instagram.com/jadenhannah_",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-01T10:54:03.682Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
