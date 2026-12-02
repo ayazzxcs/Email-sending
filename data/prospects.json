@@ -11192,9 +11192,10 @@
     "storeUrl": "https://music.youtube.com/podcast/pwUP9PCkqIE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-01T10:54:03.395Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-02T04:41:17.329Z"
   },
   {
     "id": "a943b10515f5e10c8822",
@@ -11207,8 +11208,9 @@
     "storeUrl": "https://www.instagram.com/jadenhannah_",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-01T10:54:03.682Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-02T04:41:17.329Z"
   }
 ]
