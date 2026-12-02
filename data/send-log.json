@@ -5395,5 +5395,19 @@
     "status": "sent",
     "sentAt": "2026-12-01T11:02:23.013Z",
     "messageId": "<fe8efb81-38bc-5f65-f9e3-a3f5d843bfd2@quvirl.com>"
+  },
+  {
+    "prospectId": "eeb95a1063551115ec80",
+    "email": "dmggamingpodcast@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-02T09:03:03.231Z",
+    "messageId": "<ef9d3401-de58-1b58-962e-b806cf59c92f@quvirl.com>"
+  },
+  {
+    "prospectId": "a943b10515f5e10c8822",
+    "email": "jadenhannah06@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-02T09:03:48.902Z",
+    "messageId": "<d5bd16f2-1170-c339-72ef-6664ee9d4d2c@quvirl.com>"
   }
 ]
