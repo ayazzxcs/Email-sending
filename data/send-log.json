@@ -5409,5 +5409,117 @@
     "status": "sent",
     "sentAt": "2026-12-02T09:03:48.902Z",
     "messageId": "<d5bd16f2-1170-c339-72ef-6664ee9d4d2c@quvirl.com>"
+  },
+  {
+    "prospectId": "43d2f00fb6c891d96222",
+    "email": "youbrewkombucha@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:37:42.544Z",
+    "messageId": "<bbd03f8f-5670-a564-dcc7-17adbfa00607@quvirl.com>"
+  },
+  {
+    "prospectId": "fbc8bfe318b773077da7",
+    "email": "lachlan.business@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:38:28.891Z",
+    "messageId": "<1253f50f-fe73-7d01-7095-2705f0e7f99f@quvirl.com>"
+  },
+  {
+    "prospectId": "ba22f3f9cf36f14be997",
+    "email": "projaredbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:39:14.817Z",
+    "messageId": "<9b691a21-8cca-1cec-517a-ba6d5d19083d@quvirl.com>"
+  },
+  {
+    "prospectId": "daef6b2af5a64780a694",
+    "email": "kiunbos@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:40:00.686Z",
+    "messageId": "<5d43fde1-44c5-85db-8ef0-497cdd964b83@quvirl.com>"
+  },
+  {
+    "prospectId": "9a57d75e9746920d158c",
+    "email": "lmarieriley1@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:40:46.619Z",
+    "messageId": "<dbe5f1cf-27c1-072b-d109-56b4ecd46860@quvirl.com>"
+  },
+  {
+    "prospectId": "ae6f8f9d59622a5d7cb9",
+    "email": "signatureseriezent@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:41:32.448Z",
+    "messageId": "<ee4a4617-5d60-21f5-29d9-5d95685663f4@quvirl.com>"
+  },
+  {
+    "prospectId": "d4caa6e533162ebd5215",
+    "email": "morekv08@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:42:18.260Z",
+    "messageId": "<436b2b5b-b470-18a5-bdad-85d8d0683ac6@quvirl.com>"
+  },
+  {
+    "prospectId": "38057cb945dcf7ae5005",
+    "email": "jdwbizz@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:43:04.157Z",
+    "messageId": "<d906a9dd-070f-a15f-7d77-6afabf725ad2@quvirl.com>"
+  },
+  {
+    "prospectId": "346627e7dd935e49d66b",
+    "email": "craig@ctrlagency.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:43:50.073Z",
+    "messageId": "<1cbe0005-ef2c-54e7-4f85-fff30b0df3ab@quvirl.com>"
+  },
+  {
+    "prospectId": "28470dccc3967302f8a4",
+    "email": "thencschannelinfo@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:44:35.918Z",
+    "messageId": "<d25dc74e-6fcd-b405-073c-97360bed610d@quvirl.com>"
+  },
+  {
+    "prospectId": "da4b3b7d56af046e39ca",
+    "email": "pwnedsbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:45:21.825Z",
+    "messageId": "<1068e55a-941c-8371-7b18-d004f8452344@quvirl.com>"
+  },
+  {
+    "prospectId": "e989ad6ebbedadb2e0f7",
+    "email": "jefeislandbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:46:07.650Z",
+    "messageId": "<d0a3a52b-eec8-d715-a48d-3e0fc487a547@quvirl.com>"
+  },
+  {
+    "prospectId": "e956ff2803092fc663fb",
+    "email": "adammcphilbin@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:46:53.453Z",
+    "messageId": "<915e476c-9aad-804c-4f92-cfdaa59fad6e@quvirl.com>"
+  },
+  {
+    "prospectId": "e283385cec5586d40657",
+    "email": "lukeeich3@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:47:39.260Z",
+    "messageId": "<337657d3-e95d-1612-a7df-039f9011cf66@quvirl.com>"
+  },
+  {
+    "prospectId": "cd649668d321c972e8c8",
+    "email": "contact@ecommerce-today.com",
+    "status": "sent",
+    "sentAt": "2026-12-03T11:48:25.201Z",
+    "messageId": "<d76647cf-0682-ba35-86d0-1f8d17953cb4@quvirl.com>"
+  },
+  {
+    "prospectId": "f3cb5ca096e960be4a4b",
+    "email": "contact@ecommerce-today.com\\",
+    "status": "error",
+    "sentAt": "2026-12-03T11:49:10.511Z",
+    "error": "Can't send mail - all recipients were rejected: 555-5.5.2 Syntax error, cannot decode response. For more information, go to\n555-5.5.2  https://support.google.com/a/answer/3221692 and review RFC 5321\n555 5.5.2 specifications. 98e67ed59e1d1-3b5c7649b90sm4011434a91.4 - gsmtp"
   }
 ]
