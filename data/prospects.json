@@ -11937,9 +11937,10 @@
     "storeUrl": "https://www.instagram.com/swan_kyle",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T16:59:15.396Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T22:36:42.635Z"
   },
   {
     "id": "9969b34fb55d48a21cdc",
@@ -11952,9 +11953,10 @@
     "storeUrl": "https://www.youtube.com/@Roadrunnania",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T16:59:15.755Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T22:36:42.635Z"
   },
   {
     "id": "8d91f29ea7f82deb7205",
@@ -11967,9 +11969,10 @@
     "storeUrl": "https://www.youtube.com/channel/UCymoFpEcW2LIHSmYDGkCN2A",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T16:59:16.088Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T22:36:42.635Z"
   },
   {
     "id": "17b727f7e397d4f53390",
@@ -11982,8 +11985,9 @@
     "storeUrl": "https://music.youtube.com/podcast/pNxoU7ZFIdc",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T16:59:16.089Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T22:36:42.635Z"
   }
 ]
