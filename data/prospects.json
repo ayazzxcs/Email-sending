@@ -11498,10 +11498,11 @@
     "storeUrl": "https://bsky.app/profile/jimtsf.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:33.499Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T07:59:15.449Z"
   },
   {
     "id": "1130637e5d5bf0e2876e",
@@ -11514,10 +11515,11 @@
     "storeUrl": "https://x.com/Rallied",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.174Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:00:01.803Z"
   },
   {
     "id": "86acb31a46c8bda1fc89",
@@ -11530,10 +11532,11 @@
     "storeUrl": "https://www.twitch.tv/modelmorg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.174Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:00:48.264Z"
   },
   {
     "id": "10436ce3cb3bee58be7f",
@@ -11546,10 +11549,11 @@
     "storeUrl": "https://www.instagram.com/justdoit_tb",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.528Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:01:34.647Z"
   },
   {
     "id": "8701cc815923cb2b6c6c",
@@ -11562,10 +11566,11 @@
     "storeUrl": "https://x.com/DoomAssistMe",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.528Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:02:20.952Z"
   },
   {
     "id": "d1cdca59d2d3999180ad",
@@ -11578,10 +11583,11 @@
     "storeUrl": "https://www.youtube.com/shorts/5WAxJ5n7u4c",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.528Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:03:07.067Z"
   },
   {
     "id": "be4a0aad1632a26f2713",
@@ -11594,10 +11600,11 @@
     "storeUrl": "https://www.instagram.com/omarsebali",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.790Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:03:53.439Z"
   },
   {
     "id": "8fea7f42f0a5124983c6",
@@ -11610,10 +11617,11 @@
     "storeUrl": "https://www.youtube.com/shorts/FGdcXwIefaE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:04:39.773Z"
   },
   {
     "id": "5c14ba97e20d10573086",
@@ -11626,10 +11634,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:05:26.031Z"
   },
   {
     "id": "3a81a0d630298e752a69",
@@ -11642,10 +11651,11 @@
     "storeUrl": "https://www.instagram.com/fulloflit",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:06:12.235Z"
   },
   {
     "id": "b3386324971e7cb4c19c",
@@ -11658,9 +11668,232 @@
     "storeUrl": "https://www.youtube.com/shorts/hRMYhgDhl8Q",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-04T06:05:53.924Z"
+    "approvedAt": "2026-12-04T06:05:53.924Z",
+    "lastSentAt": "2026-12-04T08:06:58.282Z"
+  },
+  {
+    "id": "34cbdcc0dd0312df0781",
+    "email": "literallybooking@gmail.com",
+    "creatorName": "Literally Looni",
+    "creatorUrl": "https://www.instagram.com/looniism",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Literally Looni",
+    "storeUrl": "https://www.instagram.com/looniism",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:46.823Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2a5fc440eb8f0684aee0",
+    "email": "daisysuemgmt@gmail.com",
+    "creatorName": "Daisy Sue",
+    "creatorUrl": "https://www.youtube.com/@DaisySue",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Daisy Sue",
+    "storeUrl": "https://www.youtube.com/@DaisySue",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:46.824Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "7c7ceb6ee82b15c4f710",
+    "email": "ajayiibusiness@gmail.com",
+    "creatorName": "AJay Deluxe",
+    "creatorUrl": "https://www.youtube.com/channel/UC6EkU9ytxtY6AEk1U4jhWbg",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "AJay Deluxe",
+    "storeUrl": "https://www.youtube.com/channel/UC6EkU9ytxtY6AEk1U4jhWbg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.194Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "634886113a9a4193174f",
+    "email": "fastflowkc@gmail.com",
+    "creatorName": "Fastflowkc",
+    "creatorUrl": "https://www.instagram.com/fastflowkc",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Fastflowkc",
+    "storeUrl": "https://www.instagram.com/fastflowkc",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.571Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "5865c382de2a2ea56458",
+    "email": "tadashiscience@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/A4iR1jxRvHQ",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/A4iR1jxRvHQ",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.571Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "b3381aa1e0d33c5f550b",
+    "email": "magichaumph@gmail.com",
+    "creatorName": "Paul Cheon / X",
+    "creatorUrl": "https://x.com/HAUMPH",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Paul Cheon / X",
+    "storeUrl": "https://x.com/HAUMPH",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.903Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "005e22b56ad111185395",
+    "email": "liferedesignedrv@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/PqQ5Qfiy8N0",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/PqQ5Qfiy8N0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.903Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "712d7f9bb6e657919556",
+    "email": "diabeticandaesthetic@gmail.com",
+    "creatorName": "DIET GOT ME SHREDDED",
+    "creatorUrl": "https://www.youtube.com/shorts/tPYVk8ZOAN0",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "DIET GOT ME SHREDDED",
+    "storeUrl": "https://www.youtube.com/shorts/tPYVk8ZOAN0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.903Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "e66e6e54f8f65f7f96f6",
+    "email": "soueidenterprises@gmail.com",
+    "creatorName": "DIET GOT ME SHREDDED",
+    "creatorUrl": "https://www.youtube.com/shorts/tPYVk8ZOAN0",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "DIET GOT ME SHREDDED",
+    "storeUrl": "https://www.youtube.com/shorts/tPYVk8ZOAN0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.903Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "342d2c15f414374607d4",
+    "email": "slat1.vr@gmail.com",
+    "creatorName": "bowling in gilla VR",
+    "creatorUrl": "https://www.youtube.com/shorts/4GbyCVDFGtY",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "bowling in gilla VR",
+    "storeUrl": "https://www.youtube.com/shorts/4GbyCVDFGtY",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.903Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "40cb6c5126810e1abf18",
+    "email": "nexusblissbusiness@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/T0BTlFea9XI",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/T0BTlFea9XI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.904Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "b0e25aacfc2838f708bc",
+    "email": "bytheswordyt@gmail.com",
+    "creatorName": "Kult Of Athena",
+    "creatorUrl": "https://www.instagram.com/kult_of_athena",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Kult Of Athena",
+    "storeUrl": "https://www.instagram.com/kult_of_athena",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-04T07:54:47.904Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "732fb8e25026f885e16f",
+    "email": "beachtoosandy@gmail.com",
+    "creatorName": "Beach Too Sandy, Water Too Wet",
+    "creatorUrl": "https://www.beachtoosandy.com",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Beach Too Sandy, Water Too Wet",
+    "storeUrl": "https://www.beachtoosandy.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-04T07:56:20.449Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "bea426794c353da50021",
+    "email": "modplays.com.contact@gmail.com",
+    "creatorName": "Contact MODPLAYS",
+    "creatorUrl": "https://modplays.com/contact",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Contact MODPLAYS",
+    "storeUrl": "https://modplays.com/contact",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-04T07:56:22.415Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "e9d6d0e6ab35040bdc3c",
+    "email": "partnerships@thefoggydog.com",
+    "storeName": "The Foggy Dog - Your Best Friend Deserves the Best",
+    "storeUrl": "https://www.thefoggydog.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-04T07:58:09.038Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

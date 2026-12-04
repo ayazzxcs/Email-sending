@@ -5521,5 +5521,82 @@
     "status": "error",
     "sentAt": "2026-12-03T11:49:10.511Z",
     "error": "Can't send mail - all recipients were rejected: 555-5.5.2 Syntax error, cannot decode response. For more information, go to\n555-5.5.2  https://support.google.com/a/answer/3221692 and review RFC 5321\n555 5.5.2 specifications. 98e67ed59e1d1-3b5c7649b90sm4011434a91.4 - gsmtp"
+  },
+  {
+    "prospectId": "4ce1887818998004bcd2",
+    "email": "thespikefeeders@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T07:59:15.449Z",
+    "messageId": "<ec60473d-40cd-2d44-6add-7e0ee2982023@quvirl.com>"
+  },
+  {
+    "prospectId": "1130637e5d5bf0e2876e",
+    "email": "ral.partnerships@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:00:01.803Z",
+    "messageId": "<b7be5469-8e0c-ecdc-0a47-941648a9b5f8@quvirl.com>"
+  },
+  {
+    "prospectId": "86acb31a46c8bda1fc89",
+    "email": "modelmorg@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:00:48.264Z",
+    "messageId": "<d272c2d7-4506-2a0d-2d86-67f7c1d3e68f@quvirl.com>"
+  },
+  {
+    "prospectId": "10436ce3cb3bee58be7f",
+    "email": "tmbap3x@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:01:34.647Z",
+    "messageId": "<e7462678-a60f-b150-b27f-819d107387f4@quvirl.com>"
+  },
+  {
+    "prospectId": "8701cc815923cb2b6c6c",
+    "email": "assistmedoom@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:02:20.952Z",
+    "messageId": "<ac77ae62-b846-7614-5333-504b717f8cc8@quvirl.com>"
+  },
+  {
+    "prospectId": "d1cdca59d2d3999180ad",
+    "email": "ahmedaslanboss@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:03:07.067Z",
+    "messageId": "<c859e7ca-4398-a861-a70f-be9e97312a7b@quvirl.com>"
+  },
+  {
+    "prospectId": "be4a0aad1632a26f2713",
+    "email": "omarsebalibusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:03:53.439Z",
+    "messageId": "<09359bf3-61e7-a541-2dd3-77c8ba86f926@quvirl.com>"
+  },
+  {
+    "prospectId": "8fea7f42f0a5124983c6",
+    "email": "wasatchpop@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:04:39.773Z",
+    "messageId": "<a0b6b888-773d-fe6f-baa7-611bde630326@quvirl.com>"
+  },
+  {
+    "prospectId": "5c14ba97e20d10573086",
+    "email": "lifeofriteshkv@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:05:26.031Z",
+    "messageId": "<0731bf5f-f47d-0134-7c5e-218c72314fae@quvirl.com>"
+  },
+  {
+    "prospectId": "3a81a0d630298e752a69",
+    "email": "fullofllit@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:06:12.235Z",
+    "messageId": "<c3206a9b-67fe-2e50-9b15-7635a2f3c19d@quvirl.com>"
+  },
+  {
+    "prospectId": "b3386324971e7cb4c19c",
+    "email": "cyprohofficial@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T08:06:58.282Z",
+    "messageId": "<7658d317-5f22-b6de-6897-11b14ba92067@quvirl.com>"
   }
 ]
