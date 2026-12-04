@@ -11498,9 +11498,10 @@
     "storeUrl": "https://bsky.app/profile/jimtsf.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:33.499Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "1130637e5d5bf0e2876e",
@@ -11513,9 +11514,10 @@
     "storeUrl": "https://x.com/Rallied",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.174Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "86acb31a46c8bda1fc89",
@@ -11528,9 +11530,10 @@
     "storeUrl": "https://www.twitch.tv/modelmorg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.174Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "10436ce3cb3bee58be7f",
@@ -11543,9 +11546,10 @@
     "storeUrl": "https://www.instagram.com/justdoit_tb",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.528Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "8701cc815923cb2b6c6c",
@@ -11558,9 +11562,10 @@
     "storeUrl": "https://x.com/DoomAssistMe",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.528Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "d1cdca59d2d3999180ad",
@@ -11573,9 +11578,10 @@
     "storeUrl": "https://www.youtube.com/shorts/5WAxJ5n7u4c",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.528Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "be4a0aad1632a26f2713",
@@ -11588,9 +11594,10 @@
     "storeUrl": "https://www.instagram.com/omarsebali",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.790Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "8fea7f42f0a5124983c6",
@@ -11603,9 +11610,10 @@
     "storeUrl": "https://www.youtube.com/shorts/FGdcXwIefaE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "5c14ba97e20d10573086",
@@ -11618,9 +11626,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "3a81a0d630298e752a69",
@@ -11633,9 +11642,10 @@
     "storeUrl": "https://www.instagram.com/fulloflit",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   },
   {
     "id": "b3386324971e7cb4c19c",
@@ -11648,8 +11658,9 @@
     "storeUrl": "https://www.youtube.com/shorts/hRMYhgDhl8Q",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-03T11:33:34.791Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-04T06:05:53.924Z"
   }
 ]
