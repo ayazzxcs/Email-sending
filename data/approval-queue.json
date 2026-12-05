@@ -1,1 +1,143 @@
-[]
+[
+  {
+    "id": "6a618b5c13604cffb21e",
+    "email": "leissikmanagement@gmail.com",
+    "audience": "creator",
+    "creatorName": "Leissik",
+    "creatorUrl": "https://www.twitch.tv/leissik",
+    "creatorType": "streamer",
+    "storeName": "Leissik",
+    "storeUrl": "https://www.twitch.tv/leissik",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T17:12:45.935Z"
+  },
+  {
+    "id": "0f427f4e95734f513df2",
+    "email": "bigjoelwork@gmail.com",
+    "audience": "creator",
+    "creatorName": "Big Joel",
+    "creatorUrl": "https://www.youtube.com/bigjoel",
+    "creatorType": "youtuber",
+    "storeName": "Big Joel",
+    "storeUrl": "https://www.youtube.com/bigjoel",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T17:12:46.311Z"
+  },
+  {
+    "id": "9aefd56c5eac3e9aa07c",
+    "email": "kcarlile17@gmail.com",
+    "audience": "creator",
+    "creatorName": "Kcarlile",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "storeName": "Kcarlile",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T17:12:46.685Z"
+  },
+  {
+    "id": "7a5bbe0ab690e56e29b4",
+    "email": "kuntesang@gmail.com",
+    "audience": "creator",
+    "creatorName": "One Direction",
+    "creatorUrl": "https://music.youtube.com/podcast/w1YQQlOkIbg",
+    "creatorType": "youtuber",
+    "storeName": "One Direction",
+    "storeUrl": "https://music.youtube.com/podcast/w1YQQlOkIbg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T17:12:46.686Z"
+  },
+  {
+    "id": "edfd86b8bcd9b9ce20d4",
+    "email": "ytbusinessgrowth@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/21eFnFmt1SE",
+    "creatorType": "youtuber",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/21eFnFmt1SE",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T17:12:47.048Z"
+  },
+  {
+    "id": "904cd72869e7b4c69213",
+    "email": "caseythompson36.ct@gmail.com",
+    "audience": "creator",
+    "creatorName": "Casey Thompson",
+    "creatorUrl": "https://www.instagram.com/caseythompson_",
+    "creatorType": "influencer",
+    "storeName": "Casey Thompson",
+    "storeUrl": "https://www.instagram.com/caseythompson_",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T17:12:47.049Z"
+  },
+  {
+    "id": "8c4f7cf601ed9afc31ea",
+    "email": "hellotinah@gmail.com",
+    "audience": "creator",
+    "creatorName": "Dopamine explained",
+    "creatorUrl": "https://www.youtube.com/shorts/Qjrn4ZLUlcQ",
+    "creatorType": "youtuber",
+    "storeName": "Dopamine explained",
+    "storeUrl": "https://www.youtube.com/shorts/Qjrn4ZLUlcQ",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T17:12:47.049Z"
+  },
+  {
+    "id": "f06fdfd7562d628d0671",
+    "email": "first@company.com",
+    "audience": "creator",
+    "creatorName": "Storeinspect",
+    "creatorUrl": "https://storeinspect.com/blog/how-to-get-shopify-store-owner-emails",
+    "creatorType": "podcaster",
+    "storeName": "Storeinspect",
+    "storeUrl": "https://storeinspect.com/blog/how-to-get-shopify-store-owner-emails",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-05T17:13:22.274Z"
+  },
+  {
+    "id": "90995e21379817ce8d5a",
+    "email": "first.last@company.com",
+    "audience": "creator",
+    "creatorName": "Storeinspect",
+    "creatorUrl": "https://storeinspect.com/blog/how-to-get-shopify-store-owner-emails",
+    "creatorType": "podcaster",
+    "storeName": "Storeinspect",
+    "storeUrl": "https://storeinspect.com/blog/how-to-get-shopify-store-owner-emails",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-05T17:13:22.275Z"
+  },
+  {
+    "id": "7b0b0f1ef74e8bf6fb5f",
+    "email": "amit@richpanel.com",
+    "audience": "creator",
+    "creatorName": "Richpanel",
+    "creatorUrl": "https://www.richpanel.com/learn/best-ai-customer-service-shopify",
+    "creatorType": "youtuber",
+    "storeName": "Richpanel",
+    "storeUrl": "https://www.richpanel.com/learn/best-ai-customer-service-shopify",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-05T17:14:02.751Z"
+  },
+  {
+    "id": "d7ff380340e9a4c91d12",
+    "email": "talk@richpanel.com",
+    "audience": "creator",
+    "creatorName": "Richpanel",
+    "creatorUrl": "https://www.richpanel.com/learn/best-ai-customer-service-shopify",
+    "creatorType": "youtuber",
+    "storeName": "Richpanel",
+    "storeUrl": "https://www.richpanel.com/learn/best-ai-customer-service-shopify",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-05T17:14:02.752Z"
+  },
+  {
+    "id": "a30e51cb416b027ed6ed",
+    "email": "support@petstoremart.com",
+    "audience": "ecommerce",
+    "storeName": "Contact Us – My Pet Store",
+    "storeUrl": "https://petstoremart.com",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-05T17:16:08.158Z"
+  }
+]
