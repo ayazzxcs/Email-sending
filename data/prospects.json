@@ -12005,9 +12005,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:07.766Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-05T04:29:24.295Z"
   },
   {
     "id": "bde163ac60cb716093b8",
@@ -12020,9 +12021,10 @@
     "storeUrl": "https://www.youtube.com/shorts/mpWt6zEcdE8",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:07.767Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-05T04:29:24.295Z"
   },
   {
     "id": "c10f80ea33409fd2ec68",
@@ -12035,9 +12037,10 @@
     "storeUrl": "https://www.youtube.com/shorts/Ze1EvhSURvg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:08.122Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-05T04:29:24.296Z"
   },
   {
     "id": "cb3b393752536142bf91",
@@ -12050,8 +12053,9 @@
     "storeUrl": "https://x.com/KianeChulaKing",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:08.523Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-05T04:29:24.296Z"
   }
 ]
