@@ -5703,5 +5703,33 @@
     "status": "sent",
     "sentAt": "2026-12-04T17:13:43.345Z",
     "messageId": "<fb446413-59ed-8cef-e688-262370ce949d@quvirl.com>"
+  },
+  {
+    "prospectId": "2e81d19c6d8f61819b59",
+    "email": "kswan1206@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T23:58:36.918Z",
+    "messageId": "<dcd29ad9-5ae5-8226-8410-a8b0fbcf5966@quvirl.com>"
+  },
+  {
+    "prospectId": "9969b34fb55d48a21cdc",
+    "email": "rrnia.mgmt@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-04T23:59:22.714Z",
+    "messageId": "<68bf3713-534d-522e-39b3-803bfa57713a@quvirl.com>"
+  },
+  {
+    "prospectId": "8d91f29ea7f82deb7205",
+    "email": "ibrahimbilcevic@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-05T00:00:08.674Z",
+    "messageId": "<2aac1cdb-0a69-2f21-dade-d10f6fc45f7e@quvirl.com>"
+  },
+  {
+    "prospectId": "17b727f7e397d4f53390",
+    "email": "ellimacproductions@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-05T00:00:54.384Z",
+    "messageId": "<c6956101-6027-6d50-b858-6231b3bb7624@quvirl.com>"
   }
 ]
