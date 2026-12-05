@@ -12005,10 +12005,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:07.766Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T04:29:24.295Z"
+    "approvedAt": "2026-12-05T04:29:24.295Z",
+    "lastSentAt": "2026-12-05T07:46:39.537Z"
   },
   {
     "id": "bde163ac60cb716093b8",
@@ -12021,10 +12022,11 @@
     "storeUrl": "https://www.youtube.com/shorts/mpWt6zEcdE8",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:07.767Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T04:29:24.295Z"
+    "approvedAt": "2026-12-05T04:29:24.295Z",
+    "lastSentAt": "2026-12-05T07:47:25.272Z"
   },
   {
     "id": "c10f80ea33409fd2ec68",
@@ -12037,10 +12039,11 @@
     "storeUrl": "https://www.youtube.com/shorts/Ze1EvhSURvg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:08.122Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T04:29:24.296Z"
+    "approvedAt": "2026-12-05T04:29:24.296Z",
+    "lastSentAt": "2026-12-05T07:48:10.875Z"
   },
   {
     "id": "cb3b393752536142bf91",
@@ -12053,9 +12056,70 @@
     "storeUrl": "https://x.com/KianeChulaKing",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-04T23:55:08.523Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T04:29:24.296Z"
+    "approvedAt": "2026-12-05T04:29:24.296Z",
+    "lastSentAt": "2026-12-05T07:48:56.489Z"
+  },
+  {
+    "id": "748c4e14dcc80490919a",
+    "email": "jessiho.business@gmail.com",
+    "creatorName": "JESSI",
+    "creatorUrl": "https://www.instagram.com/jessicah_o",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "JESSI",
+    "storeUrl": "https://www.instagram.com/jessicah_o",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T07:42:41.043Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d5b60fd914aecb32166c",
+    "email": "awilsonsport56@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/eXgVyS-hjTg",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/eXgVyS-hjTg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T07:42:41.282Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "1822a43a70f83ad55691",
+    "email": "simke57@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/mFxWi31BD5w",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/mFxWi31BD5w",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T07:42:41.529Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "edfc2e843063274e188f",
+    "email": "bark@muttsandco.com",
+    "creatorName": "Muttsandco",
+    "creatorUrl": "https://www.muttsandco.com",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Muttsandco",
+    "storeUrl": "https://www.muttsandco.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-05T07:45:48.838Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

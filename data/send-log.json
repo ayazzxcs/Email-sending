@@ -5731,5 +5731,33 @@
     "status": "sent",
     "sentAt": "2026-12-05T00:00:54.384Z",
     "messageId": "<c6956101-6027-6d50-b858-6231b3bb7624@quvirl.com>"
+  },
+  {
+    "prospectId": "f7dbb879fb9d63de2ce1",
+    "email": "er.crmautomation@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-05T07:46:39.537Z",
+    "messageId": "<a463dd0c-9baa-27fc-84a5-5d2cae418884@quvirl.com>"
+  },
+  {
+    "prospectId": "bde163ac60cb716093b8",
+    "email": "physiciansandproperties@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-05T07:47:25.272Z",
+    "messageId": "<8f0613e6-c7de-bd65-9871-e22452e3663b@quvirl.com>"
+  },
+  {
+    "prospectId": "c10f80ea33409fd2ec68",
+    "email": "ttvchenchen53@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-05T07:48:10.875Z",
+    "messageId": "<b1ed946d-13bd-0730-aef6-29b0ec9331e7@quvirl.com>"
+  },
+  {
+    "prospectId": "cb3b393752536142bf91",
+    "email": "kiane.chula.king@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-05T07:48:56.489Z",
+    "messageId": "<7150c3f2-316b-b821-93c8-833a88184713@quvirl.com>"
   }
 ]
