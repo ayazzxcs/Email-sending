@@ -12141,10 +12141,11 @@
     "storeUrl": "https://www.twitch.tv/leissik",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T17:12:45.935Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.481Z"
+    "approvedAt": "2026-12-05T22:22:42.481Z",
+    "lastSentAt": "2026-12-05T23:19:58.339Z"
   },
   {
     "id": "0f427f4e95734f513df2",
@@ -12157,10 +12158,11 @@
     "storeUrl": "https://www.youtube.com/bigjoel",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T17:12:46.311Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:20:45.132Z"
   },
   {
     "id": "9aefd56c5eac3e9aa07c",
@@ -12173,10 +12175,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T17:12:46.685Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:21:31.290Z"
   },
   {
     "id": "7a5bbe0ab690e56e29b4",
@@ -12189,10 +12192,11 @@
     "storeUrl": "https://music.youtube.com/podcast/w1YQQlOkIbg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T17:12:46.686Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:22:17.483Z"
   },
   {
     "id": "edfd86b8bcd9b9ce20d4",
@@ -12205,10 +12209,11 @@
     "storeUrl": "https://www.youtube.com/shorts/21eFnFmt1SE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T17:12:47.048Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:23:03.730Z"
   },
   {
     "id": "904cd72869e7b4c69213",
@@ -12221,10 +12226,11 @@
     "storeUrl": "https://www.instagram.com/caseythompson_",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T17:12:47.049Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:23:49.905Z"
   },
   {
     "id": "8c4f7cf601ed9afc31ea",
@@ -12237,10 +12243,11 @@
     "storeUrl": "https://www.youtube.com/shorts/Qjrn4ZLUlcQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T17:12:47.049Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:24:36.055Z"
   },
   {
     "id": "f06fdfd7562d628d0671",
@@ -12253,10 +12260,11 @@
     "storeUrl": "https://storeinspect.com/blog/how-to-get-shopify-store-owner-emails",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-05T17:13:22.274Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:25:22.209Z"
   },
   {
     "id": "90995e21379817ce8d5a",
@@ -12269,10 +12277,11 @@
     "storeUrl": "https://storeinspect.com/blog/how-to-get-shopify-store-owner-emails",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-05T17:13:22.275Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:26:08.282Z"
   },
   {
     "id": "7b0b0f1ef74e8bf6fb5f",
@@ -12285,10 +12294,11 @@
     "storeUrl": "https://www.richpanel.com/learn/best-ai-customer-service-shopify",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-05T17:14:02.751Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:26:54.454Z"
   },
   {
     "id": "d7ff380340e9a4c91d12",
@@ -12301,10 +12311,11 @@
     "storeUrl": "https://www.richpanel.com/learn/best-ai-customer-service-shopify",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-05T17:14:02.752Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:27:40.639Z"
   },
   {
     "id": "a30e51cb416b027ed6ed",
@@ -12314,9 +12325,175 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-05T17:16:08.158Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-05T22:22:42.482Z"
+    "approvedAt": "2026-12-05T22:22:42.482Z",
+    "lastSentAt": "2026-12-05T23:28:26.715Z"
+  },
+  {
+    "id": "c865d8e4a271ba29f849",
+    "email": "esportsnose@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/cPHEDDUxaUI",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/cPHEDDUxaUI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.124Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "58773c0c36aac8edc2ea",
+    "email": "naocollaboration08@gmail.com",
+    "creatorName": "𑣲ASMR || positive affirmations",
+    "creatorUrl": "https://youtu.be/BQ3XZvg4TBI",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "𑣲ASMR || positive affirmations",
+    "storeUrl": "https://youtu.be/BQ3XZvg4TBI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.126Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "acb304390c70443b023c",
+    "email": "tommyeylervo@gmail.com",
+    "creatorName": "Jim Caddick",
+    "creatorUrl": "https://bsky.app/profile/caddicarus.bsky.social",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Jim Caddick",
+    "storeUrl": "https://bsky.app/profile/caddicarus.bsky.social",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.127Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f3658bc201e1f6cfac6c",
+    "email": "ellakatherine777@gmail.com",
+    "creatorName": "Ella Katherine",
+    "creatorUrl": "https://www.youtube.com/c/ellakatherine",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Ella Katherine",
+    "storeUrl": "https://www.youtube.com/c/ellakatherine",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.551Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d41c19b172fd5c56d00f",
+    "email": "amberkeltner@gmail.com",
+    "creatorName": "Amber Keltner",
+    "creatorUrl": "https://www.instagram.com/accordingtoamber1",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Amber Keltner",
+    "storeUrl": "https://www.instagram.com/accordingtoamber1",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.551Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2f849a26df36622da7c0",
+    "email": "thechromaticmusicteacher@gmail.com",
+    "creatorName": "The Chromatic Music Teacher",
+    "creatorUrl": "https://www.youtube.com/c/TheChromaticMusicTeacher",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "The Chromatic Music Teacher",
+    "storeUrl": "https://www.youtube.com/c/TheChromaticMusicTeacher",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.824Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "7a7ecc97a6bd89551fe1",
+    "email": "tobiteaches@gmail.com",
+    "creatorName": "Hey.com Review",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Hey.com Review",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.824Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "9b26455274f8b72721f4",
+    "email": "doriankof@gmail.com",
+    "creatorName": "Chris_F / X",
+    "creatorUrl": "https://x.com/Chris_F_22",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "Chris_F / X",
+    "storeUrl": "https://x.com/Chris_F_22",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.824Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "34fd8c0ef9487e0fd118",
+    "email": "robotranchkansas@gmail.com",
+    "creatorName": "Guardbro's Field Desk",
+    "creatorUrl": "https://www.youtube.com/channel/UCP2HuOCArqZtyqrndWtF6Dw",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Guardbro's Field Desk",
+    "storeUrl": "https://www.youtube.com/channel/UCP2HuOCArqZtyqrndWtF6Dw",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:28.824Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2955bd9884feb3b8db32",
+    "email": "audioangelinc@gmail.com",
+    "creatorName": "INIKO",
+    "creatorUrl": "https://www.instagram.com/in.iko",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "INIKO",
+    "storeUrl": "https://www.instagram.com/in.iko",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-05T23:15:29.200Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "ace8f5a949a9359ded99",
+    "email": "press@cloudimperiumgames.com",
+    "creatorName": "Roberts Space Industries",
+    "creatorUrl": "https://robertsspaceindustries.com",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "Roberts Space Industries",
+    "storeUrl": "https://robertsspaceindustries.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-05T23:17:11.495Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
