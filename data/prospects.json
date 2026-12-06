@@ -12342,10 +12342,11 @@
     "storeUrl": "https://www.youtube.com/shorts/cPHEDDUxaUI",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.124Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T21:56:26.027Z"
   },
   {
     "id": "58773c0c36aac8edc2ea",
@@ -12358,10 +12359,11 @@
     "storeUrl": "https://youtu.be/BQ3XZvg4TBI",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.126Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T21:57:11.763Z"
   },
   {
     "id": "acb304390c70443b023c",
@@ -12374,10 +12376,11 @@
     "storeUrl": "https://bsky.app/profile/caddicarus.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.127Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T21:57:57.461Z"
   },
   {
     "id": "f3658bc201e1f6cfac6c",
@@ -12390,10 +12393,11 @@
     "storeUrl": "https://www.youtube.com/c/ellakatherine",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.551Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T21:58:43.139Z"
   },
   {
     "id": "d41c19b172fd5c56d00f",
@@ -12406,10 +12410,11 @@
     "storeUrl": "https://www.instagram.com/accordingtoamber1",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.551Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T21:59:28.863Z"
   },
   {
     "id": "2f849a26df36622da7c0",
@@ -12422,10 +12427,11 @@
     "storeUrl": "https://www.youtube.com/c/TheChromaticMusicTeacher",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.824Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:00:14.657Z"
   },
   {
     "id": "7a7ecc97a6bd89551fe1",
@@ -12438,10 +12444,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.824Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:01:00.236Z"
   },
   {
     "id": "9b26455274f8b72721f4",
@@ -12454,10 +12461,11 @@
     "storeUrl": "https://x.com/Chris_F_22",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.824Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:01:45.919Z"
   },
   {
     "id": "34fd8c0ef9487e0fd118",
@@ -12470,10 +12478,11 @@
     "storeUrl": "https://www.youtube.com/channel/UCP2HuOCArqZtyqrndWtF6Dw",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:28.824Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:02:31.671Z"
   },
   {
     "id": "2955bd9884feb3b8db32",
@@ -12486,10 +12495,11 @@
     "storeUrl": "https://www.instagram.com/in.iko",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-05T23:15:29.200Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:03:17.383Z"
   },
   {
     "id": "ace8f5a949a9359ded99",
@@ -12502,10 +12512,11 @@
     "storeUrl": "https://robertsspaceindustries.com",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-05T23:17:11.495Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:04:03.115Z"
   },
   {
     "id": "d1e0b64da50955c81d7d",
@@ -12518,10 +12529,11 @@
     "storeUrl": "https://open.spotify.com/show/1ZnKk0fDzKaQlgb34SBOMa",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T03:58:21.180Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:04:48.653Z"
   },
   {
     "id": "bd8c313d97362b0b2fc3",
@@ -12534,10 +12546,11 @@
     "storeUrl": "https://www.youtube.com/shorts/3LyTZ3gKzGQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T03:58:21.458Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:05:34.443Z"
   },
   {
     "id": "8ab9ad3f45f93891cc70",
@@ -12550,10 +12563,11 @@
     "storeUrl": "https://www.youtube.com/shorts/zI81NT9KiLA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T03:58:22.023Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:06:20.168Z"
   },
   {
     "id": "f2f172b819f596de7f3e",
@@ -12566,10 +12580,11 @@
     "storeUrl": "https://www.youtube.com/shorts/4WFwSPwDLEM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T03:58:22.023Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:07:05.915Z"
   },
   {
     "id": "b0bde0e7ebd553201716",
@@ -12582,10 +12597,11 @@
     "storeUrl": "https://bsky.app/profile/sharyap.com",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:12.058Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:07:51.647Z"
   },
   {
     "id": "7a5484e0dce5e1c77845",
@@ -12598,10 +12614,11 @@
     "storeUrl": "https://bsky.app/profile/sharyap.com",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:12.059Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:08:37.331Z"
   },
   {
     "id": "dc23a253900887dd1a46",
@@ -12614,10 +12631,11 @@
     "storeUrl": "https://www.instagram.com/by_jinseok",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:12.341Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:09:23.065Z"
   },
   {
     "id": "647902e412f746b25d41",
@@ -12630,10 +12648,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:12.341Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:10:08.704Z"
   },
   {
     "id": "9c6725ff07977f5103e3",
@@ -12646,10 +12665,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:12.691Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:10:54.282Z"
   },
   {
     "id": "8aeeb5a4c6086b3a3763",
@@ -12662,10 +12682,11 @@
     "storeUrl": "https://www.youtube.com/shorts/-7trsQNTmIk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:13.054Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:11:39.959Z"
   },
   {
     "id": "8803584064f68bb91242",
@@ -12678,10 +12699,11 @@
     "storeUrl": "https://www.youtube.com/shorts/tv_NPxMMu_A",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:13.054Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:12:25.708Z"
   },
   {
     "id": "4d4d27d92f204329870c",
@@ -12694,9 +12716,100 @@
     "storeUrl": "https://www.youtube.com/shorts/uoUCt8t4VkE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T13:28:13.055Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-06T13:42:20.655Z"
+    "approvedAt": "2026-12-06T13:42:20.655Z",
+    "lastSentAt": "2026-12-06T22:13:11.284Z"
+  },
+  {
+    "id": "c17002da186d23799f05",
+    "email": "giantbomb@realxrare.com",
+    "creatorName": "Giant Bomb",
+    "creatorUrl": "https://bsky.app/profile/giantbomb.com",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "Giant Bomb",
+    "storeUrl": "https://bsky.app/profile/giantbomb.com",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T21:52:21.783Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "37e81044deaa9ba0fac3",
+    "email": "media@giantbomb.com",
+    "creatorName": "Giant Bomb",
+    "creatorUrl": "https://bsky.app/profile/giantbomb.com",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "Giant Bomb",
+    "storeUrl": "https://bsky.app/profile/giantbomb.com",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T21:52:21.783Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "58fe6c67e96da208a280",
+    "email": "nadexebusiness@gmail.com",
+    "creatorName": "Nade TNB / X",
+    "creatorUrl": "https://x.com/NadeGrinds",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "Nade TNB / X",
+    "storeUrl": "https://x.com/NadeGrinds",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T21:52:21.785Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "15dabb7e5e6447386fcf",
+    "email": "crossthreadgaragellc@gmail.com",
+    "creatorName": "Crossthread Garage & Salvage",
+    "creatorUrl": "https://www.youtube.com/@Xthreadgarage",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Crossthread Garage & Salvage",
+    "storeUrl": "https://www.youtube.com/@Xthreadgarage",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T21:52:22.325Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f95a7a911e86a3679874",
+    "email": "business.ghilliemaster@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/CR2eblpZyRs",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/CR2eblpZyRs",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T21:52:22.706Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "24470db7a5803ba81cf7",
+    "email": "info@kakeking.com",
+    "creatorName": "CorterriusAllen",
+    "creatorUrl": "https://www.instagram.com/dacakegoat",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "CorterriusAllen",
+    "storeUrl": "https://www.instagram.com/dacakegoat",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T21:52:22.706Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
