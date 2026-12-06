@@ -130,5 +130,53 @@
     "storeUrl": "https://robertsspaceindustries.com",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-05T23:17:11.495Z"
+  },
+  {
+    "id": "d1e0b64da50955c81d7d",
+    "email": "contacttetpod@gmail.com",
+    "audience": "creator",
+    "creatorName": "The Encounter Table",
+    "creatorUrl": "https://open.spotify.com/show/1ZnKk0fDzKaQlgb34SBOMa",
+    "creatorType": "podcaster",
+    "storeName": "The Encounter Table",
+    "storeUrl": "https://open.spotify.com/show/1ZnKk0fDzKaQlgb34SBOMa",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T03:58:21.180Z"
+  },
+  {
+    "id": "bd8c313d97362b0b2fc3",
+    "email": "malcolmbaytuh@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/3LyTZ3gKzGQ",
+    "creatorType": "youtuber",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/3LyTZ3gKzGQ",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T03:58:21.458Z"
+  },
+  {
+    "id": "8ab9ad3f45f93891cc70",
+    "email": "velzarisbusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/zI81NT9KiLA",
+    "creatorType": "youtuber",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/zI81NT9KiLA",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T03:58:22.023Z"
+  },
+  {
+    "id": "f2f172b819f596de7f3e",
+    "email": "thegamingresume@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/4WFwSPwDLEM",
+    "creatorType": "youtuber",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/4WFwSPwDLEM",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-06T03:58:22.023Z"
   }
 ]
