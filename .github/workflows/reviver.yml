@@ -1,9 +1,7 @@
 name: 24/7 GPU Worker Watchdog & Proactive Auto-Revival
 
 on:
-  schedule:
     # Runs every 20 minutes around the clock
-    - cron: '*/20 * * * *'
   workflow_dispatch:
 
 jobs:
