@@ -12733,9 +12733,10 @@
     "storeUrl": "https://bsky.app/profile/giantbomb.com",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T21:52:21.783Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "37e81044deaa9ba0fac3",
@@ -12748,9 +12749,10 @@
     "storeUrl": "https://bsky.app/profile/giantbomb.com",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T21:52:21.783Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "58fe6c67e96da208a280",
@@ -12763,9 +12765,10 @@
     "storeUrl": "https://x.com/NadeGrinds",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T21:52:21.785Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "15dabb7e5e6447386fcf",
@@ -12778,9 +12781,10 @@
     "storeUrl": "https://www.youtube.com/@Xthreadgarage",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T21:52:22.325Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "f95a7a911e86a3679874",
@@ -12793,9 +12797,10 @@
     "storeUrl": "https://www.youtube.com/shorts/CR2eblpZyRs",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T21:52:22.706Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "24470db7a5803ba81cf7",
@@ -12808,9 +12813,10 @@
     "storeUrl": "https://www.instagram.com/dacakegoat",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-06T21:52:22.706Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "5e2a1dd32342e8b01a30",
@@ -12823,9 +12829,10 @@
     "storeUrl": "https://www.youtube.com/@ToniBryanneTV",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-07T03:28:46.713Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "a2840448378193cd438d",
@@ -12838,9 +12845,10 @@
     "storeUrl": "https://www.instagram.com/404proofpodcast",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-07T03:28:47.078Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "e209e86feed04bb30a82",
@@ -12853,9 +12861,10 @@
     "storeUrl": "https://www.youtube.com/shorts/9trgM0ywBB8",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-07T03:28:47.079Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   },
   {
     "id": "02e25937b6a022f4260e",
@@ -12868,8 +12877,9 @@
     "storeUrl": "https://www.instagram.com/bigtexgolf",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-07T03:28:47.079Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-07T03:37:00.731Z"
   }
 ]
