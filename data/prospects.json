@@ -12971,9 +12971,10 @@
     "storeUrl": "https://www.youtube.com/c/MikeShake/about",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-08T04:26:53.697Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-08T05:10:56.548Z"
   },
   {
     "id": "185047b42fb3dd5f8970",
@@ -12986,9 +12987,10 @@
     "storeUrl": "https://x.com/PAPAxC4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-08T04:26:53.966Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-08T05:10:56.548Z"
   },
   {
     "id": "b85e8555ae2a4356fb5f",
@@ -13001,9 +13003,10 @@
     "storeUrl": "https://www.instagram.com/reel/DbCjKobvDLH",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-08T04:26:53.967Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-08T05:10:56.548Z"
   },
   {
     "id": "9cb1d14ad8e60e65e878",
@@ -13016,9 +13019,10 @@
     "storeUrl": "https://www.youtube.com/@Mondi7",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-08T04:26:54.556Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-08T05:10:56.548Z"
   },
   {
     "id": "5a29e796dc074e39f7cf",
@@ -13031,9 +13035,10 @@
     "storeUrl": "https://www.youtube.com/channel/UC9yCYZfNqYTKfPxbxe2GwAA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-08T04:26:54.556Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-08T05:10:56.548Z"
   },
   {
     "id": "91648e91f712f8ad9eb8",
@@ -13046,9 +13051,10 @@
     "storeUrl": "https://music.youtube.com/podcast/oBMOjYoG-bU",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-08T04:26:54.557Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-08T05:10:56.548Z"
   },
   {
     "id": "529cec394582d23cd60a",
@@ -13061,8 +13067,9 @@
     "storeUrl": "https://www.youtube.com/shorts/LTlyf11_PVo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-08T04:26:54.837Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-08T05:10:56.548Z"
   }
 ]
