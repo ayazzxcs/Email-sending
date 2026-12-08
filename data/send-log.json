@@ -6102,5 +6102,33 @@
     "status": "sent",
     "sentAt": "2026-12-07T15:28:14.148Z",
     "messageId": "<cbf1296b-708c-ceb0-0fcf-f072684b11bf@quvirl.com>"
+  },
+  {
+    "prospectId": "eccf5459af24cb7e61dc",
+    "email": "tarvould@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-08T04:31:39.008Z",
+    "messageId": "<b0a2716b-7f3f-f4c4-a82d-9178f91f1e2a@quvirl.com>"
+  },
+  {
+    "prospectId": "89bb6e5463325c35a769",
+    "email": "waatzdeveloper@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-08T04:32:24.656Z",
+    "messageId": "<243d9ebc-9150-b7b3-8ebf-9c90e9aab0b3@quvirl.com>"
+  },
+  {
+    "prospectId": "49bc3b4d09f1534f5be7",
+    "email": "kafrogaming@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-08T04:33:10.285Z",
+    "messageId": "<b2a6786c-15bb-19de-388d-d603684430c8@quvirl.com>"
+  },
+  {
+    "prospectId": "d25ef8457d0135a59374",
+    "email": "doaenel@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-08T04:33:55.936Z",
+    "messageId": "<f7440680-7eb7-84f6-551c-151707cddc66@quvirl.com>"
   }
 ]
