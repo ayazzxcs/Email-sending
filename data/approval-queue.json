@@ -1,1 +1,146 @@
-[]
+[
+  {
+    "id": "20b518c317b8abc63c40",
+    "email": "kelseyswaybusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "Kelsey's Way",
+    "creatorUrl": "https://www.youtube.com/@KelseysWay",
+    "creatorType": "youtuber",
+    "storeName": "Kelsey's Way",
+    "storeUrl": "https://www.youtube.com/@KelseysWay",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-08T16:42:45.343Z"
+  },
+  {
+    "id": "8427232d9220312f28ad",
+    "email": "supperwithsylvia@gmail.com",
+    "audience": "creator",
+    "creatorName": "Supper With Sylvia",
+    "creatorUrl": "https://www.supperwithsylvia.com",
+    "creatorType": "podcaster",
+    "storeName": "Supper With Sylvia",
+    "storeUrl": "https://www.supperwithsylvia.com",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-08T16:42:48.178Z"
+  },
+  {
+    "id": "77bbf1aadc2a0799228f",
+    "email": "livbria@gmail.com",
+    "audience": "creator",
+    "creatorName": "Podcast",
+    "creatorUrl": "https://www.livvinmedia.com/podcast",
+    "creatorType": "podcaster",
+    "storeName": "Podcast",
+    "storeUrl": "https://www.livvinmedia.com/podcast",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-08T16:42:48.178Z"
+  },
+  {
+    "id": "718e993b530a88407ec6",
+    "email": "livvinforfoodpod@gmail.com",
+    "audience": "creator",
+    "creatorName": "Podcast",
+    "creatorUrl": "https://www.livvinmedia.com/podcast",
+    "creatorType": "podcaster",
+    "storeName": "Podcast",
+    "storeUrl": "https://www.livvinmedia.com/podcast",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-08T16:42:48.178Z"
+  },
+  {
+    "id": "3a69e0a981a1a3075e5f",
+    "email": "fearmeoutpodcast@gmail.com",
+    "audience": "creator",
+    "creatorName": "Dr. Dana's Mission",
+    "creatorUrl": "https://www.fearmeoutpodcast.com/the-mission-of-the-fear-me-out-podcasts",
+    "creatorType": "podcaster",
+    "storeName": "Dr. Dana's Mission",
+    "storeUrl": "https://www.fearmeoutpodcast.com/the-mission-of-the-fear-me-out-podcasts",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-08T16:42:48.178Z"
+  },
+  {
+    "id": "0b147e2673db4f111278",
+    "email": "alpha8audio@gmail.com",
+    "audience": "creator",
+    "creatorName": "Press Kit",
+    "creatorUrl": "https://alpha8audio.com/media-kit",
+    "creatorType": "podcaster",
+    "storeName": "Press Kit",
+    "storeUrl": "https://alpha8audio.com/media-kit",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-08T16:42:48.178Z"
+  },
+  {
+    "id": "3d15e0bf8192d835763b",
+    "email": "thehoyaunderground@gmail.com",
+    "audience": "creator",
+    "creatorName": "Welcome To The Hoya Underground!",
+    "creatorUrl": "https://rss.com/podcasts/the-hoya-underground/2590325",
+    "creatorType": "podcaster",
+    "storeName": "Welcome To The Hoya Underground!",
+    "storeUrl": "https://rss.com/podcasts/the-hoya-underground/2590325",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-08T16:42:48.179Z"
+  },
+  {
+    "id": "0c01c2d6841bbeaf865b",
+    "email": "iliana@blazeentertainmentgroup.com",
+    "audience": "creator",
+    "creatorName": "Supper With Sylvia",
+    "creatorUrl": "https://www.supperwithsylvia.com",
+    "creatorType": "podcaster",
+    "storeName": "Supper With Sylvia",
+    "storeUrl": "https://www.supperwithsylvia.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-08T16:47:19.070Z"
+  },
+  {
+    "id": "503d188d811d5b4ab3e4",
+    "email": "livvinmedia@gmail.com",
+    "audience": "creator",
+    "creatorName": "Podcast",
+    "creatorUrl": "https://www.livvinmedia.com/podcast",
+    "creatorType": "podcaster",
+    "storeName": "Podcast",
+    "storeUrl": "https://www.livvinmedia.com/podcast",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-08T16:47:33.361Z"
+  },
+  {
+    "id": "ae79f774e5bcfce281d1",
+    "email": "info@mysite.com",
+    "audience": "creator",
+    "creatorName": "Fear Me Out Podcast",
+    "creatorUrl": "https://www.fearmeoutpodcast.com/the-mission-of-the-fear-me-out-podcasts",
+    "creatorType": "podcaster",
+    "storeName": "Fear Me Out Podcast",
+    "storeUrl": "https://www.fearmeoutpodcast.com/the-mission-of-the-fear-me-out-podcasts",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-08T16:47:35.739Z"
+  },
+  {
+    "id": "afe2bf498493a5a77578",
+    "email": "booksmeek@gmail.com",
+    "audience": "creator",
+    "creatorName": "Podcasts",
+    "creatorUrl": "https://tymekaconey.net/podcasts",
+    "creatorType": "podcaster",
+    "storeName": "Podcasts",
+    "storeUrl": "https://tymekaconey.net/podcasts",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-08T16:47:42.192Z"
+  },
+  {
+    "id": "5306a0fbd51117678b8f",
+    "email": "humedpod@gmail.com",
+    "audience": "creator",
+    "creatorName": "Media",
+    "creatorUrl": "https://www.humedpod.com/media",
+    "creatorType": "podcaster",
+    "storeName": "Media",
+    "storeUrl": "https://www.humedpod.com/media",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-08T16:47:43.876Z"
+  }
+]
