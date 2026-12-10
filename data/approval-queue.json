@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7fc6f4d0a14b23e6778b",
+    "email": "zimtechguy@gmail.com",
+    "audience": "creator",
+    "creatorName": "Zimtechguy",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "storeName": "Zimtechguy",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-10T06:52:59.030Z"
+  },
+  {
+    "id": "a3b4b90d83e0ec30f284",
+    "email": "mooseoncaffeinebusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/rjEUY9ZPXvo",
+    "creatorType": "youtuber",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/rjEUY9ZPXvo",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-10T06:52:59.422Z"
+  }
+]
