@@ -13498,9 +13498,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-10T06:52:59.030Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T00:21:50.205Z"
   },
   {
     "id": "a3b4b90d83e0ec30f284",
@@ -13513,9 +13514,10 @@
     "storeUrl": "https://www.youtube.com/shorts/rjEUY9ZPXvo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-10T06:52:59.422Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T00:21:50.205Z"
   },
   {
     "id": "ca42a811da8face79902",
@@ -13528,9 +13530,10 @@
     "storeUrl": "https://m.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:07.607Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T00:21:50.205Z"
   },
   {
     "id": "a86916720828ec7ce2b9",
@@ -13543,9 +13546,10 @@
     "storeUrl": "https://x.com/TTLYTEALA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:08.705Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T00:21:50.205Z"
   },
   {
     "id": "decde5010da9a07a7e25",
@@ -13558,9 +13562,10 @@
     "storeUrl": "https://www.youtube.com/@artchad",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:08.705Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T00:21:50.205Z"
   },
   {
     "id": "6eb0a98f02b8958060f4",
@@ -13573,8 +13578,9 @@
     "storeUrl": "https://www.youtube.com/shorts/m-t9Sg3lXXY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:08.705Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T00:21:50.205Z"
   }
 ]
