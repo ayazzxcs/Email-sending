@@ -13498,10 +13498,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-10T06:52:59.030Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T00:21:50.205Z"
+    "approvedAt": "2026-12-11T00:21:50.205Z",
+    "lastSentAt": "2026-12-11T15:05:30.002Z"
   },
   {
     "id": "a3b4b90d83e0ec30f284",
@@ -13514,10 +13515,11 @@
     "storeUrl": "https://www.youtube.com/shorts/rjEUY9ZPXvo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-10T06:52:59.422Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T00:21:50.205Z"
+    "approvedAt": "2026-12-11T00:21:50.205Z",
+    "lastSentAt": "2026-12-11T15:06:15.853Z"
   },
   {
     "id": "ca42a811da8face79902",
@@ -13530,10 +13532,11 @@
     "storeUrl": "https://m.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:07.607Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T00:21:50.205Z"
+    "approvedAt": "2026-12-11T00:21:50.205Z",
+    "lastSentAt": "2026-12-11T15:07:01.641Z"
   },
   {
     "id": "a86916720828ec7ce2b9",
@@ -13546,10 +13549,11 @@
     "storeUrl": "https://x.com/TTLYTEALA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:08.705Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T00:21:50.205Z"
+    "approvedAt": "2026-12-11T00:21:50.205Z",
+    "lastSentAt": "2026-12-11T15:07:47.361Z"
   },
   {
     "id": "decde5010da9a07a7e25",
@@ -13562,10 +13566,11 @@
     "storeUrl": "https://www.youtube.com/@artchad",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:08.705Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T00:21:50.205Z"
+    "approvedAt": "2026-12-11T00:21:50.205Z",
+    "lastSentAt": "2026-12-11T15:08:33.051Z"
   },
   {
     "id": "6eb0a98f02b8958060f4",
@@ -13578,9 +13583,112 @@
     "storeUrl": "https://www.youtube.com/shorts/m-t9Sg3lXXY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T00:09:08.705Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T00:21:50.205Z"
+    "approvedAt": "2026-12-11T00:21:50.205Z",
+    "lastSentAt": "2026-12-11T15:09:18.781Z"
+  },
+  {
+    "id": "8a9ed0fbbf3b382556dd",
+    "email": "contactleiakai@gmail.com",
+    "creatorName": "Leia",
+    "creatorUrl": "https://www.twitch.tv/leia",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "Leia",
+    "storeUrl": "https://www.twitch.tv/leia",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-11T15:01:44.663Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "7bee1245d85707ac3769",
+    "email": "carterandersoncomedy@gmail.com",
+    "creatorName": "carterandersoncomedy Official",
+    "creatorUrl": "https://linktr.ee/carterandersoncomedy",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "carterandersoncomedy Official",
+    "storeUrl": "https://linktr.ee/carterandersoncomedy",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-11T15:01:44.664Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "0d7d8329f411242fc64a",
+    "email": "inquiries.javan@gmail.com",
+    "creatorName": "Daniel Javan",
+    "creatorUrl": "https://www.youtube.com/channel/UCOJ-M8LDhb5NSV6Q9dvLrYg",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Daniel Javan",
+    "storeUrl": "https://www.youtube.com/channel/UCOJ-M8LDhb5NSV6Q9dvLrYg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-11T15:01:44.664Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a7c1cbd41e22be6dcc95",
+    "email": "om.kripp@gmail.com",
+    "creatorName": "Kripparrian",
+    "creatorUrl": "https://x.com/Kripparrian",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Kripparrian",
+    "storeUrl": "https://x.com/Kripparrian",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-11T15:01:45.243Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f0bfaa8148a7d2730618",
+    "email": "light88mail@gmail.com",
+    "creatorName": "Light 88",
+    "creatorUrl": "https://x.com/Light_88_/status/2098064200815845854",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Light 88",
+    "storeUrl": "https://x.com/Light_88_/status/2098064200815845854",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-11T15:01:45.243Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "6699ffc45576e0f2c068",
+    "email": "hpduketv@gmail.com",
+    "creatorName": "HpDuke / X",
+    "creatorUrl": "https://x.com/HpDukeTV",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "HpDuke / X",
+    "storeUrl": "https://x.com/HpDukeTV",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-11T15:01:45.572Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "581e246cd4fd9bc5b091",
+    "email": "info@123petproducts.com",
+    "storeName": "Contact – 123 Pet Store",
+    "storeUrl": "https://123petstore.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-11T15:04:39.302Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
