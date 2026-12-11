@@ -13600,9 +13600,10 @@
     "storeUrl": "https://www.twitch.tv/leia",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:44.663Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T16:32:49.500Z"
   },
   {
     "id": "7bee1245d85707ac3769",
@@ -13615,9 +13616,10 @@
     "storeUrl": "https://linktr.ee/carterandersoncomedy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:44.664Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T16:32:49.500Z"
   },
   {
     "id": "0d7d8329f411242fc64a",
@@ -13630,9 +13632,10 @@
     "storeUrl": "https://www.youtube.com/channel/UCOJ-M8LDhb5NSV6Q9dvLrYg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:44.664Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T16:32:49.500Z"
   },
   {
     "id": "a7c1cbd41e22be6dcc95",
@@ -13645,9 +13648,10 @@
     "storeUrl": "https://x.com/Kripparrian",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:45.243Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T16:32:49.500Z"
   },
   {
     "id": "f0bfaa8148a7d2730618",
@@ -13660,9 +13664,10 @@
     "storeUrl": "https://x.com/Light_88_/status/2098064200815845854",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:45.243Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T16:32:49.500Z"
   },
   {
     "id": "6699ffc45576e0f2c068",
@@ -13675,9 +13680,10 @@
     "storeUrl": "https://x.com/HpDukeTV",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:45.572Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T16:32:49.500Z"
   },
   {
     "id": "581e246cd4fd9bc5b091",
@@ -13687,8 +13693,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-11T15:04:39.302Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-11T16:32:49.500Z"
   }
 ]
