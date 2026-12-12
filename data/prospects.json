@@ -13716,9 +13716,10 @@
     "storeUrl": "https://open.spotify.com/show/2bUboXOrbKyAaf0GzouJ7k",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-12T07:43:15.593Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "f8e3f590c72e8565bb25",
@@ -13731,9 +13732,10 @@
     "storeUrl": "https://x.com/sportstalkmatt/status/2130774652289196282",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-12T07:43:15.852Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "05ce0fb6c7b5efcdce6b",
@@ -13746,9 +13748,10 @@
     "storeUrl": "https://www.instagram.com/p/DehTQgFIBHU",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-12T07:43:15.852Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "59ab21b22f7ea58c54dd",
@@ -13761,9 +13764,10 @@
     "storeUrl": "https://www.instagram.com/p/DehTQgFIBHU",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-12T07:43:15.852Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "2d2aa5889d1f12d9c61a",
@@ -13776,9 +13780,10 @@
     "storeUrl": "http://www.reallovepodcast.com/contact",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-12T07:43:15.853Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "dbedfce0af890144ef07",
@@ -13791,9 +13796,10 @@
     "storeUrl": "https://podscan.fm/podcasts/the-wellness-cafe",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-12T07:48:50.925Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "d03025aa17a56173f7ce",
@@ -13806,9 +13812,10 @@
     "storeUrl": "https://podscan.fm/podcasts/the-wellness-cafe",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-12T07:48:50.926Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "13070dff94c8f700855a",
@@ -13821,9 +13828,10 @@
     "storeUrl": "https://www.iheart.com/podcast/867-the-wellness-cafe-108670587",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-12T07:48:55.411Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "ff62a901c96156c6036b",
@@ -13836,9 +13844,10 @@
     "storeUrl": "https://mindfulpracticepodcast.org/events",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-12T07:48:57.760Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   },
   {
     "id": "b9befab2932fcb82708b",
@@ -13851,8 +13860,9 @@
     "storeUrl": "https://events.humanitix.com/talking-taiwan-2026-fundraising-gala",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-12T07:49:10.747Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-12T08:50:10.995Z"
   }
 ]
