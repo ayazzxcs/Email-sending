@@ -13600,10 +13600,11 @@
     "storeUrl": "https://www.twitch.tv/leia",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:44.663Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T16:32:49.500Z"
+    "approvedAt": "2026-12-11T16:32:49.500Z",
+    "lastSentAt": "2026-12-12T07:49:14.454Z"
   },
   {
     "id": "7bee1245d85707ac3769",
@@ -13616,10 +13617,11 @@
     "storeUrl": "https://linktr.ee/carterandersoncomedy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:44.664Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T16:32:49.500Z"
+    "approvedAt": "2026-12-11T16:32:49.500Z",
+    "lastSentAt": "2026-12-12T07:50:00.020Z"
   },
   {
     "id": "0d7d8329f411242fc64a",
@@ -13632,10 +13634,11 @@
     "storeUrl": "https://www.youtube.com/channel/UCOJ-M8LDhb5NSV6Q9dvLrYg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:44.664Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T16:32:49.500Z"
+    "approvedAt": "2026-12-11T16:32:49.500Z",
+    "lastSentAt": "2026-12-12T07:50:45.574Z"
   },
   {
     "id": "a7c1cbd41e22be6dcc95",
@@ -13648,10 +13651,11 @@
     "storeUrl": "https://x.com/Kripparrian",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:45.243Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T16:32:49.500Z"
+    "approvedAt": "2026-12-11T16:32:49.500Z",
+    "lastSentAt": "2026-12-12T07:51:31.169Z"
   },
   {
     "id": "f0bfaa8148a7d2730618",
@@ -13664,10 +13668,11 @@
     "storeUrl": "https://x.com/Light_88_/status/2098064200815845854",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:45.243Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T16:32:49.500Z"
+    "approvedAt": "2026-12-11T16:32:49.500Z",
+    "lastSentAt": "2026-12-12T07:52:16.789Z"
   },
   {
     "id": "6699ffc45576e0f2c068",
@@ -13680,10 +13685,11 @@
     "storeUrl": "https://x.com/HpDukeTV",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-11T15:01:45.572Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T16:32:49.500Z"
+    "approvedAt": "2026-12-11T16:32:49.500Z",
+    "lastSentAt": "2026-12-12T07:53:02.382Z"
   },
   {
     "id": "581e246cd4fd9bc5b091",
@@ -13693,9 +13699,160 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-11T15:04:39.302Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-11T16:32:49.500Z"
+    "approvedAt": "2026-12-11T16:32:49.500Z",
+    "lastSentAt": "2026-12-12T07:53:48.005Z"
+  },
+  {
+    "id": "ef06485578e560c179a4",
+    "email": "betweentheworldspodcast@gmail.com.contributors",
+    "creatorName": "Between the Worlds Podcast",
+    "creatorUrl": "https://open.spotify.com/show/2bUboXOrbKyAaf0GzouJ7k",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Between the Worlds Podcast",
+    "storeUrl": "https://open.spotify.com/show/2bUboXOrbKyAaf0GzouJ7k",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-12T07:43:15.593Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f8e3f590c72e8565bb25",
+    "email": "openinglinemedia@gmail.com",
+    "creatorName": "Sportstalkmatt",
+    "creatorUrl": "https://x.com/sportstalkmatt/status/2130774652289196282",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Sportstalkmatt",
+    "storeUrl": "https://x.com/sportstalkmatt/status/2130774652289196282",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-12T07:43:15.852Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "05ce0fb6c7b5efcdce6b",
+    "email": "rbennett@harfordcountyliving.com",
+    "creatorName": "DehTQgFIBHU",
+    "creatorUrl": "https://www.instagram.com/p/DehTQgFIBHU",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "DehTQgFIBHU",
+    "storeUrl": "https://www.instagram.com/p/DehTQgFIBHU",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-12T07:43:15.852Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "59ab21b22f7ea58c54dd",
+    "email": "doorchime251@gmail.com",
+    "creatorName": "DehTQgFIBHU",
+    "creatorUrl": "https://www.instagram.com/p/DehTQgFIBHU",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "DehTQgFIBHU",
+    "storeUrl": "https://www.instagram.com/p/DehTQgFIBHU",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-12T07:43:15.852Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2d2aa5889d1f12d9c61a",
+    "email": "reallovepodcast@gmail.com",
+    "creatorName": "Contact Us",
+    "creatorUrl": "http://www.reallovepodcast.com/contact",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Contact Us",
+    "storeUrl": "http://www.reallovepodcast.com/contact",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-12T07:43:15.853Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "dbedfce0af890144ef07",
+    "email": "arvid@podscan.fm",
+    "creatorName": "The Wellness Cafe Podcast",
+    "creatorUrl": "https://podscan.fm/podcasts/the-wellness-cafe",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "The Wellness Cafe Podcast",
+    "storeUrl": "https://podscan.fm/podcasts/the-wellness-cafe",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-12T07:48:50.925Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d03025aa17a56173f7ce",
+    "email": "qxzkvjwmyhqxzkvj@qxzkv.com",
+    "creatorName": "The Wellness Cafe Podcast",
+    "creatorUrl": "https://podscan.fm/podcasts/the-wellness-cafe",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "The Wellness Cafe Podcast",
+    "storeUrl": "https://podscan.fm/podcasts/the-wellness-cafe",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-12T07:48:50.926Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "13070dff94c8f700855a",
+    "email": "popsockmedia@proton.me",
+    "creatorName": "The Wellness Cafe Podcast",
+    "creatorUrl": "https://www.iheart.com/podcast/867-the-wellness-cafe-108670587",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "The Wellness Cafe Podcast",
+    "storeUrl": "https://www.iheart.com/podcast/867-the-wellness-cafe-108670587",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-12T07:48:55.411Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "ff62a901c96156c6036b",
+    "email": "mindfulpracticepodcast26@gmail.com",
+    "creatorName": "Mindfulpracticepodcast",
+    "creatorUrl": "https://mindfulpracticepodcast.org/events",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Mindfulpracticepodcast",
+    "storeUrl": "https://mindfulpracticepodcast.org/events",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-12T07:48:57.760Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "b9befab2932fcb82708b",
+    "email": "order@humanitix.com",
+    "creatorName": "Events",
+    "creatorUrl": "https://events.humanitix.com/talking-taiwan-2026-fundraising-gala",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Events",
+    "storeUrl": "https://events.humanitix.com/talking-taiwan-2026-fundraising-gala",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-12T07:49:10.747Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
