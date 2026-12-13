@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "182ce0cfbed7deeb295e",
+    "email": "jeffkaaale@gmail.com",
+    "audience": "creator",
+    "creatorName": "Jeff Kaale",
+    "creatorUrl": "https://www.youtube.com/channel/UCdMKjBDlkIjuAgCSy4vqVfw",
+    "creatorType": "youtuber",
+    "storeName": "Jeff Kaale",
+    "storeUrl": "https://www.youtube.com/channel/UCdMKjBDlkIjuAgCSy4vqVfw",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-13T13:25:57.482Z"
+  },
+  {
+    "id": "a41cbea07ef815b8aff5",
+    "email": "defaultsage2020@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/5ySu7ITOYWI",
+    "creatorType": "youtuber",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/5ySu7ITOYWI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-13T13:25:58.116Z"
+  },
+  {
+    "id": "287bba73ec1dfca7a99f",
+    "email": "contact@videohighlight.com",
+    "audience": "creator",
+    "creatorName": "Videohighlight",
+    "creatorUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "creatorType": "influencer",
+    "storeName": "Videohighlight",
+    "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-13T13:27:09.881Z"
+  },
+  {
+    "id": "855bb08edda3989374c2",
+    "email": "contact@videohighlight.com\\",
+    "audience": "creator",
+    "creatorName": "Videohighlight",
+    "creatorUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "creatorType": "influencer",
+    "storeName": "Videohighlight",
+    "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-13T13:27:09.882Z"
+  },
+  {
+    "id": "089668b81c7ba1d58b0e",
+    "email": "hello@videohighlight.com",
+    "audience": "creator",
+    "creatorName": "Videohighlight",
+    "creatorUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "creatorType": "influencer",
+    "storeName": "Videohighlight",
+    "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-13T13:27:09.882Z"
+  }
+]

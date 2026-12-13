@@ -13886,10 +13886,11 @@
     "storeUrl": "https://www.twitch.tv/leighxp/about",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.164Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:28:25.182Z"
   },
   {
     "id": "21e290861116127d9632",
@@ -13902,10 +13903,11 @@
     "storeUrl": "https://www.tiktok.com/@everythingethan",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.165Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:29:11.398Z"
   },
   {
     "id": "fd0ab80bd10a2d49c40b",
@@ -13918,10 +13920,11 @@
     "storeUrl": "https://x.com/GuyThatDied",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.411Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:29:57.626Z"
   },
   {
     "id": "332c2017519f133be8c7",
@@ -13934,10 +13937,11 @@
     "storeUrl": "https://www.youtube.com/shorts/t5MevkhyzUk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.411Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:30:43.890Z"
   },
   {
     "id": "a04aca1085a5dfd90e88",
@@ -13950,10 +13954,11 @@
     "storeUrl": "https://www.youtube.com/shorts/i2t4sm_2Ta0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.649Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:31:30.100Z"
   },
   {
     "id": "d409d795782807c2bc40",
@@ -13966,10 +13971,11 @@
     "storeUrl": "https://music.youtube.com/podcast/CNgPob9hPO4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.649Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:32:16.360Z"
   },
   {
     "id": "5dad8018f166fc434acf",
@@ -13982,10 +13988,11 @@
     "storeUrl": "https://www.youtube.com/shorts/VSMol-tZCiU",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.649Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:33:02.612Z"
   },
   {
     "id": "617140395852577957dd",
@@ -13998,10 +14005,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.951Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:33:48.884Z"
   },
   {
     "id": "4b4d756597468b2019fe",
@@ -14014,9 +14022,85 @@
     "storeUrl": "https://www.youtube.com/shorts/fl6y9rw1BHQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.952Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T01:19:11.280Z"
+    "approvedAt": "2026-12-13T01:19:11.280Z",
+    "lastSentAt": "2026-12-13T13:34:35.126Z"
+  },
+  {
+    "id": "182ce0cfbed7deeb295e",
+    "email": "jeffkaaale@gmail.com",
+    "creatorName": "Jeff Kaale",
+    "creatorUrl": "https://www.youtube.com/channel/UCdMKjBDlkIjuAgCSy4vqVfw",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Jeff Kaale",
+    "storeUrl": "https://www.youtube.com/channel/UCdMKjBDlkIjuAgCSy4vqVfw",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-13T13:25:57.482Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a41cbea07ef815b8aff5",
+    "email": "defaultsage2020@gmail.com",
+    "creatorName": "Shorts",
+    "creatorUrl": "https://www.youtube.com/shorts/5ySu7ITOYWI",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Shorts",
+    "storeUrl": "https://www.youtube.com/shorts/5ySu7ITOYWI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-13T13:25:58.116Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "287bba73ec1dfca7a99f",
+    "email": "contact@videohighlight.com",
+    "creatorName": "Videohighlight",
+    "creatorUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Videohighlight",
+    "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-13T13:27:09.881Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "855bb08edda3989374c2",
+    "email": "contact@videohighlight.com\\",
+    "creatorName": "Videohighlight",
+    "creatorUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Videohighlight",
+    "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-13T13:27:09.882Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "089668b81c7ba1d58b0e",
+    "email": "hello@videohighlight.com",
+    "creatorName": "Videohighlight",
+    "creatorUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Videohighlight",
+    "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-13T13:27:09.882Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
