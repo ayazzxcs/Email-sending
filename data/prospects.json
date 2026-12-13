@@ -13886,9 +13886,10 @@
     "storeUrl": "https://www.twitch.tv/leighxp/about",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.164Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "21e290861116127d9632",
@@ -13901,9 +13902,10 @@
     "storeUrl": "https://www.tiktok.com/@everythingethan",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.165Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "fd0ab80bd10a2d49c40b",
@@ -13916,9 +13918,10 @@
     "storeUrl": "https://x.com/GuyThatDied",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.411Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "332c2017519f133be8c7",
@@ -13931,9 +13934,10 @@
     "storeUrl": "https://www.youtube.com/shorts/t5MevkhyzUk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.411Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "a04aca1085a5dfd90e88",
@@ -13946,9 +13950,10 @@
     "storeUrl": "https://www.youtube.com/shorts/i2t4sm_2Ta0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.649Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "d409d795782807c2bc40",
@@ -13961,9 +13966,10 @@
     "storeUrl": "https://music.youtube.com/podcast/CNgPob9hPO4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.649Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "5dad8018f166fc434acf",
@@ -13976,9 +13982,10 @@
     "storeUrl": "https://www.youtube.com/shorts/VSMol-tZCiU",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.649Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "617140395852577957dd",
@@ -13991,9 +13998,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.951Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   },
   {
     "id": "4b4d756597468b2019fe",
@@ -14006,8 +14014,9 @@
     "storeUrl": "https://www.youtube.com/shorts/fl6y9rw1BHQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T00:06:37.952Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T01:19:11.280Z"
   }
 ]
