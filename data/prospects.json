@@ -14039,9 +14039,10 @@
     "storeUrl": "https://www.youtube.com/channel/UCdMKjBDlkIjuAgCSy4vqVfw",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T13:25:57.482Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T14:36:39.308Z"
   },
   {
     "id": "a41cbea07ef815b8aff5",
@@ -14054,9 +14055,10 @@
     "storeUrl": "https://www.youtube.com/shorts/5ySu7ITOYWI",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T13:25:58.116Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T14:36:39.308Z"
   },
   {
     "id": "287bba73ec1dfca7a99f",
@@ -14069,9 +14071,10 @@
     "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-13T13:27:09.881Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T14:36:39.308Z"
   },
   {
     "id": "855bb08edda3989374c2",
@@ -14084,9 +14087,10 @@
     "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-13T13:27:09.882Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T14:36:39.308Z"
   },
   {
     "id": "089668b81c7ba1d58b0e",
@@ -14099,8 +14103,9 @@
     "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-13T13:27:09.882Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-13T14:36:39.308Z"
   }
 ]
