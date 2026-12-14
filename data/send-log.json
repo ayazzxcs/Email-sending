@@ -6606,5 +6606,47 @@
     "status": "sent",
     "sentAt": "2026-12-14T05:10:12.250Z",
     "messageId": "<6745d6d2-605b-b9a6-0624-21c40e4736a3@quvirl.com>"
+  },
+  {
+    "prospectId": "ce4e21e0486e10317690",
+    "email": "ishowspeed513@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T22:36:42.469Z",
+    "messageId": "<79010e06-559b-56d1-7deb-a274640ec7f5@quvirl.com>"
+  },
+  {
+    "prospectId": "20872bc65a3c98db20d9",
+    "email": "teamadamsaleh@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T22:37:28.162Z",
+    "messageId": "<98c1edea-2d6f-1b60-d61b-9350e2026807@quvirl.com>"
+  },
+  {
+    "prospectId": "fde15ea131623df204ab",
+    "email": "support@cartdna.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T22:38:13.745Z",
+    "messageId": "<eeb87ff7-1a88-0896-913f-0071e6200678@quvirl.com>"
+  },
+  {
+    "prospectId": "cacf2ca266f58d0ff54e",
+    "email": "support@cartdna.com\\",
+    "status": "error",
+    "sentAt": "2026-12-14T22:38:58.923Z",
+    "error": "Can't send mail - all recipients were rejected: 555-5.5.2 Syntax error, cannot decode response. For more information, go to\n555-5.5.2  https://support.google.com/a/answer/3221692 and review RFC 5321\n555 5.5.2 specifications. 6a1803df08f44-924235e478fsm2466916d6.18 - gsmtp"
+  },
+  {
+    "prospectId": "269c112b4baac3027201",
+    "email": "info@caa.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T22:39:44.476Z",
+    "messageId": "<16f27184-5ad4-c565-153c-91a5518b74fd@quvirl.com>"
+  },
+  {
+    "prospectId": "57b094484c8b2a543158",
+    "email": "info@mixedmanagement.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T22:40:30.073Z",
+    "messageId": "<ed805b40-8355-9818-62ef-288fd2bfc514@quvirl.com>"
   }
 ]

@@ -14124,10 +14124,11 @@
     "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-14T05:04:05.419Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-14T05:43:48.675Z"
+    "approvedAt": "2026-12-14T05:43:48.675Z",
+    "lastSentAt": "2026-12-14T22:36:42.469Z"
   },
   {
     "id": "20872bc65a3c98db20d9",
@@ -14140,10 +14141,11 @@
     "storeUrl": "https://x.com/omgAdamSaleh",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-14T05:04:06.092Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-14T05:43:48.675Z"
+    "approvedAt": "2026-12-14T05:43:48.675Z",
+    "lastSentAt": "2026-12-14T22:37:28.162Z"
   },
   {
     "id": "fde15ea131623df204ab",
@@ -14153,10 +14155,11 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-14T05:05:20.383Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-14T05:43:48.675Z"
+    "approvedAt": "2026-12-14T05:43:48.675Z",
+    "lastSentAt": "2026-12-14T22:38:13.745Z"
   },
   {
     "id": "cacf2ca266f58d0ff54e",
@@ -14166,10 +14169,11 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-14T05:05:20.383Z",
-    "status": "new",
+    "status": "error",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-14T05:43:48.675Z"
+    "approvedAt": "2026-12-14T05:43:48.675Z",
+    "lastError": "Can't send mail - all recipients were rejected: 555-5.5.2 Syntax error, cannot decode response. For more information, go to\n555-5.5.2  https://support.google.com/a/answer/3221692 and review RFC 5321\n555 5.5.2 specifications. 6a1803df08f44-924235e478fsm2466916d6.18 - gsmtp"
   },
   {
     "id": "269c112b4baac3027201",
@@ -14182,10 +14186,11 @@
     "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-14T05:05:30.007Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-14T05:43:48.675Z"
+    "approvedAt": "2026-12-14T05:43:48.675Z",
+    "lastSentAt": "2026-12-14T22:39:44.476Z"
   },
   {
     "id": "57b094484c8b2a543158",
@@ -14198,9 +14203,70 @@
     "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-14T05:05:30.008Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-14T05:43:48.675Z"
+    "approvedAt": "2026-12-14T05:43:48.675Z",
+    "lastSentAt": "2026-12-14T22:40:30.073Z"
+  },
+  {
+    "id": "1ee8d38337013251a021",
+    "email": "nachoinquiries@gmail.com",
+    "creatorName": "Gaming Nacho",
+    "creatorUrl": "https://www.youtube.com/user/GamingNacho",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Gaming Nacho",
+    "storeUrl": "https://www.youtube.com/user/GamingNacho",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-14T22:35:32.958Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "519902555ef6da9dc801",
+    "email": "asianmenswearsocial@gmail.com",
+    "creatorName": "806960",
+    "creatorUrl": "https://www.buzzsprout.com/806960/episodes/4556954-what-happened-to-mike-chang-of-six-pack-shortcuts-ft-mike-chang-entrepreneur-co-founder-of-six-pack-shortcuts-spotlight",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "806960",
+    "storeUrl": "https://www.buzzsprout.com/806960/episodes/4556954-what-happened-to-mike-chang-of-six-pack-shortcuts-ft-mike-chang-entrepreneur-co-founder-of-six-pack-shortcuts-spotlight",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-14T22:35:33.397Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "4d57159acd80af72be8a",
+    "email": "email.topcars@gmail.com",
+    "creatorName": "TopCars TV",
+    "creatorUrl": "https://www.youtube.com/topcarstv",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "TopCars TV",
+    "storeUrl": "https://www.youtube.com/topcarstv",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-14T22:35:33.397Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "c3cebe7c326275798b61",
+    "email": "asianmenswearpodcast@gmail.com",
+    "creatorName": "806960",
+    "creatorUrl": "https://www.buzzsprout.com/806960/episodes/4556954-what-happened-to-mike-chang-of-six-pack-shortcuts-ft-mike-chang-entrepreneur-co-founder-of-six-pack-shortcuts-spotlight",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "806960",
+    "storeUrl": "https://www.buzzsprout.com/806960/episodes/4556954-what-happened-to-mike-chang-of-six-pack-shortcuts-ft-mike-chang-entrepreneur-co-founder-of-six-pack-shortcuts-spotlight",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-14T22:36:38.963Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
