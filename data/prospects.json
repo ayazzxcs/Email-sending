@@ -14124,9 +14124,10 @@
     "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-14T05:04:05.419Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-14T05:43:48.675Z"
   },
   {
     "id": "20872bc65a3c98db20d9",
@@ -14139,9 +14140,10 @@
     "storeUrl": "https://x.com/omgAdamSaleh",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-14T05:04:06.092Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-14T05:43:48.675Z"
   },
   {
     "id": "fde15ea131623df204ab",
@@ -14151,9 +14153,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-14T05:05:20.383Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-14T05:43:48.675Z"
   },
   {
     "id": "cacf2ca266f58d0ff54e",
@@ -14163,9 +14166,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-14T05:05:20.383Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-14T05:43:48.675Z"
   },
   {
     "id": "269c112b4baac3027201",
@@ -14178,9 +14182,10 @@
     "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-14T05:05:30.007Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-14T05:43:48.675Z"
   },
   {
     "id": "57b094484c8b2a543158",
@@ -14193,8 +14198,9 @@
     "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-14T05:05:30.008Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-14T05:43:48.675Z"
   }
 ]
