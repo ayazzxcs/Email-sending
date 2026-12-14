@@ -6571,5 +6571,40 @@
     "status": "sent",
     "sentAt": "2026-12-13T13:34:35.126Z",
     "messageId": "<e38f3b8f-f0bd-cc5e-5766-ce18520d23b6@quvirl.com>"
+  },
+  {
+    "prospectId": "182ce0cfbed7deeb295e",
+    "email": "jeffkaaale@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T05:07:10.139Z",
+    "messageId": "<d35e51c0-27ca-2925-4222-05a5424c1751@quvirl.com>"
+  },
+  {
+    "prospectId": "a41cbea07ef815b8aff5",
+    "email": "defaultsage2020@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T05:07:55.792Z",
+    "messageId": "<efe2c82c-7e48-e168-9747-c7305ae7e5c0@quvirl.com>"
+  },
+  {
+    "prospectId": "287bba73ec1dfca7a99f",
+    "email": "contact@videohighlight.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T05:08:41.366Z",
+    "messageId": "<04682b2d-5fa8-ca75-fe82-05cb440741b3@quvirl.com>"
+  },
+  {
+    "prospectId": "855bb08edda3989374c2",
+    "email": "contact@videohighlight.com\\",
+    "status": "error",
+    "sentAt": "2026-12-14T05:09:26.562Z",
+    "error": "Can't send mail - all recipients were rejected: 555-5.5.2 Syntax error, cannot decode response. For more information, go to\n555-5.5.2  https://support.google.com/a/answer/3221692 and review RFC 5321\n555 5.5.2 specifications. af79cd13be357-94c2e4c7574sm313700485a.32 - gsmtp"
+  },
+  {
+    "prospectId": "089668b81c7ba1d58b0e",
+    "email": "hello@videohighlight.com",
+    "status": "sent",
+    "sentAt": "2026-12-14T05:10:12.250Z",
+    "messageId": "<6745d6d2-605b-b9a6-0624-21c40e4736a3@quvirl.com>"
   }
 ]

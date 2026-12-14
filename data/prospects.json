@@ -14039,10 +14039,11 @@
     "storeUrl": "https://www.youtube.com/channel/UCdMKjBDlkIjuAgCSy4vqVfw",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T13:25:57.482Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T14:36:39.308Z"
+    "approvedAt": "2026-12-13T14:36:39.308Z",
+    "lastSentAt": "2026-12-14T05:07:10.139Z"
   },
   {
     "id": "a41cbea07ef815b8aff5",
@@ -14055,10 +14056,11 @@
     "storeUrl": "https://www.youtube.com/shorts/5ySu7ITOYWI",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-13T13:25:58.116Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T14:36:39.308Z"
+    "approvedAt": "2026-12-13T14:36:39.308Z",
+    "lastSentAt": "2026-12-14T05:07:55.792Z"
   },
   {
     "id": "287bba73ec1dfca7a99f",
@@ -14071,10 +14073,11 @@
     "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-13T13:27:09.881Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T14:36:39.308Z"
+    "approvedAt": "2026-12-13T14:36:39.308Z",
+    "lastSentAt": "2026-12-14T05:08:41.366Z"
   },
   {
     "id": "855bb08edda3989374c2",
@@ -14087,10 +14090,11 @@
     "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-13T13:27:09.882Z",
-    "status": "new",
+    "status": "error",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T14:36:39.308Z"
+    "approvedAt": "2026-12-13T14:36:39.308Z",
+    "lastError": "Can't send mail - all recipients were rejected: 555-5.5.2 Syntax error, cannot decode response. For more information, go to\n555-5.5.2  https://support.google.com/a/answer/3221692 and review RFC 5321\n555 5.5.2 specifications. af79cd13be357-94c2e4c7574sm313700485a.32 - gsmtp"
   },
   {
     "id": "089668b81c7ba1d58b0e",
@@ -14103,9 +14107,94 @@
     "storeUrl": "https://videohighlight.com/v/N1PBoNmK_10",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-13T13:27:09.882Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-13T14:36:39.308Z"
+    "approvedAt": "2026-12-13T14:36:39.308Z",
+    "lastSentAt": "2026-12-14T05:10:12.250Z"
+  },
+  {
+    "id": "ce4e21e0486e10317690",
+    "email": "ishowspeed513@gmail.com",
+    "creatorName": "Wikihow",
+    "creatorUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Wikihow",
+    "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-14T05:04:05.419Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "20872bc65a3c98db20d9",
+    "email": "teamadamsaleh@gmail.com",
+    "creatorName": "Adam Saleh / X",
+    "creatorUrl": "https://x.com/omgAdamSaleh",
+    "creatorType": "creator",
+    "audience": "creator",
+    "storeName": "Adam Saleh / X",
+    "storeUrl": "https://x.com/omgAdamSaleh",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-14T05:04:06.092Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "fde15ea131623df204ab",
+    "email": "support@cartdna.com",
+    "storeName": "Contact CartDNA - Get Support for Shopify Payments & Checkout",
+    "storeUrl": "https://cartdna.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-14T05:05:20.383Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "cacf2ca266f58d0ff54e",
+    "email": "support@cartdna.com\\",
+    "storeName": "Contact CartDNA - Get Support for Shopify Payments & Checkout",
+    "storeUrl": "https://cartdna.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-14T05:05:20.383Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "269c112b4baac3027201",
+    "email": "info@caa.com",
+    "creatorName": "Wikihow",
+    "creatorUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Wikihow",
+    "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-14T05:05:30.007Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "57b094484c8b2a543158",
+    "email": "info@mixedmanagement.com",
+    "creatorName": "Wikihow",
+    "creatorUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Wikihow",
+    "storeUrl": "https://www.wikihow.com/Ishowspeed-Phone-Number",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-14T05:05:30.008Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
