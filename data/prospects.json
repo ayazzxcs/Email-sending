@@ -14220,9 +14220,10 @@
     "storeUrl": "https://www.youtube.com/user/GamingNacho",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-14T22:35:32.958Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-15T02:11:44.423Z"
   },
   {
     "id": "519902555ef6da9dc801",
@@ -14235,9 +14236,10 @@
     "storeUrl": "https://www.buzzsprout.com/806960/episodes/4556954-what-happened-to-mike-chang-of-six-pack-shortcuts-ft-mike-chang-entrepreneur-co-founder-of-six-pack-shortcuts-spotlight",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-14T22:35:33.397Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-15T02:11:44.423Z"
   },
   {
     "id": "4d57159acd80af72be8a",
@@ -14250,9 +14252,10 @@
     "storeUrl": "https://www.youtube.com/topcarstv",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-14T22:35:33.397Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-15T02:11:44.423Z"
   },
   {
     "id": "c3cebe7c326275798b61",
@@ -14265,8 +14268,9 @@
     "storeUrl": "https://www.buzzsprout.com/806960/episodes/4556954-what-happened-to-mike-chang-of-six-pack-shortcuts-ft-mike-chang-entrepreneur-co-founder-of-six-pack-shortcuts-spotlight",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-14T22:36:38.963Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-15T02:11:44.423Z"
   }
 ]
