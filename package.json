@@ -4,6 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "node src/preview-server.js",
+    "start": "node src/preview-server.js",
+    "build": "npm run check",
+    "lint": "npm run check",
     "discover": "node src/discover.js",
     "draft": "node src/draft.js",
     "queue": "node src/build-approval-queue.js",
@@ -11,7 +15,7 @@
     "send": "node src/send.js",
     "run": "npm run discover && npm run draft && npm run queue && npm run send",
     "test": "node --test src/creator-utils.test.js",
-    "check": "node --check src/creator-utils.js && node --check src/ecommerce-utils.js && node --check src/discover.js && node --check src/draft.js && node --check src/build-approval-queue.js && node --check src/approve-batch.js && node --check src/send.js"
+    "check": "node --check src/creator-utils.js && node --check src/ecommerce-utils.js && node --check src/discover.js && node --check src/draft.js && node --check src/build-approval-queue.js && node --check src/approve-batch.js && node --check src/send.js && node --check src/preview-server.js"
   },
   "dependencies": {
     "nodemailer": "^7.0.5",

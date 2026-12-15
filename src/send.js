@@ -19,8 +19,12 @@ if (process.env.EMERGENCY_STOP === 'true') {
   process.exit(0);
 }
 
-for (const k of ['SMTP_HOST', 'SMTP_PORT', 'SMTP_USER', 'SMTP_PASS']) {
-  if (!process.env[k]) throw new Error(`Missing ${k}`);
+const smtpHost = process.env.SMTP_HOST || 'in-v3.mailjet.com';
+const smtpPort = Number(process.env.SMTP_PORT || 587);
+const smtpSecure = process.env.SMTP_SECURE === 'true' || smtpPort === 465;
+
+for (const k of ['SMTP_USER', 'SMTP_PASS']) {
+  if (!process.env[k]) throw new Error(`Missing ${k} (configure in GitHub Actions Secrets or environment)`);
 }
 
 const draftById = new Map(drafts.map(d => [String(d.prospectId), d]));
@@ -37,9 +41,10 @@ const candidates = prospects
   .slice(0, amount);
 
 const tx = nodemailer.createTransport({
-  host: process.env.SMTP_HOST,
-  port: Number(process.env.SMTP_PORT),
-  secure: process.env.SMTP_SECURE === 'true',
+  host: smtpHost,
+  port: smtpPort,
+  secure: smtpSecure,
+  requireTLS: !smtpSecure && smtpPort === 587,
   auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS }
 });
 
@@ -56,12 +61,17 @@ for (const p of candidates) {
 
   try {
     const fromName = process.env.FROM_NAME || 'Quvirl';
+    const fromEmail = process.env.FROM_EMAIL || 'noreply@quvirl.com';
+    const replyTo = process.env.REPLY_TO || fromEmail;
     const mailOptions = {
-      from: `"${fromName}" <noreply@quvirl.com>`,
-      replyTo: process.env.REPLY_TO || 'noreply@quvirl.com',
+      from: `"${fromName}" <${fromEmail}>`,
+      replyTo,
       to: email,
       subject: d.subject,
       text: d.text,
+      headers: {
+        'List-Unsubscribe': `<mailto:${replyTo}?subject=unsubscribe>`
+      },
       ...(d.html ? { html: d.html } : {})
     };
 

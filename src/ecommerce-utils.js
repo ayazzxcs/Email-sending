@@ -115,60 +115,40 @@ export function cleanStoreName(raw, url) {
 
 export function buildEcommerceSubject(brandName) {
   return brandName
-    ? `Free Product Radar + $4.50/video AI shorts studio for ${brandName}`
-    : 'Free Product Radar (1,500+ products) + $4.50/video AI Video Lab';
+    ? `Product demand research & short-form video tools for ${brandName}`
+    : 'Free product demand research & pay-per-video shorts studio (Quvirl)';
 }
 
 export function buildEcommerceTextEmail(brandName) {
   const greeting = brandName ? `Hi ${brandName} team,` : 'Hi there,';
-  const brandRef = brandName || 'your team';
+  const brandRef = brandName || 'your store';
 
   return `${greeting}
 
-We came across ${brandRef} and wanted to share two platforms we built at Quvirl for e-commerce brands, content creators, podcasters, and clippers to spot breakout demand and scale viral short-form video.
+I came across ${brandRef} and wanted to share two tools we built at Quvirl for e-commerce brands:
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-1. PRODUCT DEMAND RADAR & 1-CLICK SOURCING ($0 — FREE FOREVER)
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Stop guessing what products will sell. Quvirl tracks 1,500+ curated products using Google Trends velocity, Amazon sales & BSR signals, and live supplier economics.
+1. Product Demand Radar ($0 — Free Forever)
+   Track 1,500+ curated products with Google Trends velocity, Amazon sales and BSR validation, live CJdropshipping and AliExpress supplier pricing (50–75% target margins), and 1-click Shopify export.
+   https://quvirl.com/product-research
 
-• Google Trends & Amazon Validation: Early breakout demand signals backed by real purchase intent.
-• Live CJdropshipping & AliExpress Economics: Factory pricing, shipping costs & 50–75% target net margins.
-• 1-Click Shopify Export: Push winning products straight to your store with supplier routing.
-• Pricing: $0 Free Forever • No credit card required • Instant access.
+2. AI Video Lab ($4.50 per video — no monthly subscription)
+   Upload product videos or long recordings directly (MP4, MOV, MKV, or WebM — up to 3 hours and 1 GB) to generate 3–8 short clips in 9:16, 1:1, or 16:9 with active-speaker reframing, synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert), and unlimited watermark-free 1080p 60fps MP4 exports per unlocked video.
+   https://quvirl.com/videolab
 
-👉 Explore Product Radar Free: https://quvirl.com/product-research
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-2. AI VIDEO LAB & VIRAL SHORTS STUDIO ($4.50 / VIDEO)
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Powered by NVIDIA Ada Lovelace 48GB cloud GPUs. Turn long videos, product demos, podcasts, or streams (up to 3 hours & 1 GB) into 3–8 viral shorts in 9:16 vertical, 1:1 square, or 16:9 widescreen.
-
-• AI Hook & Virality Scoring (0–100): Faster-Whisper CUDA, Nex-N2.5-Pro VLM & Qwen 27B isolate high-retention hooks.
-• Smart Auto-Reframe: Active face & speaker tracking for TikTok, Instagram Reels & YouTube Shorts.
-• Kinetic Word-Sync Captions: Word-by-word highlights, auto-emojis & viral presets (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).
-• Pricing: Transparent $4.50 USD per video. Zero $39–$50/month subscriptions. Full studio editor & unlimited 1080p 60fps exports with zero watermarks.
-
-👉 Launch AI Video Lab ($4.50/video): https://quvirl.com/videolab
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-SCALE YOUR CONTENT & STORE WITH QUVIRL
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Get started immediately:
-https://quvirl.com
+If either could be useful for your team, you can take a look at https://quvirl.com.
 
 Best regards,
 The Quvirl Team
 https://quvirl.com
 
 ---
-You are receiving this business email from Quvirl because ${brandRef} is active in digital business and e-commerce.
-Reply "unsubscribe" to opt out immediately.`;
+You received this email because ${brandRef} is active in e-commerce and lists a public contact email.
+Reply "unsubscribe" if you would prefer not to hear from us again.`;
 }
 
 export function buildEcommerceHtmlEmail(brandName, subject) {
   const greeting = brandName ? `Hi ${brandName} team,` : 'Hi there,';
-  const brandRef = brandName || 'your team';
+  const brandRef = brandName || 'your store';
 
   const escapeHtml = str =>
     String(str || '')
@@ -192,27 +172,28 @@ export function buildEcommerceHtmlEmail(brandName, subject) {
     body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
     table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
     img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
-    body { margin: 0; padding: 0; width: 100% !important; background-color: #000000; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #ffffff; }
-    @media only screen and (max-width: 620px) {
-      .email-container { width: 100% !important; max-width: 100% !important; }
-      .mobile-p-20 { padding: 20px !important; }
-      .mobile-p-15 { padding: 15px !important; }
-      .hero-title { font-size: 24px !important; line-height: 32px !important; }
-      .section-title { font-size: 19px !important; line-height: 26px !important; }
-      .btn-block { display: block !important; width: 100% !important; text-align: center !important; }
+    body { margin: 0; padding: 0; width: 100% !important; background-color: #f6f7f9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1f2937; }
+    @media only screen and (max-width: 600px) {
+      .email-shell { padding: 16px 10px !important; }
+      .email-card { border-radius: 10px !important; }
+      .card-pad { padding: 24px 20px !important; }
+      .header-pad { padding: 18px 20px !important; }
+      .footer-pad { padding: 18px 20px !important; }
     }
   </style>
 </head>
-<body style="margin: 0; padding: 0; background-color: #000000; color: #ffffff;">
-<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #000000; padding: 24px 12px;">
+<body style="margin: 0; padding: 0; background-color: #f6f7f9; color: #1f2937;">
+<div style="display: none; max-height: 0; overflow: hidden; opacity: 0; color: transparent;">
+  Free Product Demand Radar (1,500+ products) and pay-per-video AI Video Lab ($4.50/video, no monthly subscription).
+</div>
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-shell" style="background-color: #f6f7f9; padding: 32px 16px;">
   <tr>
     <td align="center">
-      <!-- Container 600px -->
-      <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-container" style="max-width: 600px; background-color: #0a0a0a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 16px; overflow: hidden;">
+      <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-card" style="max-width: 580px; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;">
 
-        <!-- Header / Logo -->
+        <!-- Minimal Brand Header -->
         <tr>
-          <td class="mobile-p-20" style="padding: 24px 28px 20px 28px; background-color: #070707; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">
+          <td class="header-pad" style="padding: 20px 32px; border-bottom: 1px solid #f1f5f9;">
             <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
               <tr>
                 <td align="left" valign="middle">
@@ -220,246 +201,114 @@ export function buildEcommerceHtmlEmail(brandName, subject) {
                     <table role="presentation" border="0" cellpadding="0" cellspacing="0">
                       <tr>
                         <td valign="middle">
-                          <img src="https://quvirl.com/logo.png" alt="Quvirl" width="34" height="34" style="display: block; width: 34px; height: 34px; border-radius: 8px; border: 0;" />
+                          <img src="https://quvirl.com/logo.png" alt="Quvirl" width="24" height="24" style="display: block; width: 24px; height: 24px; border-radius: 6px; border: 0;" />
                         </td>
-                        <td valign="middle" style="padding-left: 10px; font-size: 22px; font-weight: 800; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-                          <span style="color: #ffffff;">Qu</span><span style="color: #58a6ff;">virl</span>
+                        <td valign="middle" style="padding-left: 9px; font-size: 16px; font-weight: 700; color: #111827; letter-spacing: -0.2px;">
+                          Quvirl
                         </td>
                       </tr>
                     </table>
                   </a>
                 </td>
-                <td align="right" valign="middle">
-                  <span style="display: inline-block; padding: 5px 12px; background-color: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35); border-radius: 9999px; font-size: 11px; font-weight: 700; color: #22c55e; letter-spacing: 0.5px; text-transform: uppercase;">
-                    Growth Studio
-                  </span>
+                <td align="right" valign="middle" style="font-size: 12px; font-weight: 500; color: #6b7280;">
+                  Product Radar &amp; Video Lab
                 </td>
               </tr>
             </table>
           </td>
         </tr>
 
-        <!-- Hero Intro -->
+        <!-- Body Copy -->
         <tr>
-          <td class="mobile-p-20" style="padding: 28px 28px 18px 28px;">
-            <p style="margin: 0 0 10px 0; font-size: 15px; font-weight: 700; color: #58a6ff;">
+          <td class="card-pad" style="padding: 28px 32px 30px 32px;">
+            <p style="margin: 0 0 16px 0; font-size: 15px; line-height: 24px; color: #111827; font-weight: 500;">
               ${safeGreeting}
             </p>
-            <h1 class="hero-title" style="margin: 0 0 14px 0; font-size: 26px; line-height: 34px; font-weight: 800; color: #ffffff; letter-spacing: -0.4px;">
-              Two high-impact tools built for ${safeBrandRef}
-            </h1>
-            <p style="margin: 0; font-size: 15px; line-height: 24px; color: #cbd5e1;">
-              We came across ${safeBrandRef} and wanted to share two platforms built at <strong style="color: #ffffff;">Quvirl</strong>: a <strong>$0 Free-Forever Product Demand Radar</strong> tracking 1,500+ products across Google Trends &amp; Amazon, and our <strong>$4.50/video AI Video Lab</strong> for viral 9:16, 1:1 &amp; 16:9 shorts with zero monthly subscriptions.
+            <p style="margin: 0 0 20px 0; font-size: 15px; line-height: 24px; color: #374151;">
+              I came across ${safeBrandRef} and wanted to share two tools we built at <strong style="color: #111827; font-weight: 600;">Quvirl</strong> for e-commerce brands:
             </p>
-          </td>
-        </tr>
 
-        <!-- Feature 1: Product Radar ($0 Free Forever) -->
-        <tr>
-          <td class="mobile-p-15" style="padding: 12px 24px;">
-            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #0e0e0e; border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 12px; overflow: hidden;">
+            <!-- Product 1 -->
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; margin-bottom: 14px;">
               <tr>
-                <td style="padding: 0;">
-                  <a href="https://quvirl.com/product-research" target="_blank" style="text-decoration: none; display: block;">
-                    <img src="https://quvirl.com/assets/email-product-radar.png" alt="Quvirl Product Radar &amp; 1-Click Shopify Sourcing" width="552" class="responsive-img" style="display: block; width: 100%; max-width: 552px; height: auto; border: 0;" />
+                <td style="padding: 18px 20px;">
+                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 6px;">
+                    <tr>
+                      <td align="left" style="font-size: 15px; font-weight: 600; color: #111827;">
+                        Product Demand Radar
+                      </td>
+                      <td align="right" style="font-size: 12px; font-weight: 600; color: #15803d; white-space: nowrap; padding-left: 8px;">
+                        $0 Free Forever
+                      </td>
+                    </tr>
+                  </table>
+                  <p style="margin: 0 0 10px 0; font-size: 14px; line-height: 21px; color: #374151;">
+                    Track 1,500+ curated products backed by Google Trends velocity, Amazon sales &amp; BSR signals, live CJdropshipping &amp; AliExpress supplier margins (50–75% target), and 1-click Shopify export.
+                  </p>
+                  <a href="https://quvirl.com/product-research" target="_blank" style="font-size: 13px; font-weight: 600; color: #2563eb; text-decoration: none;">
+                    Explore Product Radar &rarr;
                   </a>
                 </td>
               </tr>
+            </table>
+
+            <!-- Product 2 -->
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; margin-bottom: 24px;">
               <tr>
-                <td class="mobile-p-15" style="padding: 22px 24px;">
-                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                <td style="padding: 18px 20px;">
+                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 6px;">
                     <tr>
-                      <td>
-                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 8px;">
-                          <tr>
-                            <td align="left">
-                              <span style="display: inline-block; padding: 3px 10px; background-color: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35); border-radius: 6px; font-size: 11px; font-weight: 700; color: #22c55e; text-transform: uppercase; letter-spacing: 0.5px;">
-                                Feature 01 · Product Demand Radar
-                              </span>
-                            </td>
-                            <td align="right" style="white-space: nowrap; padding-left: 8px;">
-                              <span style="font-size: 12px; font-weight: 700; color: #22c55e;">
-                                $0 Free Forever
-                              </span>
-                            </td>
-                          </tr>
-                        </table>
-
-                        <h2 class="section-title" style="margin: 0 0 10px 0; font-size: 20px; line-height: 26px; font-weight: 700; color: #ffffff;">
-                          Product Demand Radar &amp; 1-Click Sourcing
-                        </h2>
-                        <p style="margin: 0 0 16px 0; font-size: 14px; line-height: 22px; color: #94a3b8;">
-                          Track 1,500+ curated winning products backed by Google Trends velocity, Amazon purchase intent &amp; BSR signals, and live supplier economics—completely free.
-                        </p>
-
-                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 20px;">
-                          <tr>
-                            <td style="padding: 5px 0; vertical-align: top; width: 20px; color: #22c55e; font-size: 16px; font-weight: bold;">✓</td>
-                            <td style="padding: 5px 0 5px 8px; font-size: 14px; line-height: 20px; color: #cbd5e1;">
-                              <strong style="color: #ffffff;">Google Trends &amp; Amazon BSR Signals:</strong> Live breakout velocity and real buyer validation.
-                            </td>
-                          </tr>
-                          <tr>
-                            <td style="padding: 5px 0; vertical-align: top; width: 20px; color: #58a6ff; font-size: 16px; font-weight: bold;">✓</td>
-                            <td style="padding: 5px 0 5px 8px; font-size: 14px; line-height: 20px; color: #cbd5e1;">
-                              <strong style="color: #ffffff;">CJdropshipping &amp; AliExpress Economics:</strong> Live factory pricing with 50–75% target net margins.
-                            </td>
-                          </tr>
-                          <tr>
-                            <td style="padding: 5px 0; vertical-align: top; width: 20px; color: #22c55e; font-size: 16px; font-weight: bold;">✓</td>
-                            <td style="padding: 5px 0 5px 8px; font-size: 14px; line-height: 20px; color: #cbd5e1;">
-                              <strong style="color: #ffffff;">1-Click Shopify Export:</strong> Push winning products straight to your store with supplier routing.
-                            </td>
-                          </tr>
-                        </table>
-
-                        <table role="presentation" border="0" cellpadding="0" cellspacing="0">
-                          <tr>
-                            <td align="center" style="border-radius: 8px; background-color: #22c55e;">
-                              <a href="https://quvirl.com/product-research" target="_blank" class="btn-block" style="display: inline-block; padding: 11px 22px; font-size: 13px; font-weight: 800; color: #000000; text-decoration: none; border-radius: 8px;">
-                                Explore Product Radar Free →
-                              </a>
-                            </td>
-                          </tr>
-                        </table>
+                      <td align="left" style="font-size: 15px; font-weight: 600; color: #111827;">
+                        AI Video Lab
+                      </td>
+                      <td align="right" style="font-size: 12px; font-weight: 600; color: #374151; white-space: nowrap; padding-left: 8px;">
+                        $4.50 / Video
                       </td>
                     </tr>
                   </table>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-
-        <!-- Feature 2: AI Video Lab ($4.50/video) -->
-        <tr>
-          <td class="mobile-p-15" style="padding: 12px 24px 20px 24px;">
-            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #0e0e0e; border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 12px; overflow: hidden;">
-              <tr>
-                <td style="padding: 0;">
-                  <a href="https://quvirl.com/videolab" target="_blank" style="text-decoration: none; display: block;">
-                    <img src="https://quvirl.com/assets/email-video-lab.png" alt="Quvirl AI Video Lab - Turn Videos Into Viral Shorts" width="552" class="responsive-img" style="display: block; width: 100%; max-width: 552px; height: auto; border: 0;" />
+                  <p style="margin: 0 0 10px 0; font-size: 14px; line-height: 21px; color: #374151;">
+                    Upload product videos or long recordings directly (up to 3 hours &amp; 1 GB) to generate 3–8 short clips in 9:16, 1:1, or 16:9 with active-speaker reframing, synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert), and unlimited watermark-free 1080p 60fps exports. No monthly subscription.
+                  </p>
+                  <a href="https://quvirl.com/videolab" target="_blank" style="font-size: 13px; font-weight: 600; color: #2563eb; text-decoration: none;">
+                    Explore AI Video Lab &rarr;
                   </a>
                 </td>
               </tr>
+            </table>
+
+            <!-- Single Restrained CTA -->
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 24px;">
               <tr>
-                <td class="mobile-p-15" style="padding: 22px 24px;">
-                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
-                    <tr>
-                      <td>
-                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 8px;">
-                          <tr>
-                            <td align="left">
-                              <span style="display: inline-block; padding: 3px 10px; background-color: rgba(88, 166, 255, 0.12); border: 1px solid rgba(88, 166, 255, 0.35); border-radius: 6px; font-size: 11px; font-weight: 700; color: #58a6ff; text-transform: uppercase; letter-spacing: 0.5px;">
-                                Feature 02 · NVIDIA 48GB GPU Studio
-                              </span>
-                            </td>
-                            <td align="right" style="white-space: nowrap; padding-left: 8px;">
-                              <span style="font-size: 12px; font-weight: 700; color: #58a6ff; background-color: rgba(88, 166, 255, 0.1); border: 1px solid rgba(88, 166, 255, 0.25); border-radius: 6px; padding: 2px 8px;">
-                                $4.50 / Video
-                              </span>
-                            </td>
-                          </tr>
-                        </table>
-
-                        <h2 class="section-title" style="margin: 0 0 10px 0; font-size: 20px; line-height: 26px; font-weight: 700; color: #ffffff;">
-                          AI Video Lab &amp; Viral Shorts Studio
-                        </h2>
-                        <p style="margin: 0 0 16px 0; font-size: 14px; line-height: 22px; color: #94a3b8;">
-                          Turn product videos, reviews, podcasts, or streams (up to 3 hours &amp; 1 GB) into <strong style="color: #ffffff;">3–8 viral clips</strong> in 9:16 vertical, 1:1 square, or 16:9 widescreen for TikTok, Instagram Reels &amp; YouTube Shorts.
-                        </p>
-
-                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 16px;">
-                          <tr>
-                            <td style="padding: 5px 0; vertical-align: top; width: 20px; color: #58a6ff; font-size: 16px; font-weight: bold;">✓</td>
-                            <td style="padding: 5px 0 5px 8px; font-size: 14px; line-height: 20px; color: #cbd5e1;">
-                              <strong style="color: #ffffff;">AI Hook &amp; Virality Scoring (0–100):</strong> Faster-Whisper CUDA, Nex-N2.5-Pro VLM &amp; Qwen 27B isolate high-retention hooks.
-                            </td>
-                          </tr>
-                          <tr>
-                            <td style="padding: 5px 0; vertical-align: top; width: 20px; color: #22c55e; font-size: 16px; font-weight: bold;">✓</td>
-                            <td style="padding: 5px 0 5px 8px; font-size: 14px; line-height: 20px; color: #cbd5e1;">
-                              <strong style="color: #ffffff;">Smart Auto-Reframe (9:16, 1:1 &amp; 16:9):</strong> Active face &amp; speaker tracking keeps subjects centered cleanly.
-                            </td>
-                          </tr>
-                          <tr>
-                            <td style="padding: 5px 0; vertical-align: top; width: 20px; color: #ffffff; font-size: 16px; font-weight: bold;">✓</td>
-                            <td style="padding: 5px 0 5px 8px; font-size: 14px; line-height: 20px; color: #cbd5e1;">
-                              <strong style="color: #ffffff;">Kinetic Word-Sync Captions:</strong> Presets including Viral Impact Gold, Creator Neon, Minimal Clean &amp; Red Alert.
-                            </td>
-                          </tr>
-                          <tr>
-                            <td style="padding: 5px 0; vertical-align: top; width: 20px; color: #58a6ff; font-size: 16px; font-weight: bold;">✓</td>
-                            <td style="padding: 5px 0 5px 8px; font-size: 14px; line-height: 20px; color: #cbd5e1;">
-                              <strong style="color: #58a6ff;">Transparent Pay-Per-Video ($4.50/video):</strong> Zero $39–$50/month subscriptions. Full studio editor &amp; unlimited 1080p 60fps watermark-free exports.
-                            </td>
-                          </tr>
-                        </table>
-
-                        <table role="presentation" border="0" cellpadding="0" cellspacing="0">
-                          <tr>
-                            <td align="center" style="border-radius: 8px; background-color: #58a6ff;">
-                              <a href="https://quvirl.com/videolab" target="_blank" class="btn-block" style="display: inline-block; padding: 11px 22px; font-size: 13px; font-weight: 800; color: #000000; text-decoration: none; border-radius: 8px;">
-                                Launch AI Video Lab ($4.50/video) →
-                              </a>
-                            </td>
-                          </tr>
-                        </table>
-                      </td>
-                    </tr>
-                  </table>
+                <td align="center" style="border-radius: 7px; background-color: #111827;">
+                  <a href="https://quvirl.com" target="_blank" style="display: inline-block; padding: 11px 22px; font-size: 14px; font-weight: 600; color: #ffffff; text-decoration: none; border-radius: 7px;">
+                    Visit Quvirl
+                  </a>
                 </td>
               </tr>
             </table>
+
+            <p style="margin: 0; font-size: 14px; line-height: 22px; color: #374151;">
+              Best regards,<br />
+              <strong style="color: #111827; font-weight: 600;">The Quvirl Team</strong><br />
+              <a href="https://quvirl.com" target="_blank" style="color: #2563eb; text-decoration: none;">quvirl.com</a>
+            </p>
           </td>
         </tr>
 
-        <!-- Master Bottom CTA Box -->
+        <!-- Quiet Footer -->
         <tr>
-          <td class="mobile-p-20" style="padding: 8px 24px 28px 24px;">
-            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #0e0e0e; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 14px; text-align: center;">
-              <tr>
-                <td class="mobile-p-20" style="padding: 30px 24px;">
-                  <h3 style="margin: 0 0 10px 0; font-size: 22px; line-height: 28px; font-weight: 800; color: #ffffff;">
-                    Ready to scale your content &amp; store?
-                  </h3>
-                  <p style="margin: 0 0 20px 0; font-size: 14px; line-height: 22px; color: #94a3b8; max-width: 450px; margin-left: auto; margin-right: auto;">
-                    Research 1,500+ winning products completely free on Product Radar, or unlock AI Video Lab on demand at $4.50/video with zero monthly subscriptions.
-                  </p>
-                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" align="center" style="margin: 0 auto;">
-                    <tr>
-                      <td align="center" style="border-radius: 10px; background-color: #22c55e;">
-                        <a href="https://quvirl.com" target="_blank" class="btn-block" style="display: inline-block; padding: 15px 34px; font-size: 15px; font-weight: 800; color: #000000; text-decoration: none; border-radius: 10px; letter-spacing: 0.3px;">
-                          Get Started Free on Quvirl →
-                        </a>
-                      </td>
-                    </tr>
-                  </table>
-                  <p style="margin: 16px 0 0 0; font-size: 12px; color: #64748b;">
-                    Product Radar ($0 Free Forever) &bull; AI Video Lab ($4.50/video) &bull; Zero Subscriptions &bull; Zero Watermarks
-                  </p>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-
-        <!-- Footer -->
-        <tr>
-          <td class="mobile-p-20" style="padding: 24px 28px 28px 28px; border-top: 1px solid rgba(255, 255, 255, 0.08); background-color: #050505; text-align: center;">
-            <p style="margin: 0 0 12px 0; font-size: 12px; line-height: 18px; color: #64748b;">
-              You received this business email because <strong style="color: #cbd5e1;">${safeBrandRef}</strong> is active in e-commerce, content, and digital media.
-              If this isn't relevant to you, simply reply <strong style="color: #ffffff;">“unsubscribe”</strong> or opt out below.
+          <td class="footer-pad" style="padding: 18px 32px; background-color: #f9fafb; border-top: 1px solid #f1f5f9;">
+            <p style="margin: 0 0 8px 0; font-size: 12px; line-height: 18px; color: #6b7280;">
+              You received this message because ${safeBrandRef} is active in e-commerce and lists a public contact email. Reply <strong style="color: #374151; font-weight: 600;">unsubscribe</strong> if you would prefer not to hear from us again.
             </p>
-            <p style="margin: 0 0 16px 0; font-size: 12px; color: #58a6ff;">
-              <a href="https://quvirl.com/product-research" style="color: #58a6ff; text-decoration: underline;">Product Radar</a>
-              &nbsp;&nbsp;|&nbsp;&nbsp;
-              <a href="https://quvirl.com/videolab" style="color: #58a6ff; text-decoration: underline;">AI Video Lab</a>
-              &nbsp;&nbsp;|&nbsp;&nbsp;
-              <a href="https://quvirl.com" style="color: #58a6ff; text-decoration: underline;">quvirl.com</a>
-            </p>
-            <p style="margin: 0; font-size: 11px; color: #334155;">
-              © ${new Date().getFullYear()} Quvirl. All rights reserved.
+            <p style="margin: 0; font-size: 12px; line-height: 18px; color: #9ca3af;">
+              <a href="https://quvirl.com/product-research" style="color: #6b7280; text-decoration: none;">Product Radar</a>
+              &nbsp;&middot;&nbsp;
+              <a href="https://quvirl.com/videolab" style="color: #6b7280; text-decoration: none;">AI Video Lab</a>
+              &nbsp;&middot;&nbsp;
+              <a href="https://quvirl.com" style="color: #6b7280; text-decoration: none;">quvirl.com</a>
+              &nbsp;&middot;&nbsp;
+              © ${new Date().getFullYear()} Quvirl
             </p>
           </td>
         </tr>

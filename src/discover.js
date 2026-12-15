@@ -34,7 +34,7 @@ function registerCreatorProspect({ email, title, url, creatorType, source }) {
   const normalized = norm(email);
   if (!normalized || known.has(normalized)) return false;
 
-  const creatorName = cleanCreatorName(title, url, normalized) || new URL(url).hostname;
+  const creatorName = cleanCreatorName(title, url, normalized);
   known.set(normalized, {
     id: id(normalized),
     email: normalized,
@@ -42,7 +42,7 @@ function registerCreatorProspect({ email, title, url, creatorType, source }) {
     creatorUrl: url,
     creatorType: creatorType || 'creator',
     audience: 'creator',
-    storeName: creatorName,
+    storeName: creatorName || title || new URL(url).hostname,
     storeUrl: url,
     source,
     discoveredAt: new Date().toISOString(),

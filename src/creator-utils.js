@@ -310,24 +310,58 @@ export function classifyCreatorProfile({ url = '', title = '', text = '', html =
   return { isCreator, creatorType: isCreator ? creatorType : 'none', score, reasons };
 }
 
+const CONTENT_ITEM_URL_RX =
+  /(youtube\.com\/(watch|shorts\/|live\/|playlist)|youtu\.be\/|tiktok\.com\/[^/]+\/video\/|instagram\.com\/(p|reel|reels|tv)\/|twitch\.tv\/videos\/|open\.spotify\.com\/episode\/|podcasts\.apple\.com\/.*\/podcast\/.*\?i=|buzzsprout\.com\/[^/]+\/\d+|podbean\.com\/e\/)/i;
+
+const INVALID_NAME_CHARS_RX = /["“”‘’?!#$%^*+=[\](){}<>…\\\/]/;
+
+const HEADLINE_START_RX =
+  /^(who|what|why|how|when|where|which|did|do|does|can|could|should|would|will|is|are|was|were|watch|listen|subscribe|top\s+\d+|best\s+\d+|\d+\s+(ways|tips|things|reasons|facts|minutes|hours|days|secrets)|ep\.?\s*#?\d+|episode\s*#?\d+|part\s*\d+|vol\.?\s*\d+|i\s+(tried|made|built|spent|tested|found|bought|asked|went|quit)|we\s+(tried|made|built|tested)|my\s+(honest|full|first|new|biggest)|the\s+(truth|secret|real|best|worst|ultimate|complete))\b/i;
+
+const NON_NAME_PHRASE_RX =
+  /\b(official\s+video|music\s+video|full\s+episode|podcast\s+episode|highlights|reaction|trailer|review|tutorial|unboxing|explained|ep\.?\s*#?\d+|s\d+e\d+|page\s+not\s+found|404|just\s+a\s+moment|access\s+denied|sign\s+in|log\s+in|home\s+page|linktree|beacons|stan\s+store|carrd|bio\.site|youtube|tiktok|instagram|twitch|spotify|apple\s+podcasts|buzzsprout|substack|patreon)\b/i;
+
+function isConfidentCreatorName(candidate) {
+  const s = String(candidate || '').trim();
+  if (s.length < 2 || s.length > 32) return false;
+  if (INVALID_NAME_CHARS_RX.test(s)) return false;
+  if (/^https?:\/\//i.test(s) || /\.(com|net|org|co|io|tv|fm|me|ai|gg|be)$/i.test(s)) return false;
+  if (/^\d+$/.test(s)) return false;
+
+  const words = s.split(/\s+/).filter(Boolean);
+  if (words.length === 0 || words.length > 4) return false;
+  if (HEADLINE_START_RX.test(s)) return false;
+  if (NON_NAME_PHRASE_RX.test(s)) return false;
+
+  // Reject all-caps shouts longer than a short acronym
+  if (s.length > 6 && s === s.toUpperCase() && /[A-Z]/.test(s)) return false;
+
+  return true;
+}
+
 /**
- * Extracts a clean, natural creator / podcast / channel name from scraped page titles, URLs, or email.
+ * Extracts a clean, high-confidence creator / podcast / channel name from scraped
+ * profile titles or profile URLs. Returns '' whenever uncertain so greetings stay
+ * natural ("Hi there,") rather than inserting scraped video headlines.
  */
 export function cleanCreatorName(rawTitle, url = '', email = '') {
   let handleFromUrl = '';
   let domainRoot = '';
+  let isContentItemUrl = false;
 
   try {
     if (url) {
-      const u = new URL(url.startsWith('http') ? url : `https://${url}`);
+      const fullUrl = url.startsWith('http') ? url : `https://${url}`;
+      const u = new URL(fullUrl);
       const host = cleanHost(u.hostname);
       const segments = u.pathname.split('/').filter(Boolean);
+      isContentItemUrl = CONTENT_ITEM_URL_RX.test(fullUrl);
 
       if (MULTI_TENANT_CREATOR_HOSTS.has(host) || SOCIAL_CREATOR_HOSTS.has(host)) {
         const firstSeg = segments[0] || '';
-        if (firstSeg && !/^(channel|c|user|show|shows|podcast|podcasts|in|p|watch)$/i.test(firstSeg)) {
+        if (firstSeg && !/^(channel|c|user|show|shows|podcast|podcasts|in|p|reel|reels|watch|shorts|live|videos|episode|playlist)$/i.test(firstSeg)) {
           handleFromUrl = firstSeg.replace(/^@/, '');
-        } else if (segments[1]) {
+        } else if (segments[1] && /^(c|user)$/i.test(firstSeg)) {
           handleFromUrl = segments[1].replace(/^@/, '');
         }
       } else {
@@ -346,7 +380,8 @@ export function cleanCreatorName(rawTitle, url = '', email = '') {
       .join(' ');
   };
 
-  if (rawTitle && typeof rawTitle === 'string') {
+  // Never trust a video/episode page title (e.g., YouTube watch title) as a person's name
+  if (!isContentItemUrl && rawTitle && typeof rawTitle === 'string') {
     let s = rawTitle.trim().replace(/[®™©]/g, '');
 
     // Strip common platform suffixes
@@ -356,7 +391,6 @@ export function cleanCreatorName(rawTitle, url = '', email = '') {
       .replace(/\s*\(@[^)]+\)\s*/g, ' ')
       .trim();
 
-    // If still has separators, choose the cleanest non-fluff part
     const parts = s.split(/\s+[|·•–—:]\s+|\s+-\s+/).map(p => p.trim()).filter(Boolean);
     let best = parts[0] || s;
     if (parts.length > 1) {
@@ -373,27 +407,33 @@ export function cleanCreatorName(rawTitle, url = '', email = '') {
       .replace(/^@/, '')
       .trim();
 
-    if (best.length >= 2 && best.length <= 36 && !/^(page not found|404|just a moment|access denied|log in|sign in|linktree|beacons)$/i.test(best)) {
+    if (isConfidentCreatorName(best)) {
       return best;
     }
   }
 
-  if (handleFromUrl) {
+  if (handleFromUrl && !/^[a-z0-9_-]{20,}$/i.test(handleFromUrl)) {
     const formatted = formatSlug(handleFromUrl);
-    if (formatted.length >= 2 && formatted.length <= 32) return formatted;
+    if (isConfidentCreatorName(formatted)) return formatted;
   }
 
-  if (domainRoot && !/^(www|linktr|beacons|stan|carrd|substack|patreon|youtube|tiktok|instagram|twitch|spotify|apple|podbean|buzzsprout)$/i.test(domainRoot)) {
+  if (domainRoot && !/^(www|linktr|beacons|stan|carrd|substack|patreon|youtube|tiktok|instagram|twitch|spotify|apple|podbean|buzzsprout|youtu)$/i.test(domainRoot)) {
     const formatted = formatSlug(domainRoot);
-    if (formatted.length >= 2 && formatted.length <= 32) return formatted;
+    if (isConfidentCreatorName(formatted)) return formatted;
   }
 
-  // Last safe fallback from non-generic email local part
+  // Only derive a name from email when it is clearly separated First.Last / First_Last words
   if (email && email.includes('@')) {
     const local = email.split('@')[0];
-    if (!/^(info|hello|contact|collab|collabs|booking|bookings|business|inquiries|inquiry|press|media|mgmt|management|team|sponsor|sponsorships|podcast|pr|hi|hey)$/i.test(local)) {
-      const formatted = formatSlug(local.replace(/\d+$/, ''));
-      if (formatted.length >= 2 && formatted.length <= 24) return formatted;
+    if (
+      /[._-]/.test(local) &&
+      !/^(info|hello|contact|collab|collabs|booking|bookings|business|inquiries|inquiry|press|media|mgmt|management|team|sponsor|sponsorships|podcast|pr|hi|hey)\b/i.test(local)
+    ) {
+      const parts = local.split(/[._-]+/).filter(p => /^[a-z]{2,15}$/i.test(p));
+      if (parts.length === 2) {
+        const candidate = parts.map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ');
+        if (isConfidentCreatorName(candidate)) return candidate;
+      }
     }
   }
 
@@ -404,166 +444,111 @@ function getAudienceCopy(creatorType = 'creator') {
   switch (creatorType) {
     case 'podcaster':
       return {
-        badge: 'Podcast to Shorts AI',
-        headline: 'Turn 1–3 hour podcast episodes into viral Shorts for $4.50/video',
-        introLead: 'turn long multi-speaker podcast episodes and interviews into 3–8 viral Shorts, Reels, and TikToks on NVIDIA 48GB cloud GPUs—without paying $39–$50/month subscriptions',
-        step1: 'Upload your podcast video file directly (MP4, MOV, MKV, or WebM — up to 3 hours & 1 GB)',
-        bullet1Title: 'AI Viral Hook & Moment Scoring (0–100)',
-        bullet1Desc: 'Faster-Whisper (90+ languages), Nex-N2.5-Pro VLM & Qwen 27B pinpoint the sharpest debates, stories, and soundbites.',
-        bullet2Title: 'Multi-Speaker Active Reframing (9:16, 1:1 & 16:9)',
-        bullet2Desc: 'Automatically tracks and centers active speakers in vertical 9:16, square 1:1, or fullscreen 16:9.',
-        spokeUrl: 'https://quvirl.com/podcasts/',
-        spokeLabel: 'Podcast to Shorts',
-        reason: 'you host or produce podcast and video content'
+        contextLine: 'I came across your podcast and wanted to share a tool we built for turning long-form episodes into short vertical clips without a monthly subscription.',
+        uploadItem: 'Upload your podcast video file directly (MP4, MOV, MKV, or WebM — up to 3 hours and 1 GB).',
+        framingItem: 'Automatic moment detection, active-speaker reframing (9:16, 1:1, or 16:9), and synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).',
+        reason: 'you produce podcast and video content and list a public contact email'
       };
     case 'youtuber':
       return {
-        badge: 'YouTube to Shorts AI',
-        headline: 'Turn your YouTube videos into viral Shorts for $4.50/video',
-        introLead: 'repurpose your 60–180 minute YouTube uploads into 3–8 high-retention Shorts, Reels, and TikToks on NVIDIA 48GB cloud GPUs—with zero monthly subscriptions',
-        step1: 'Upload your video file directly (MP4, MOV, MKV, or WebM — up to 3 hours & 1 GB)',
-        bullet1Title: 'AI Hook & Virality Scoring (0–100)',
-        bullet1Desc: 'Faster-Whisper CUDA, Nex-N2.5-Pro VLM & Qwen 27B isolate the highest-retention hooks past the 3-second mark.',
-        bullet2Title: 'Smart Auto-Reframe (9:16, 1:1 & 16:9)',
-        bullet2Desc: 'Active face & speaker tracking crops widescreen footage cleanly for TikTok, Reels & YouTube Shorts.',
-        spokeUrl: 'https://quvirl.com/videolab',
-        spokeLabel: 'AI Video Lab',
-        reason: 'you publish video content on YouTube and digital platforms'
+        contextLine: 'I came across your channel and wanted to share a tool we built for turning long-form YouTube videos into short vertical clips without a monthly subscription.',
+        uploadItem: 'Upload your video file directly (MP4, MOV, MKV, or WebM — up to 3 hours and 1 GB).',
+        framingItem: 'Automatic highlight detection, active-speaker reframing (9:16, 1:1, or 16:9), and word-synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).',
+        reason: 'you publish video content and list a public business inquiry email'
       };
     case 'streamer':
       return {
-        badge: 'Twitch & Kick Stream Clipper',
-        headline: 'Turn Twitch & Kick VODs into viral TikToks & Shorts for $4.50/video',
-        introLead: 'convert long Twitch and Kick streams or VODs into ready-to-post 9:16 gaming highlights with facecam + gameplay framing—without paying $39–$50/month subscriptions',
-        step1: 'Upload your stream or VOD file directly (MP4, MOV, MKV, or WebM — up to 3 hours & 1 GB)',
-        bullet1Title: 'AI Highlight & Hype Detection',
-        bullet1Desc: 'Faster-Whisper, Nex-N2.5 VLM & Qwen 27B scan audio energy and visual peaks to isolate top viral moments.',
-        bullet2Title: 'Facecam + Gameplay Reframe (9:16, 1:1 & 16:9)',
-        bullet2Desc: 'Frames facecam and gameplay cleanly for TikTok, Instagram Reels & YouTube Shorts with custom trimming.',
-        spokeUrl: 'https://quvirl.com/twitch/',
-        spokeLabel: 'Twitch & Kick Clipper',
-        reason: 'you create live streams and gaming video content'
+        contextLine: 'I came across your stream content and wanted to share a tool we built for turning long VODs into short clips for TikTok, Reels, and Shorts without a monthly subscription.',
+        uploadItem: 'Upload your stream or VOD file directly (MP4, MOV, MKV, or WebM — up to 3 hours and 1 GB).',
+        framingItem: 'Automatic highlight detection, clean facecam and gameplay reframing (9:16, 1:1, or 16:9), and synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).',
+        reason: 'you publish stream content and list a public contact email'
       };
     case 'clipper':
       return {
-        badge: 'Built for Video Clippers & Editors',
-        headline: 'Cut 3–8 viral shorts per video for $4.50 — zero monthly subscriptions',
-        introLead: 'turn 1–3 hour YouTube videos, podcasts, and Twitch/Kick streams into 3–8 viral 9:16, 1:1, or 16:9 clips on NVIDIA Ada Lovelace 48GB GPUs at a flat $4.50 per video',
-        step1: 'Upload your source video file directly (MP4, MOV, MKV, or WebM — up to 3 hours & 1 GB)',
-        bullet1Title: 'Multi-Modal Virality Scoring (0–100)',
-        bullet1Desc: 'Faster-Whisper CUDA + Nex-N2.5-Pro VLM + Qwen 27B score hooks and generate viral titles, descriptions & hashtags.',
-        bullet2Title: 'Smart Speaker Tracking & Interactive Studio',
-        bullet2Desc: 'Auto-reframe to 9:16, 1:1, or 16:9 with interactive timestamp scrubbers and custom subtitle placement.',
-        spokeUrl: 'https://quvirl.com/videolab',
-        spokeLabel: 'AI Video Lab',
-        reason: 'you work in short-form video editing and content clipping'
+        contextLine: 'I came across your short-form editing work and wanted to share a pay-per-video workflow we built at Quvirl for cutting long recordings into 3–8 finished clips.',
+        uploadItem: 'Upload source recordings directly (MP4, MOV, MKV, or WebM — up to 3 hours and 1 GB).',
+        framingItem: 'Automated hook detection, active-speaker reframing (9:16, 1:1, or 16:9), interactive timestamp trimming, and synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).',
+        reason: 'you work in short-form video editing and list a public contact email'
       };
     case 'influencer':
       return {
-        badge: 'Built for Creators & Influencers',
-        headline: 'Turn long videos into viral Shorts & Reels for $4.50/video',
-        introLead: 'turn long videos, vlogs, and camera-free scripts into crisp 1080p 60fps clips for TikTok, Instagram Reels, and YouTube Shorts—with zero $39–$50/month lock-in',
-        step1: 'Upload your raw video file directly (MP4, MOV, MKV, or WebM — up to 3 hours & 1 GB)',
-        bullet1Title: 'AI Viral Hook & Scene Scoring',
-        bullet1Desc: 'Automatically isolates your highest-retention hooks (scored 0–100) with viral titles and hashtags.',
-        bullet2Title: 'Smart Auto-Reframe (9:16, 1:1 & 16:9)',
-        bullet2Desc: 'Active face & speaker tracking keeps you centered cleanly across TikTok, Reels, Shorts, and square feeds.',
-        spokeUrl: 'https://quvirl.com/faceless/',
-        spokeLabel: 'AI Faceless Shorts',
-        reason: 'you create content for social media and digital audiences'
+        contextLine: 'I came across your work and wanted to share a tool we built for repurposing long videos into short clips for TikTok, Reels, and Shorts without paying for another monthly subscription.',
+        uploadItem: 'Upload your raw video file directly (MP4, MOV, MKV, or WebM — up to 3 hours and 1 GB).',
+        framingItem: 'Automatic moment detection, active-speaker reframing (9:16, 1:1, or 16:9), and word-synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).',
+        reason: 'you publish digital creator content and list a public inquiry email'
       };
     default:
       return {
-        badge: 'Quvirl AI Video Lab · Pay-Per-Video',
-        headline: 'Turn 1–3 hour videos into viral Shorts for $4.50/video — zero subscriptions',
-        introLead: 'turn long YouTube videos, podcasts, Twitch/Kick streams, or raw uploads into 3–8 viral 9:16, 1:1, or 16:9 shorts on NVIDIA 48GB cloud GPUs without monthly subscriptions',
-        step1: 'Upload your video file directly (MP4, MOV, MKV, or WebM — up to 3 hours & 1 GB)',
-        bullet1Title: 'AI Hook & Virality Scoring (0–100)',
-        bullet1Desc: 'Faster-Whisper (90+ languages), Nex-N2.5-Pro VLM & Qwen 27B isolate top viral moments automatically.',
-        bullet2Title: 'Smart Auto-Reframe (9:16, 1:1 & 16:9)',
-        bullet2Desc: 'Active face & speaker tracking frames subjects cleanly for TikTok, Instagram Reels & YouTube Shorts.',
-        spokeUrl: 'https://quvirl.com/videolab',
-        spokeLabel: 'AI Video Lab',
-        reason: 'you create video, podcast, or digital creator content'
+        contextLine: 'I came across your content and wanted to share a tool we built for turning long-form videos into short clips for TikTok, Reels, and Shorts without a monthly subscription.',
+        uploadItem: 'Upload your video file directly (MP4, MOV, MKV, or WebM — up to 3 hours and 1 GB).',
+        framingItem: 'Automatic highlight detection, active-speaker reframing (9:16, 1:1, or 16:9), and word-synced captions (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).',
+        reason: 'you publish video or creator content and list a public inquiry email'
       };
   }
 }
 
 /**
- * Generates an accurate AI Video Lab subject line matching live quvirl.com pay-per-video pricing ($4.50/video).
+ * Generates a calm, human, non-promotional subject line (no dollar signs or spammy buzzwords).
  */
 export function buildVideoLabSubject(creatorName, creatorType = 'creator') {
-  const cleanName = String(creatorName || '').trim();
+  const cleanName = isConfidentCreatorName(creatorName) ? String(creatorName).trim() : '';
   if (creatorType === 'podcaster') {
     return cleanName
-      ? `Turn ${cleanName} episodes into viral Shorts ($4.50/video, no monthly sub)`
-      : 'Turn 1–3 hour podcasts into viral Shorts ($4.50/video, zero subscriptions)';
+      ? `Short-form clips from ${cleanName} episodes (pay per video)`
+      : 'Turning long podcast episodes into short clips (pay per video)';
   }
   if (creatorType === 'streamer') {
     return cleanName
-      ? `Turn ${cleanName} streams into viral TikToks & Shorts ($4.50/video, no sub)`
-      : 'Turn Twitch & Kick VODs into viral Shorts ($4.50/video, no monthly sub)';
+      ? `Cutting ${cleanName} VODs into short clips (pay per video)`
+      : 'Turning long stream VODs into short clips without a monthly plan';
   }
   if (creatorType === 'clipper') {
     return cleanName
-      ? `${cleanName} — AI Shorts studio at $4.50/video (no $39–$50/mo sub)`
-      : 'AI viral Shorts studio — $4.50/video pay-per-video (zero subscriptions)';
+      ? `Quvirl AI Video Lab — pay-per-video clipping workflow for ${cleanName}`
+      : 'Pay-per-video short-form clipping workflow (Quvirl)';
   }
   return cleanName
-    ? `${cleanName} — turn long videos into viral Shorts ($4.50/video, no sub)`
-    : 'Turn long videos into viral Shorts — $4.50/video, zero monthly subscriptions';
+    ? `Short-form clips from long videos — note for ${cleanName}`
+    : 'Turning long videos into short clips without a monthly subscription';
 }
 
 /**
- * Generates a personal, creator-focused plain-text email aligned with live quvirl.com pricing & features.
+ * Generates a clean, concise, human-written plain-text email for Quvirl AI Video Lab.
  */
 export function buildVideoLabTextEmail(creatorName, creatorType = 'creator') {
-  const cleanName = String(creatorName || '').trim();
-  const greeting = cleanName ? `Hey ${cleanName},` : 'Hey there,';
+  const cleanName = isConfidentCreatorName(creatorName) ? String(creatorName).trim() : '';
+  const greeting = cleanName ? `Hi ${cleanName},` : 'Hi there,';
   const copy = getAudienceCopy(creatorType);
 
   return `${greeting}
 
-I came across your content and wanted to share Quvirl AI Video Lab — a cloud AI video studio built to help creators, podcasters, YouTubers, streamers, and clippers ${copy.introLead}.
+${copy.contextLine}
 
-Instead of locking you into $39/month or $50/month recurring subscriptions, Quvirl AI Video Lab uses transparent pay-per-video pricing: just $4.50 USD per video project.
+Quvirl AI Video Lab uses simple pay-per-video pricing ($4.50 per video project, paid only when you use it):
 
-WHAT YOU GET PER $4.50 VIDEO PROJECT:
-• ${copy.bullet1Title}: ${copy.bullet1Desc}
-• ${copy.bullet2Title}: ${copy.bullet2Desc}
-• Kinetic Word-Sync Captions: Frame-accurate word highlighting, auto-emojis, and viral presets (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).
-• Unlimited 1080p 60fps Exports (Zero Watermarks): Hardware-rendered via NVIDIA NVENC on enterprise 48GB Ada Lovelace GPUs with AAC 192kbps audio mastering.
-• Interactive Studio Editor: Curates 3–8 viral highlights per video with custom timestamp trimming, subtitle styling, and direct MP4 downloads.
+- Direct upload: ${copy.uploadItem}
+- Reframing & captions: ${copy.framingItem}
+- Clean exports: Interactive editor to adjust timing and styling, with unlimited 1080p 60fps MP4 exports and no watermarks per unlocked video.
 
-HOW IT WORKS:
-1. ${copy.step1}.
-2. Unlock full AI Video Lab studio access for $4.50/video (zero monthly subscriptions).
-3. Customize your 9:16, 1:1, or 16:9 clips & kinetic captions and export clean 1080p 60fps MP4s in seconds.
-
-Launch Quvirl AI Video Lab:
+If that could save time in your workflow, you can take a look here:
 https://quvirl.com/videolab
 
-Explore creator workflows:
-• Podcast to Shorts: https://quvirl.com/podcasts/
-• Twitch & Kick Clipper: https://quvirl.com/twitch/
-• AI Faceless Shorts: https://quvirl.com/faceless/
-
-Best,
+Best regards,
 The Quvirl Team
-https://quvirl.com/videolab
+https://quvirl.com
 
 ---
-You received this email because ${copy.reason} and your inquiry email is listed publicly.
-Reply "unsubscribe" anytime and we will remove you immediately.`;
+You received this email because ${copy.reason}.
+Reply "unsubscribe" if you would prefer not to hear from us again.`;
 }
 
 /**
- * Generates a responsive dark-themed HTML email strictly focused on Quvirl AI Video Lab
- * matching live quvirl.com pricing ($4.50/video pay-per-video) and current studio features.
+ * Generates a clean, understated editorial HTML email (Stripe/Linear style) for Quvirl AI Video Lab.
+ * Avoids heavy black neon cards, contradictory banner images, and spam-trigger formatting.
  */
 export function buildVideoLabHtmlEmail(creatorName, subject, creatorType = 'creator') {
-  const cleanName = String(creatorName || '').trim();
-  const greeting = cleanName ? `Hey ${cleanName},` : 'Hey there,';
+  const cleanName = isConfidentCreatorName(creatorName) ? String(creatorName).trim() : '';
+  const greeting = cleanName ? `Hi ${cleanName},` : 'Hi there,';
   const copy = getAudienceCopy(creatorType);
 
   const escapeHtml = str =>
@@ -587,31 +572,28 @@ export function buildVideoLabHtmlEmail(creatorName, subject, creatorType = 'crea
     body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
     table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
     img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
-    body { margin: 0; padding: 0; width: 100% !important; background-color: #000000; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #ffffff; }
-    @media only screen and (max-width: 620px) {
-      .email-container { width: 100% !important; max-width: 100% !important; }
-      .mobile-p-20 { padding: 20px !important; }
-      .mobile-p-16 { padding: 16px !important; }
-      .hero-title { font-size: 24px !important; line-height: 31px !important; }
-      .section-title { font-size: 19px !important; line-height: 25px !important; }
-      .stack-col { display: block !important; width: 100% !important; padding: 0 0 12px 0 !important; }
-      .btn-block { display: block !important; width: 100% !important; box-sizing: border-box !important; text-align: center !important; }
+    body { margin: 0; padding: 0; width: 100% !important; background-color: #f6f7f9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1f2937; }
+    @media only screen and (max-width: 600px) {
+      .email-shell { padding: 16px 10px !important; }
+      .email-card { border-radius: 10px !important; }
+      .card-pad { padding: 24px 20px !important; }
+      .header-pad { padding: 18px 20px !important; }
+      .footer-pad { padding: 18px 20px !important; }
     }
   </style>
 </head>
-<body style="margin: 0; padding: 0; background-color: #000000; color: #ffffff;">
+<body style="margin: 0; padding: 0; background-color: #f6f7f9; color: #1f2937;">
 <div style="display: none; max-height: 0; overflow: hidden; opacity: 0; color: transparent;">
-  Pay $4.50/video with zero monthly subscriptions. Turn 1–3 hour videos into viral 9:16, 1:1 &amp; 16:9 shorts in 1080p 60fps with zero watermarks.
+  Turn long videos into short clips in 9:16, 1:1, or 16:9 with synced captions — $4.50 per video, no monthly subscription.
 </div>
-<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #000000; padding: 24px 12px;">
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-shell" style="background-color: #f6f7f9; padding: 32px 16px;">
   <tr>
     <td align="center">
-      <!-- Container 600px -->
-      <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-container" style="max-width: 600px; background-color: #0a0a0a; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 16px; overflow: hidden;">
+      <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-card" style="max-width: 580px; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;">
 
-        <!-- Header -->
+        <!-- Minimal Brand Header -->
         <tr>
-          <td class="mobile-p-20" style="padding: 22px 28px; background-color: #070707; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">
+          <td class="header-pad" style="padding: 20px 32px; border-bottom: 1px solid #f1f5f9;">
             <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
               <tr>
                 <td align="left" valign="middle">
@@ -619,195 +601,97 @@ export function buildVideoLabHtmlEmail(creatorName, subject, creatorType = 'crea
                     <table role="presentation" border="0" cellpadding="0" cellspacing="0">
                       <tr>
                         <td valign="middle">
-                          <img src="https://quvirl.com/logo.png" alt="Quvirl" width="32" height="32" style="display: block; width: 32px; height: 32px; border-radius: 8px; border: 0;" />
+                          <img src="https://quvirl.com/logo.png" alt="Quvirl" width="24" height="24" style="display: block; width: 24px; height: 24px; border-radius: 6px; border: 0;" />
                         </td>
-                        <td valign="middle" style="padding-left: 10px; font-size: 21px; font-weight: 800; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; letter-spacing: -0.3px;">
-                          <span style="color: #ffffff;">Qu</span><span style="color: #58a6ff;">virl</span>
+                        <td valign="middle" style="padding-left: 9px; font-size: 16px; font-weight: 700; color: #111827; letter-spacing: -0.2px;">
+                          Quvirl
                         </td>
                       </tr>
                     </table>
                   </a>
                 </td>
-                <td align="right" valign="middle">
-                  <span style="display: inline-block; padding: 5px 12px; background-color: rgba(88, 166, 255, 0.12); border: 1px solid rgba(88, 166, 255, 0.35); border-radius: 6px; font-size: 11px; font-weight: 700; color: #58a6ff; letter-spacing: 0.6px; text-transform: uppercase;">
-                    AI Video Lab
-                  </span>
+                <td align="right" valign="middle" style="font-size: 12px; font-weight: 500; color: #6b7280;">
+                  AI Video Lab
                 </td>
               </tr>
             </table>
           </td>
         </tr>
 
-        <!-- Hero Section -->
+        <!-- Body Copy -->
         <tr>
-          <td class="mobile-p-20" style="padding: 28px 28px 18px 28px;">
-            <p style="margin: 0 0 10px 0; font-size: 15px; font-weight: 700; color: #58a6ff;">
+          <td class="card-pad" style="padding: 28px 32px 30px 32px;">
+            <p style="margin: 0 0 16px 0; font-size: 15px; line-height: 24px; color: #111827; font-weight: 500;">
               ${safeGreeting}
             </p>
-            <h1 class="hero-title" style="margin: 0 0 14px 0; font-size: 27px; line-height: 34px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;">
-              ${escapeHtml(copy.headline)}
-            </h1>
-            <p style="margin: 0 0 22px 0; font-size: 15px; line-height: 24px; color: #cbd5e1;">
-              We came across your content and wanted to share <strong style="color: #ffffff;">Quvirl AI Video Lab</strong> — built to help you ${escapeHtml(copy.introLead)}. Pay a flat <strong style="color: #ffffff;">$4.50 per video</strong> with instant studio access and unlimited watermark-free 1080p 60fps exports.
+            <p style="margin: 0 0 16px 0; font-size: 15px; line-height: 24px; color: #374151;">
+              ${escapeHtml(copy.contextLine)}
             </p>
-            <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+            <p style="margin: 0 0 18px 0; font-size: 15px; line-height: 24px; color: #374151;">
+              <strong style="color: #111827; font-weight: 600;">Quvirl AI Video Lab</strong> uses simple pay-per-video pricing — <strong style="color: #111827; font-weight: 600;">$4.50 per video project</strong>, paid only when you use it:
+            </p>
+
+            <!-- Clean Feature Summary Box -->
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; margin-bottom: 24px;">
               <tr>
-                <td align="center" style="border-radius: 8px; background-color: #22c55e;">
-                  <a href="https://quvirl.com/videolab" target="_blank" class="btn-block" style="display: inline-block; padding: 13px 26px; font-size: 14px; font-weight: 800; color: #000000; text-decoration: none; border-radius: 8px; letter-spacing: 0.2px;">
-                    Launch AI Video Lab ($4.50/video) →
+                <td style="padding: 18px 20px;">
+                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                    <tr>
+                      <td style="padding: 0 0 12px 0; font-size: 14px; line-height: 21px; color: #374151;">
+                        <strong style="color: #111827; font-weight: 600;">Direct upload:</strong> ${escapeHtml(copy.uploadItem)}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding: 0 0 12px 0; font-size: 14px; line-height: 21px; color: #374151; border-top: 1px solid #edf2f7; padding-top: 12px;">
+                        <strong style="color: #111827; font-weight: 600;">Reframing &amp; captions:</strong> ${escapeHtml(copy.framingItem)}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding: 12px 0 0 0; font-size: 14px; line-height: 21px; color: #374151; border-top: 1px solid #edf2f7;">
+                        <strong style="color: #111827; font-weight: 600;">Clean exports:</strong> Curates 3–8 short clips with an interactive editor to adjust timing and styling, plus unlimited 1080p 60fps MP4 exports without watermarks per unlocked video.
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Single Restrained CTA -->
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin-bottom: 24px;">
+              <tr>
+                <td align="center" style="border-radius: 7px; background-color: #111827;">
+                  <a href="https://quvirl.com/videolab" target="_blank" style="display: inline-block; padding: 11px 22px; font-size: 14px; font-weight: 600; color: #ffffff; text-decoration: none; border-radius: 7px;">
+                    Explore AI Video Lab
                   </a>
                 </td>
               </tr>
             </table>
-          </td>
-        </tr>
 
-        <!-- Showcase Card -->
-        <tr>
-          <td class="mobile-p-16" style="padding: 10px 24px 16px 24px;">
-            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #0e0e0e; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; overflow: hidden;">
-              <tr>
-                <td style="padding: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08);">
-                  <a href="https://quvirl.com/videolab" target="_blank" style="text-decoration: none; display: block;">
-                    <img src="https://quvirl.com/assets/email-video-lab.png" alt="Quvirl AI Video Lab — Turn Videos Into Viral Shorts" width="552" style="display: block; width: 100%; max-width: 552px; height: auto; border: 0;" />
-                  </a>
-                </td>
-              </tr>
-              <tr>
-                <td class="mobile-p-16" style="padding: 22px 24px;">
-                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 10px;">
-                    <tr>
-                      <td align="left" valign="middle">
-                        <span style="display: inline-block; padding: 3px 10px; background-color: rgba(88, 166, 255, 0.12); border: 1px solid rgba(88, 166, 255, 0.3); border-radius: 6px; font-size: 11px; font-weight: 700; color: #58a6ff; text-transform: uppercase; letter-spacing: 0.5px;">
-                          ${escapeHtml(copy.badge)}
-                        </span>
-                      </td>
-                      <td align="right" valign="middle" style="padding-left: 10px; white-space: nowrap;">
-                        <span style="font-size: 12px; font-weight: 700; color: #22c55e; white-space: nowrap;">
-                          $4.50 / Video
-                        </span>
-                      </td>
-                    </tr>
-                  </table>
-
-                  <h2 class="section-title" style="margin: 0 0 14px 0; font-size: 20px; line-height: 26px; font-weight: 700; color: #ffffff;">
-                    Powered by NVIDIA Ada Lovelace 48GB Cloud GPUs
-                  </h2>
-
-                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
-                    <tr>
-                      <td style="padding: 6px 0; vertical-align: top; width: 22px; color: #58a6ff; font-size: 15px; font-weight: 800;">✓</td>
-                      <td style="padding: 6px 0 6px 8px; font-size: 14px; line-height: 21px; color: #cbd5e1;">
-                        <strong style="color: #ffffff;">${escapeHtml(copy.bullet1Title)}:</strong> ${escapeHtml(copy.bullet1Desc)}
-                      </td>
-                    </tr>
-                    <tr>
-                      <td style="padding: 6px 0; vertical-align: top; width: 22px; color: #22c55e; font-size: 15px; font-weight: 800;">✓</td>
-                      <td style="padding: 6px 0 6px 8px; font-size: 14px; line-height: 21px; color: #cbd5e1;">
-                        <strong style="color: #ffffff;">${escapeHtml(copy.bullet2Title)}:</strong> ${escapeHtml(copy.bullet2Desc)}
-                      </td>
-                    </tr>
-                    <tr>
-                      <td style="padding: 6px 0; vertical-align: top; width: 22px; color: #58a6ff; font-size: 15px; font-weight: 800;">✓</td>
-                      <td style="padding: 6px 0 6px 8px; font-size: 14px; line-height: 21px; color: #cbd5e1;">
-                        <strong style="color: #ffffff;">Kinetic Word-Sync Captions:</strong> Word-by-word karaoke highlights, auto-emojis &amp; viral presets (Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert).
-                      </td>
-                    </tr>
-                    <tr>
-                      <td style="padding: 6px 0; vertical-align: top; width: 22px; color: #22c55e; font-size: 15px; font-weight: 800;">✓</td>
-                      <td style="padding: 6px 0 6px 8px; font-size: 14px; line-height: 21px; color: #cbd5e1;">
-                        <strong style="color: #ffffff;">Unlimited 1080p 60fps NVENC Exports:</strong> Zero watermarks, AAC 192kbps mastered audio &amp; full interactive studio editor per unlocked video.
-                      </td>
-                    </tr>
-                  </table>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-
-        <!-- 3-Step Workflow Strip -->
-        <tr>
-          <td class="mobile-p-16" style="padding: 4px 24px 16px 24px;">
-            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #0e0e0e; border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 12px;">
-              <tr>
-                <td class="mobile-p-16" style="padding: 20px 22px;">
-                  <p style="margin: 0 0 14px 0; font-size: 11px; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.8px;">
-                    From long-form video to 3–8 viral shorts
-                  </p>
-                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
-                    <tr>
-                      <td class="stack-col" width="33%" valign="top" style="padding-right: 10px;">
-                        <p style="margin: 0 0 4px 0; font-size: 12px; font-weight: 800; color: #58a6ff;">01 · UPLOAD VIDEO</p>
-                        <p style="margin: 0; font-size: 13px; line-height: 19px; color: #cbd5e1;">${escapeHtml(copy.step1)}.</p>
-                      </td>
-                      <td class="stack-col" width="33%" valign="top" style="padding-right: 10px;">
-                        <p style="margin: 0 0 4px 0; font-size: 12px; font-weight: 800; color: #22c55e;">02 · AI STUDIO ($4.50)</p>
-                        <p style="margin: 0; font-size: 13px; line-height: 19px; color: #cbd5e1;">Unlock full studio access for $4.50/video — no recurring sub.</p>
-                      </td>
-                      <td class="stack-col" width="34%" valign="top">
-                        <p style="margin: 0 0 4px 0; font-size: 12px; font-weight: 800; color: #ffffff;">03 · EXPORT 1080P60</p>
-                        <p style="margin: 0; font-size: 13px; line-height: 19px; color: #cbd5e1;">Customize captions &amp; download watermark-free MP4s.</p>
-                      </td>
-                    </tr>
-                  </table>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-
-        <!-- Bottom CTA Box -->
-        <tr>
-          <td class="mobile-p-16" style="padding: 4px 24px 26px 24px;">
-            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #0e0e0e; border: 1px solid rgba(88, 166, 255, 0.28); border-radius: 14px; text-align: center;">
-              <tr>
-                <td class="mobile-p-20" style="padding: 28px 24px;">
-                  <p style="margin: 0 0 8px 0; font-size: 12px; font-weight: 700; color: #22c55e; text-transform: uppercase; letter-spacing: 0.7px;">
-                    Skip $39–$50/month recurring subscriptions
-                  </p>
-                  <h3 style="margin: 0 0 10px 0; font-size: 22px; line-height: 28px; font-weight: 800; color: #ffffff;">
-                    Simple pay-per-video: $4.50 USD / video
-                  </h3>
-                  <p style="margin: 0 auto 20px auto; font-size: 14px; line-height: 22px; color: #94a3b8; max-width: 450px;">
-                    Unlock full AI Video Lab studio access, viral hook scoring, 9:16/1:1/16:9 auto-reframing &amp; unlimited <strong style="color: #ffffff;">1080p 60fps zero-watermark exports</strong> on demand.
-                  </p>
-                  <table role="presentation" border="0" cellpadding="0" cellspacing="0" align="center" style="margin: 0 auto;">
-                    <tr>
-                      <td align="center" style="border-radius: 10px; background-color: #58a6ff;">
-                        <a href="https://quvirl.com/videolab" target="_blank" class="btn-block" style="display: inline-block; padding: 14px 32px; font-size: 15px; font-weight: 800; color: #000000; text-decoration: none; border-radius: 10px; letter-spacing: 0.2px;">
-                          Launch AI Video Lab ($4.50) →
-                        </a>
-                      </td>
-                    </tr>
-                  </table>
-                  <p style="margin: 14px 0 0 0; font-size: 12px; color: #64748b;">
-                    Pay-Per-Video ($4.50) &bull; Zero Subscriptions &bull; 1080p 60fps NVENC &bull; Zero Watermarks
-                  </p>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-
-        <!-- Footer -->
-        <tr>
-          <td class="mobile-p-20" style="padding: 22px 28px 26px 28px; border-top: 1px solid rgba(255, 255, 255, 0.08); background-color: #050505; text-align: center;">
-            <p style="margin: 0 0 12px 0; font-size: 12px; line-height: 18px; color: #64748b;">
-              You received this email because ${escapeHtml(copy.reason)} and your public inquiry address is listed online.
-              If this isn't relevant to you, reply <strong style="color: #ffffff;">“unsubscribe”</strong> and we will remove you immediately.
+            <p style="margin: 0; font-size: 14px; line-height: 22px; color: #374151;">
+              Best regards,<br />
+              <strong style="color: #111827; font-weight: 600;">The Quvirl Team</strong><br />
+              <a href="https://quvirl.com/videolab" target="_blank" style="color: #2563eb; text-decoration: none;">quvirl.com/videolab</a>
             </p>
-            <p style="margin: 0 0 14px 0; font-size: 12px; color: #58a6ff;">
-              <a href="https://quvirl.com/videolab" style="color: #58a6ff; text-decoration: underline;">AI Video Lab</a>
-              &nbsp;&nbsp;|&nbsp;&nbsp;
-              <a href="https://quvirl.com/podcasts/" style="color: #58a6ff; text-decoration: underline;">Podcasts</a>
-              &nbsp;&nbsp;|&nbsp;&nbsp;
-              <a href="https://quvirl.com/twitch/" style="color: #58a6ff; text-decoration: underline;">Twitch &amp; Kick</a>
-              &nbsp;&nbsp;|&nbsp;&nbsp;
-              <a href="https://quvirl.com/faceless/" style="color: #58a6ff; text-decoration: underline;">Faceless Shorts</a>
+          </td>
+        </tr>
+
+        <!-- Quiet Footer -->
+        <tr>
+          <td class="footer-pad" style="padding: 18px 32px; background-color: #f9fafb; border-top: 1px solid #f1f5f9;">
+            <p style="margin: 0 0 8px 0; font-size: 12px; line-height: 18px; color: #6b7280;">
+              You received this message because ${escapeHtml(copy.reason)}. Reply <strong style="color: #374151; font-weight: 600;">unsubscribe</strong> if you would prefer not to hear from us again.
             </p>
-            <p style="margin: 0; font-size: 11px; color: #475569;">
-              © ${new Date().getFullYear()} Quvirl. All rights reserved.
+            <p style="margin: 0 0 6px 0; font-size: 12px; line-height: 18px; color: #9ca3af;">
+              <a href="https://quvirl.com/videolab" style="color: #6b7280; text-decoration: none;">AI Video Lab</a>
+              &nbsp;&middot;&nbsp;
+              <a href="https://quvirl.com/podcasts/" style="color: #6b7280; text-decoration: none;">Podcasts</a>
+              &nbsp;&middot;&nbsp;
+              <a href="https://quvirl.com/twitch/" style="color: #6b7280; text-decoration: none;">Twitch &amp; Kick</a>
+              &nbsp;&middot;&nbsp;
+              <a href="https://quvirl.com/faceless/" style="color: #6b7280; text-decoration: none;">Faceless Shorts</a>
+            </p>
+            <p style="margin: 0; font-size: 11px; line-height: 16px; color: #9ca3af;">
+              © ${new Date().getFullYear()} Quvirl
             </p>
           </td>
         </tr>
