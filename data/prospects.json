@@ -12113,9 +12113,10 @@
     "storeUrl": "https://www.youtube.com/@ShawnaciSchroeder",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T19:44:53.149Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "ddb2b01fc148f3e55698",
@@ -12128,9 +12129,10 @@
     "storeUrl": "https://www.youtube.com/shorts/gWNDVRn2tJg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T19:44:53.150Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "cf801f99b82b05fc7db1",
@@ -12143,9 +12145,10 @@
     "storeUrl": "https://www.youtube.com/shorts/RO6UYJ_Kit8",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T19:44:53.757Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "005e22b56ad111185395",
@@ -12158,9 +12161,10 @@
     "storeUrl": "https://www.youtube.com/shorts/dq5C514_ESE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T19:44:53.757Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "90f305527037522013b8",
@@ -12173,9 +12177,10 @@
     "storeUrl": "https://www.youtube.com/shorts/HJEHYXdTrpY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T19:44:54.053Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "ad75dbb35e8aaab64f39",
@@ -12188,9 +12193,10 @@
     "storeUrl": "https://apify.com/igolaizola/shopify-store-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-17T19:46:04.873Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "58d31a3f85bd69fd7c4a",
@@ -12203,9 +12209,10 @@
     "storeUrl": "https://apify.com/igolaizola/shopify-store-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-17T19:46:04.874Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "68554879d46a3bc77b1c",
@@ -12218,9 +12225,10 @@
     "storeUrl": "https://apify.com/igolaizola/shopify-store-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-17T19:46:04.874Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "7bec1da21669d4343f7d",
@@ -12233,9 +12241,10 @@
     "storeUrl": "https://www.datacaptive.com/technology-users-email-list/shopify-users-email-list",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-17T19:46:16.127Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   },
   {
     "id": "edfc2e843063274e188f",
@@ -12248,8 +12257,9 @@
     "storeUrl": "https://www.muttsandco.com",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-17T19:48:14.578Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T20:38:51.061Z"
   }
 ]
