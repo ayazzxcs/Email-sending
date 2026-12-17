@@ -11767,9 +11767,10 @@
     "storeUrl": "https://www.youtube.com/c/RavyniaGaming",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T07:17:14.473Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T08:36:14.199Z"
   },
   {
     "id": "f3c872b7a04c7ff5d038",
@@ -11782,9 +11783,10 @@
     "storeUrl": "https://www.youtube.com/chillnplay",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T07:17:14.474Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T08:36:14.199Z"
   },
   {
     "id": "ca271571c1c8047391c5",
@@ -11797,9 +11799,10 @@
     "storeUrl": "https://music.youtube.com/podcast/kGrtOUEyRhg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T07:17:14.745Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T08:36:14.199Z"
   },
   {
     "id": "9b4c82496bd2569c57c6",
@@ -11812,9 +11815,10 @@
     "storeUrl": "https://www.youtube.com/shorts/Ce63ZEBVUSg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T07:17:14.745Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T08:36:14.199Z"
   },
   {
     "id": "4d4d27d92f204329870c",
@@ -11827,9 +11831,10 @@
     "storeUrl": "https://www.youtube.com/shorts/uoUCt8t4VkE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T07:17:15.091Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T08:36:14.199Z"
   },
   {
     "id": "d776072f0f173c7cd400",
@@ -11842,8 +11847,9 @@
     "storeUrl": "https://www.youtube.com/shorts/NVmJze4Lj_Q",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T07:17:15.092Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-17T08:36:14.199Z"
   }
 ]
