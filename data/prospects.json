@@ -12590,9 +12590,10 @@
     "storeUrl": "https://www.youtube.com/bigjoel",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-18T18:07:16.589Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T19:02:19.668Z"
   },
   {
     "id": "3f58ffcc309da1720bb0",
@@ -12605,8 +12606,9 @@
     "storeUrl": "https://www.youtube.com/shorts/y1F1AEjxqhY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-18T18:07:17.160Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T19:02:19.668Z"
   }
 ]
