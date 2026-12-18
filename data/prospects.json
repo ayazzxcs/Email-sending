@@ -12273,9 +12273,10 @@
     "storeUrl": "https://www.youtube.com/@KevinCruz016",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T23:38:31.841Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   },
   {
     "id": "0dd7de1b8d10d2b8eddc",
@@ -12288,9 +12289,10 @@
     "storeUrl": "https://x.com/summit1g",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T23:38:32.158Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   },
   {
     "id": "a012609da273884c6f13",
@@ -12303,9 +12305,10 @@
     "storeUrl": "https://x.com/daz_black",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T23:38:32.158Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   },
   {
     "id": "0b498ddb9f1e7f325450",
@@ -12318,9 +12321,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T23:38:32.432Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   },
   {
     "id": "1a687b7188f174181e16",
@@ -12333,9 +12337,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T23:38:32.432Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   },
   {
     "id": "bcf461cd6c86a269a8bb",
@@ -12348,9 +12353,10 @@
     "storeUrl": "https://www.youtube.com/shorts/OOUMu4UjfSM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-17T23:38:32.433Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   },
   {
     "id": "bdc12468e3bcf7052acc",
@@ -12363,9 +12369,10 @@
     "storeUrl": "https://evidio.io/features/shopify-contact-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-17T23:39:03.365Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   },
   {
     "id": "c84b7afe0ea00d957b40",
@@ -12378,8 +12385,9 @@
     "storeUrl": "https://evidio.io/features/shopify-contact-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-17T23:39:03.365Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T00:46:58.529Z"
   }
 ]
