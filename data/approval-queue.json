@@ -1,1 +1,71 @@
-[]
+[
+  {
+    "id": "d6d74069217591559851",
+    "email": "dominey@gmail.com",
+    "audience": "creator",
+    "creatorName": "Todd Dominey",
+    "creatorUrl": "https://www.youtube.com/@dominey",
+    "creatorType": "youtuber",
+    "storeName": "Todd Dominey",
+    "storeUrl": "https://www.youtube.com/@dominey",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T12:41:42.627Z"
+  },
+  {
+    "id": "49a5cbb20d7dcbafc260",
+    "email": "diehardbarbiie@gmail.com",
+    "audience": "creator",
+    "creatorName": "WELLA 10GV Lightest Soft Golden Blonde #blonde ... - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/RvYKlCsFmco",
+    "creatorType": "youtuber",
+    "storeName": "WELLA 10GV Lightest Soft Golden Blonde #blonde ... - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/RvYKlCsFmco",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T12:41:43.294Z"
+  },
+  {
+    "id": "e0379311a1d74805626a",
+    "email": "yapssbusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "Warren Buffett & Charlie Munger on Quantitative Investing - YouTube",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "storeName": "Warren Buffett & Charlie Munger on Quantitative Investing - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T12:41:43.574Z"
+  },
+  {
+    "id": "3bee2bd4ca8ea01cc076",
+    "email": "homewithkellyp@gmail.com",
+    "audience": "creator",
+    "creatorName": "The secret to a fun Christmas dinner table #holidaydecor ... - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/pveHrRhwZVg",
+    "creatorType": "youtuber",
+    "storeName": "The secret to a fun Christmas dinner table #holidaydecor ... - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/pveHrRhwZVg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T12:41:43.574Z"
+  },
+  {
+    "id": "b434699bbb7c8a290cf0",
+    "email": "lawsnation@gmail.com",
+    "audience": "creator",
+    "creatorName": "Dallas Knows Dak Has Had a Great Career - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/CYdyofvVXH0",
+    "creatorType": "youtuber",
+    "storeName": "Dallas Knows Dak Has Had a Great Career - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/CYdyofvVXH0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T12:41:43.574Z"
+  },
+  {
+    "id": "065e0c3c1eb86034c7d8",
+    "email": "info@petspawt.com",
+    "audience": "ecommerce",
+    "storeName": "Pet Spawt | Natural Pet Store & Self-serve Dog Wash",
+    "storeUrl": "https://www.petspawt.com",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-18T12:45:59.378Z"
+  }
+]
