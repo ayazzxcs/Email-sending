@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "318330d21cfc0428c818",
+    "email": "contact.channelswu@gmail.com",
+    "audience": "creator",
+    "creatorName": "ProJared",
+    "creatorUrl": "https://bsky.app/profile/projared.bsky.social",
+    "creatorType": "youtuber",
+    "storeName": "ProJared",
+    "storeUrl": "https://bsky.app/profile/projared.bsky.social",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T05:18:53.141Z"
+  },
+  {
+    "id": "21e290861116127d9632",
+    "email": "ethanoneverything@gmail.com",
+    "audience": "creator",
+    "creatorName": "Ethan On Everything",
+    "creatorUrl": "https://www.tiktok.com/@everythingethan",
+    "creatorType": "influencer",
+    "storeName": "Ethan On Everything",
+    "storeUrl": "https://www.tiktok.com/@everythingethan",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T05:18:53.527Z"
+  },
+  {
+    "id": "ac95aaee55b08a925f06",
+    "email": "hookedandrootedcollabs@gmail.com",
+    "audience": "creator",
+    "creatorName": "Hooked and Rooted",
+    "creatorUrl": "https://www.youtube.com/c/HookedandRooted",
+    "creatorType": "youtuber",
+    "storeName": "Hooked and Rooted",
+    "storeUrl": "https://www.youtube.com/c/HookedandRooted",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T05:18:53.789Z"
+  },
+  {
+    "id": "2bacad9a14267203b37c",
+    "email": "garywoopr@gmail.com",
+    "audience": "creator",
+    "creatorName": "How Much YouTube Paid Me as a Tech Channel",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "storeName": "How Much YouTube Paid Me as a Tech Channel",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T05:18:54.219Z"
+  },
+  {
+    "id": "529cec394582d23cd60a",
+    "email": "attahalilintar.business@gmail.com",
+    "audience": "creator",
+    "creatorName": "Attahalilintar Business",
+    "creatorUrl": "https://www.youtube.com/shorts/e2wv_h3RhQE",
+    "creatorType": "youtuber",
+    "storeName": "Attahalilintar Business",
+    "storeUrl": "https://www.youtube.com/shorts/e2wv_h3RhQE",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T05:18:54.512Z"
+  },
+  {
+    "id": "790837aa43c4272efb32",
+    "email": "carriedaytonproductions@gmail.com",
+    "audience": "creator",
+    "creatorName": "the spice girls raised me - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/j5Um_CUiJYI",
+    "creatorType": "youtuber",
+    "storeName": "the spice girls raised me - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/j5Um_CUiJYI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-18T05:18:54.512Z"
+  }
+]
