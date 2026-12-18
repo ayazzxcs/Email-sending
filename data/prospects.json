@@ -12497,9 +12497,10 @@
     "storeUrl": "https://www.youtube.com/@dominey",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-18T12:41:42.627Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T14:02:36.638Z"
   },
   {
     "id": "49a5cbb20d7dcbafc260",
@@ -12512,9 +12513,10 @@
     "storeUrl": "https://www.youtube.com/shorts/RvYKlCsFmco",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-18T12:41:43.294Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T14:02:36.638Z"
   },
   {
     "id": "e0379311a1d74805626a",
@@ -12527,9 +12529,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-18T12:41:43.574Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T14:02:36.638Z"
   },
   {
     "id": "3bee2bd4ca8ea01cc076",
@@ -12542,9 +12545,10 @@
     "storeUrl": "https://www.youtube.com/shorts/pveHrRhwZVg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-18T12:41:43.574Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T14:02:36.638Z"
   },
   {
     "id": "b434699bbb7c8a290cf0",
@@ -12557,9 +12561,10 @@
     "storeUrl": "https://www.youtube.com/shorts/CYdyofvVXH0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-18T12:41:43.574Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T14:02:36.638Z"
   },
   {
     "id": "065e0c3c1eb86034c7d8",
@@ -12569,8 +12574,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-18T12:45:59.378Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-18T14:02:36.638Z"
   }
 ]
