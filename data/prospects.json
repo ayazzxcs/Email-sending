@@ -12766,9 +12766,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T06:20:05.831Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T08:13:20.516Z"
   },
   {
     "id": "2e9dc8b07ec0657832eb",
@@ -12781,9 +12782,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T06:20:06.101Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T08:13:20.517Z"
   },
   {
     "id": "cd6b49c6632564211686",
@@ -12796,8 +12798,9 @@
     "storeUrl": "https://www.youtube.com/shorts/KLHKmhjjXSI",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T06:20:06.101Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T08:13:20.517Z"
   }
 ]
