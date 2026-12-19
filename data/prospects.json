@@ -12894,9 +12894,10 @@
     "storeUrl": "https://www.tiktok.com/@trarags",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T21:15:51.449Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T22:19:03.933Z"
   },
   {
     "id": "2f849a26df36622da7c0",
@@ -12909,9 +12910,10 @@
     "storeUrl": "https://www.youtube.com/c/TheChromaticMusicTeacher",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T21:15:51.673Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T22:19:03.933Z"
   },
   {
     "id": "ed659c9250b60e4182dd",
@@ -12924,9 +12926,10 @@
     "storeUrl": "https://www.youtube.com/shorts/Se5MGJtn_iE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T21:15:52.326Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T22:19:03.933Z"
   },
   {
     "id": "f62d965c8a7c220d2899",
@@ -12936,8 +12939,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-19T21:18:28.214Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T22:19:03.933Z"
   }
 ]
