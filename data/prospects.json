@@ -12814,9 +12814,10 @@
     "storeUrl": "https://www.youtube.com/shorts/Y6TBMYF8hv8",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T13:14:40.637Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T14:21:12.404Z"
   },
   {
     "id": "a530b74a34b159fb703b",
@@ -12829,9 +12830,10 @@
     "storeUrl": "https://www.youtube.com/shorts/dbnUsGeW6Nk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T13:14:40.637Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T14:21:12.405Z"
   },
   {
     "id": "0e6f0d58ae3730ecc495",
@@ -12844,9 +12846,10 @@
     "storeUrl": "https://eva.guru/answers/will-my-business-address-show-on-shopify",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-19T13:15:32.728Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T14:21:12.405Z"
   },
   {
     "id": "147d890bfa9d6918fc55",
@@ -12859,9 +12862,10 @@
     "storeUrl": "https://eva.guru/answers/will-my-business-address-show-on-shopify",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-19T13:15:32.729Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T14:21:12.405Z"
   },
   {
     "id": "5a57b20c5cb5e3b3ec3e",
@@ -12874,8 +12878,9 @@
     "storeUrl": "https://eva.guru/answers/will-my-business-address-show-on-shopify",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-19T13:15:32.729Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T14:21:12.405Z"
   }
 ]
