@@ -12943,5 +12943,62 @@
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
     "approvedAt": "2026-12-19T22:19:03.933Z"
+  },
+  {
+    "id": "44ff5ceacb9eabdb751e",
+    "email": "thechugsbiz@gmail.com",
+    "creatorName": "The Chugs",
+    "creatorUrl": "https://x.com/the_chugs",
+    "creatorType": "creator",
+    "audience": "creator",
+    "storeName": "The Chugs",
+    "storeUrl": "https://x.com/the_chugs",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-19T23:54:02.525Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "5e276f60f0938094e3c3",
+    "email": "kontaktyespar@gmail.com",
+    "creatorName": "Jesper Vejsgaard",
+    "creatorUrl": "https://www.instagram.com/yesparv",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Jesper Vejsgaard",
+    "storeUrl": "https://www.instagram.com/yesparv",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-19T23:54:02.527Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f7d55b798f3bd340f908",
+    "email": "info@clevercrittersworld.com",
+    "storeName": "Clever Critter Pet Shops | White Mountains, NH",
+    "storeUrl": "https://clevercritter.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-19T23:56:52.344Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "04a166a01b494d37557f",
+    "email": "hello@bawcreative.co.uk",
+    "creatorName": "eCommerce Growth Agency",
+    "creatorUrl": "https://www.bawcreative.co.uk",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "eCommerce Growth Agency",
+    "storeUrl": "https://www.bawcreative.co.uk",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-19T23:57:10.709Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
