@@ -12882,5 +12882,62 @@
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
     "approvedAt": "2026-12-19T14:21:12.405Z"
+  },
+  {
+    "id": "2ee645bc75771e973fbb",
+    "email": "traragsbusiness@gmail.com",
+    "creatorName": "Tra Rags",
+    "creatorUrl": "https://www.tiktok.com/@trarags",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Tra Rags",
+    "storeUrl": "https://www.tiktok.com/@trarags",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-19T21:15:51.449Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2f849a26df36622da7c0",
+    "email": "thechromaticmusicteacher@gmail.com",
+    "creatorName": "The Chromatic Music Teacher",
+    "creatorUrl": "https://www.youtube.com/c/TheChromaticMusicTeacher",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "The Chromatic Music Teacher",
+    "storeUrl": "https://www.youtube.com/c/TheChromaticMusicTeacher",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-19T21:15:51.673Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "ed659c9250b60e4182dd",
+    "email": "talkativetri@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/Se5MGJtn_iE",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/Se5MGJtn_iE",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-19T21:15:52.326Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f62d965c8a7c220d2899",
+    "email": "sales@shopdowntowndogs.com",
+    "storeName": "Contact Us / Returns & Exchanges – Downtown Dogs",
+    "storeUrl": "https://www.shopdowntowndogs.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-19T21:18:28.214Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
