@@ -12686,9 +12686,10 @@
     "storeUrl": "https://www.youtube.com/c/Saintsfan/about",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T01:16:41.944Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T02:19:46.083Z"
   },
   {
     "id": "1ee8d38337013251a021",
@@ -12701,9 +12702,10 @@
     "storeUrl": "https://www.youtube.com/GamingNacho",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T01:16:42.591Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T02:19:46.083Z"
   },
   {
     "id": "0a7b6874c9f31c9742b1",
@@ -12716,9 +12718,10 @@
     "storeUrl": "https://www.lastpodcastontheleft.com",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-19T01:18:03.288Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T02:19:46.083Z"
   },
   {
     "id": "911fdabd3a0c2c61ab0b",
@@ -12731,9 +12734,10 @@
     "storeUrl": "https://www.lastpodcastontheleft.com",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-19T01:18:03.288Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T02:19:46.083Z"
   },
   {
     "id": "6a2e1ab2f40d557aa52c",
@@ -12746,8 +12750,9 @@
     "storeUrl": "https://www.lastpodcastontheleft.com",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-19T01:18:03.288Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-19T02:19:46.083Z"
   }
 ]
