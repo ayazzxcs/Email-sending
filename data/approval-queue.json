@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "id": "77bbf1aadc2a0799228f",
+    "email": "livbria@gmail.com",
+    "audience": "creator",
+    "creatorName": "Livvin Media LLC",
+    "creatorUrl": "https://www.livvinmedia.com",
+    "creatorType": "podcaster",
+    "storeName": "Livvin Media LLC",
+    "storeUrl": "https://www.livvinmedia.com",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T16:08:25.248Z"
+  },
+  {
+    "id": "718e993b530a88407ec6",
+    "email": "livvinforfoodpod@gmail.com",
+    "audience": "creator",
+    "creatorName": "Livvin Media LLC",
+    "creatorUrl": "https://www.livvinmedia.com",
+    "creatorType": "podcaster",
+    "storeName": "Livvin Media LLC",
+    "storeUrl": "https://www.livvinmedia.com",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T16:08:25.249Z"
+  },
+  {
+    "id": "3a69e0a981a1a3075e5f",
+    "email": "fearmeoutpodcast@gmail.com",
+    "audience": "creator",
+    "creatorName": "About Dana Saperstien PhD.",
+    "creatorUrl": "https://www.fearmeoutpodcast.com/dana-saperstien-podcast-host",
+    "creatorType": "podcaster",
+    "storeName": "About Dana Saperstien PhD.",
+    "storeUrl": "https://www.fearmeoutpodcast.com/dana-saperstien-podcast-host",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T16:08:25.249Z"
+  },
+  {
+    "id": "ef06485578e560c179a4",
+    "email": "betweentheworldspodcast@gmail.com.contributors",
+    "audience": "creator",
+    "creatorName": "Between the Worlds Podcast",
+    "creatorUrl": "https://open.spotify.com/show/2bUboXOrbKyAaf0GzouJ7k",
+    "creatorType": "podcaster",
+    "storeName": "Between the Worlds Podcast",
+    "storeUrl": "https://open.spotify.com/show/2bUboXOrbKyAaf0GzouJ7k",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T16:08:25.249Z"
+  },
+  {
+    "id": "2d2aa5889d1f12d9c61a",
+    "email": "reallovepodcast@gmail.com",
+    "audience": "creator",
+    "creatorName": "Contact Us",
+    "creatorUrl": "http://www.reallovepodcast.com/contact",
+    "creatorType": "podcaster",
+    "storeName": "Contact Us",
+    "storeUrl": "http://www.reallovepodcast.com/contact",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T16:08:25.249Z"
+  },
+  {
+    "id": "503d188d811d5b4ab3e4",
+    "email": "livvinmedia@gmail.com",
+    "audience": "creator",
+    "creatorName": "Livvin Media LLC",
+    "creatorUrl": "https://www.livvinmedia.com",
+    "creatorType": "podcaster",
+    "storeName": "Livvin Media LLC",
+    "storeUrl": "https://www.livvinmedia.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-20T16:12:15.638Z"
+  },
+  {
+    "id": "ae79f774e5bcfce281d1",
+    "email": "info@mysite.com",
+    "audience": "creator",
+    "creatorName": "About Dana Saperstien PhD.",
+    "creatorUrl": "https://www.fearmeoutpodcast.com/dana-saperstien-podcast-host",
+    "creatorType": "podcaster",
+    "storeName": "About Dana Saperstien PhD.",
+    "storeUrl": "https://www.fearmeoutpodcast.com/dana-saperstien-podcast-host",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-20T16:12:19.952Z"
+  },
+  {
+    "id": "957f1b55e736c9f3744a",
+    "email": "nick@truenativemedia.com",
+    "audience": "creator",
+    "creatorName": "Contact",
+    "creatorUrl": "https://www.exwivesundercover.com/contact",
+    "creatorType": "podcaster",
+    "storeName": "Contact",
+    "storeUrl": "https://www.exwivesundercover.com/contact",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-20T16:12:43.863Z"
+  },
+  {
+    "id": "535708c1c72eb483b33e",
+    "email": "exwivesundercover@gmail.com",
+    "audience": "creator",
+    "creatorName": "Contact",
+    "creatorUrl": "https://www.exwivesundercover.com/contact",
+    "creatorType": "podcaster",
+    "storeName": "Contact",
+    "storeUrl": "https://www.exwivesundercover.com/contact",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-20T16:12:43.864Z"
+  }
+]
