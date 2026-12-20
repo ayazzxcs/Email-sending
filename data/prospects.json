@@ -13205,9 +13205,10 @@
     "storeUrl": "https://www.livvinmedia.com",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T16:08:25.248Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "718e993b530a88407ec6",
@@ -13220,9 +13221,10 @@
     "storeUrl": "https://www.livvinmedia.com",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T16:08:25.249Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "3a69e0a981a1a3075e5f",
@@ -13235,9 +13237,10 @@
     "storeUrl": "https://www.fearmeoutpodcast.com/dana-saperstien-podcast-host",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T16:08:25.249Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "ef06485578e560c179a4",
@@ -13250,9 +13253,10 @@
     "storeUrl": "https://open.spotify.com/show/2bUboXOrbKyAaf0GzouJ7k",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T16:08:25.249Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "2d2aa5889d1f12d9c61a",
@@ -13265,9 +13269,10 @@
     "storeUrl": "http://www.reallovepodcast.com/contact",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T16:08:25.249Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "503d188d811d5b4ab3e4",
@@ -13280,9 +13285,10 @@
     "storeUrl": "https://www.livvinmedia.com",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-20T16:12:15.638Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "ae79f774e5bcfce281d1",
@@ -13295,9 +13301,10 @@
     "storeUrl": "https://www.fearmeoutpodcast.com/dana-saperstien-podcast-host",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-20T16:12:19.952Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "957f1b55e736c9f3744a",
@@ -13310,9 +13317,10 @@
     "storeUrl": "https://www.exwivesundercover.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-20T16:12:43.863Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   },
   {
     "id": "535708c1c72eb483b33e",
@@ -13325,8 +13333,9 @@
     "storeUrl": "https://www.exwivesundercover.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-20T16:12:43.864Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T18:37:12.826Z"
   }
 ]
