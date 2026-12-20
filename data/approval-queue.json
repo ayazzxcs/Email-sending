@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "185047b42fb3dd5f8970",
+    "email": "c4onyt@gmail.com",
+    "audience": "creator",
+    "creatorName": "PAPAxC4",
+    "creatorUrl": "https://x.com/PAPAxC4",
+    "creatorType": "creator",
+    "storeName": "PAPAxC4",
+    "storeUrl": "https://x.com/PAPAxC4",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T23:33:16.773Z"
+  },
+  {
+    "id": "155d6df9426ba8221ece",
+    "email": "contactcarlosstory@gmail.com",
+    "audience": "creator",
+    "creatorName": "CarlosStory",
+    "creatorUrl": "https://www.youtube.com/@CarlosStory",
+    "creatorType": "youtuber",
+    "storeName": "CarlosStory",
+    "storeUrl": "https://www.youtube.com/@CarlosStory",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T23:33:16.774Z"
+  },
+  {
+    "id": "e838df8fdcb5757ece96",
+    "email": "dkdktv92@gmail.com",
+    "audience": "creator",
+    "creatorName": "Why ADOR Brought Up aespa in the Min Hee-jin Lawsuit - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/mRmfHcE1lzg",
+    "creatorType": "youtuber",
+    "storeName": "Why ADOR Brought Up aespa in the Min Hee-jin Lawsuit - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/mRmfHcE1lzg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T23:33:17.017Z"
+  },
+  {
+    "id": "6dda826714903f8c8a5d",
+    "email": "malimiso028@gmail.com",
+    "audience": "creator",
+    "creatorName": "How To Remove Google Account from YouTube App (2025)",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "storeName": "How To Remove Google Account from YouTube App (2025)",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-20T23:33:17.280Z"
+  }
+]
