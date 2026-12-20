@@ -12955,9 +12955,10 @@
     "storeUrl": "https://x.com/the_chugs",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T23:54:02.525Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T01:12:55.242Z"
   },
   {
     "id": "5e276f60f0938094e3c3",
@@ -12970,9 +12971,10 @@
     "storeUrl": "https://www.instagram.com/yesparv",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-19T23:54:02.527Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T01:12:55.242Z"
   },
   {
     "id": "f7d55b798f3bd340f908",
@@ -12982,9 +12984,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-19T23:56:52.344Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T01:12:55.242Z"
   },
   {
     "id": "04a166a01b494d37557f",
@@ -12997,8 +13000,9 @@
     "storeUrl": "https://www.bawcreative.co.uk",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-19T23:57:10.709Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-20T01:12:55.242Z"
   }
 ]
