@@ -533,6 +533,8 @@ Quvirl AI Video Lab uses simple pay-per-video pricing ($4.50 per video project, 
 If that could save time in your workflow, you can take a look here:
 https://quvirl.com/videolab
 
+P.S. If you share creator tools with your audience, our affiliate program pays 20% net commission on qualifying AI Video Lab sales for 1 month after a customer's first purchase (30-day tracking, automated payouts via Kelviq): https://quvirl.com/affiliates
+
 Best regards,
 The Quvirl Team
 https://quvirl.com
@@ -667,6 +669,10 @@ export function buildVideoLabHtmlEmail(creatorName, subject, creatorType = 'crea
               </tr>
             </table>
 
+            <p style="margin: 0 0 22px 0; padding-top: 16px; border-top: 1px solid #f1f5f9; font-size: 13px; line-height: 20px; color: #4b5563;">
+              <strong style="color: #111827; font-weight: 600;">Affiliate program:</strong> If you share tools with your audience, you can earn 20% net commission on qualifying AI Video Lab sales for 1 month after a customer&rsquo;s first purchase (30-day tracking, automated payouts via Kelviq). <a href="https://quvirl.com/affiliates" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: 500;">Program details &rarr;</a>
+            </p>
+
             <p style="margin: 0; font-size: 14px; line-height: 22px; color: #374151;">
               Best regards,<br />
               <strong style="color: #111827; font-weight: 600;">The Quvirl Team</strong><br />
@@ -683,6 +689,8 @@ export function buildVideoLabHtmlEmail(creatorName, subject, creatorType = 'crea
             </p>
             <p style="margin: 0 0 6px 0; font-size: 12px; line-height: 18px; color: #9ca3af;">
               <a href="https://quvirl.com/videolab" style="color: #6b7280; text-decoration: none;">AI Video Lab</a>
+              &nbsp;&middot;&nbsp;
+              <a href="https://quvirl.com/affiliates" style="color: #6b7280; text-decoration: none;">Affiliates</a>
               &nbsp;&middot;&nbsp;
               <a href="https://quvirl.com/podcasts/" style="color: #6b7280; text-decoration: none;">Podcasts</a>
               &nbsp;&middot;&nbsp;

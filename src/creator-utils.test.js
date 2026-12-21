@@ -142,10 +142,14 @@ test('Creator AI Video Lab drafts are clean, concise, accurate, and free of spam
   assert.match(text, /\$4\.50 per video project/);
   assert.match(text, /Viral Impact Gold, Creator Neon, Minimal Clean, Red Alert/);
   assert.match(text, /9:16, 1:1, or 16:9/);
+  assert.match(text, /https:\/\/quvirl\.com\/affiliates/);
+  assert.match(text, /20% net commission/);
+  assert.match(text, /Kelviq/);
 
   assert.match(html, /Hi Alex Rivera,/);
   assert.match(html, /Explore AI Video Lab/);
   assert.match(html, /\$4\.50 per video project/);
+  assert.match(html, /https:\/\/quvirl\.com\/affiliates/);
   assert.match(html, /background-color: #ffffff/);
 
   // Fallback when creatorName is empty or noisy video title
@@ -202,9 +206,14 @@ test('Preserved Shopify e-commerce helpers extract role emails, clean store name
   assert.match(text, /AI Video Lab/);
   assert.match(text, /\$4\.50 per video/);
   assert.match(text, /https:\/\/quvirl\.com\/product-research/);
+  assert.match(text, /https:\/\/quvirl\.com\/affiliates/);
+  assert.match(text, /AI Video Lab only/);
+  assert.match(text, /20% net commission/);
   assert.match(html, /Hi Wishbones team,/);
   assert.match(html, /Product Demand Radar/);
   assert.match(html, /AI Video Lab/);
+  assert.match(html, /Affiliate program \(AI Video Lab only\):/);
+  assert.match(html, /https:\/\/quvirl\.com\/affiliates/);
   assert.match(html, /background-color: #ffffff/);
 
   // Guard against outdated pricing/preset copy, URL paste, and outdated banners
