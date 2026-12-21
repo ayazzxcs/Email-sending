@@ -13541,9 +13541,10 @@
     "storeUrl": "https://x.com/PAPAxC4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T23:33:16.773Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T02:20:34.778Z"
   },
   {
     "id": "155d6df9426ba8221ece",
@@ -13556,9 +13557,10 @@
     "storeUrl": "https://www.youtube.com/@CarlosStory",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T23:33:16.774Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T02:20:34.779Z"
   },
   {
     "id": "e838df8fdcb5757ece96",
@@ -13571,9 +13573,10 @@
     "storeUrl": "https://www.youtube.com/shorts/mRmfHcE1lzg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T23:33:17.017Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T02:20:34.779Z"
   },
   {
     "id": "6dda826714903f8c8a5d",
@@ -13586,8 +13589,9 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-20T23:33:17.280Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T02:20:34.779Z"
   }
 ]
