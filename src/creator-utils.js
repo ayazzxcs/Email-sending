@@ -316,20 +316,38 @@ const CONTENT_ITEM_URL_RX =
 const INVALID_NAME_CHARS_RX = /["“”‘’?!#$%^*+=[\](){}<>…\\\/]/;
 
 const HEADLINE_START_RX =
-  /^(who|what|why|how|when|where|which|did|do|does|can|could|should|would|will|is|are|was|were|watch|listen|subscribe|top\s+\d+|best\s+\d+|\d+\s+(ways|tips|things|reasons|facts|minutes|hours|days|secrets)|ep\.?\s*#?\d+|episode\s*#?\d+|part\s*\d+|vol\.?\s*\d+|i\s+(tried|made|built|spent|tested|found|bought|asked|went|quit)|we\s+(tried|made|built|tested)|my\s+(honest|full|first|new|biggest)|the\s+(truth|secret|real|best|worst|ultimate|complete))\b/i;
+  /^(who|what|why|how|when|where|which|did|do|does|can|could|should|would|will|is|are|was|were|watch|listen|subscribe|contact|about|welcome|homepage|home\s+page|become\s+a|get\s+in\s+touch|work\s+with|partner\s+with|reach\s+out|sponsor(?:ship)?s?|advertise|apply|join|register|sign\s+up|book(?:ing)?|hire|meet|email|follow|buy|shop|order|top\s+\d+|best\s+\d+|\d+\s+(ways|tips|things|reasons|facts|minutes|hours|days|secrets)|ep\.?\s*#?\d+|episode\s*#?\d+|part\s*\d+|vol\.?\s*\d+|i\s+(tried|made|built|spent|tested|found|bought|asked|went|quit)|we\s+(tried|made|built|tested)|my\s+(honest|full|first|new|biggest)|the\s+(truth|secret|real|best|worst|ultimate|complete))\b/i;
 
 const NON_NAME_PHRASE_RX =
-  /\b(official\s+video|music\s+video|full\s+episode|podcast\s+episode|highlights|reaction|trailer|review|tutorial|unboxing|explained|ep\.?\s*#?\d+|s\d+e\d+|page\s+not\s+found|404|just\s+a\s+moment|access\s+denied|sign\s+in|log\s+in|home\s+page|linktree|beacons|stan\s+store|carrd|bio\.site|youtube|tiktok|instagram|twitch|spotify|apple\s+podcasts|buzzsprout|substack|patreon)\b/i;
+  /\b(official\s+video|music\s+video|full\s+episode|podcast\s+episode|highlights|reaction|trailer|review|tutorial|unboxing|explained|ep\.?\s*#?\d+|s\d+e\d+|page\s+not\s+found|404|403|500|just\s+a\s+moment|access\s+denied|sign\s+in|log\s+in|home\s*page|welcome|contact|about\s+us|sponsors?|sponsorship|advertise|opportunities|levels|customer\s+support|store\s+finder|growth\s+agency|ecommerce|e-commerce|shopify|business|media\s+kit|rate\s+card|press\s+kit|faq|privacy|terms|disclaimer|sitemap|newsletter|playlists?|videos|linktree|beacons|stan\s+store|carrd|bio\.site|youtube|tiktok|instagram|twitch|spotify|apple\s+podcasts|buzzsprout|substack|patreon|bsky\.social)\b/i;
+
+const GENERIC_SINGLE_WORD_RX =
+  /^(us|uk|gb|ca|au|de|fr|es|it|in|jp|br|mx|nl|se|no|dk|pl|ie|nz|we|our|me|my|i|you|your|they|them|home|main|index|page|site|blog|news|info|mail|email|admin|team|staff|all|more|new|top|live|show|shows|podcast|podcasts|channel|creator|video|videos|clips|here|there|support|help|sales|press|media|hello|hi|hey|work|booking|bookings|collab|collabs|contact|about|welcome|sponsors?|business)$/i;
+
+const EMAIL_ROLE_PART_RX =
+  /^(info|hello|contact|collab|collabs|booking|bookings|business|inquiries|inquiry|press|media|mgmt|management|team|sponsor|sponsors|sponsorships?|podcast|pr|hi|hey|admin|sales|support|help|mail|email|work|ops|store|shop|official|clips|channel|studio|studios|hq|real|the|me|my|news)$/i;
+
+const COUNTRY_SEGMENT_RX = /^(us|uk|gb|ca|au|de|fr|es|it|in|jp|br|mx|nl|se|no|dk|pl|ie|nz)$/i;
+
+const HANDLE_DOMAIN_EXT_RX =
+  /\.(com|net|org|co|io|tv|fm|me|ai|gg|be|social|app|store|shop|online|xyz|dev|tech|club|space|live|info|biz|edu|gov)$/i;
 
 function isConfidentCreatorName(candidate) {
   const s = String(candidate || '').trim();
   if (s.length < 2 || s.length > 32) return false;
   if (INVALID_NAME_CHARS_RX.test(s)) return false;
-  if (/^https?:\/\//i.test(s) || /\.(com|net|org|co|io|tv|fm|me|ai|gg|be)$/i.test(s)) return false;
+  if (/^https?:\/\//i.test(s) || HANDLE_DOMAIN_EXT_RX.test(s) || /\.[a-z]{2,}\./i.test(s)) return false;
   if (/^\d+$/.test(s)) return false;
+  if (/'s\s+videos$/i.test(s)) return false;
 
   const words = s.split(/\s+/).filter(Boolean);
   if (words.length === 0 || words.length > 4) return false;
+  if (words.length === 1 && GENERIC_SINGLE_WORD_RX.test(words[0])) return false;
+  // Reject any long concatenated word with no internal capitalization (e.g. "Foodoriginspodcast", "Thecoopwithkit")
+  if (words.some(w => w.length >= 13 && !/[a-z][A-Z]/.test(w))) return false;
+  // Reject YouTube/social random video IDs (e.g. "0Mnnlf61fBs", "DbnUsGeW6Nk", "9ZLxYNt R00")
+  if (words.length === 1 && /[0-9]/.test(s) && /[a-z]/.test(s) && /[A-Z]/.test(s) && s.length >= 8) return false;
+  if (words.length === 2 && s.replace(/\s+/g, '').length === 11 && /[0-9]/.test(s) && /[a-z]/.test(s) && /[A-Z]/.test(s)) return false;
   if (HEADLINE_START_RX.test(s)) return false;
   if (NON_NAME_PHRASE_RX.test(s)) return false;
 
@@ -358,11 +376,16 @@ export function cleanCreatorName(rawTitle, url = '', email = '') {
       isContentItemUrl = CONTENT_ITEM_URL_RX.test(fullUrl);
 
       if (MULTI_TENANT_CREATOR_HOSTS.has(host) || SOCIAL_CREATOR_HOSTS.has(host)) {
-        const firstSeg = segments[0] || '';
-        if (firstSeg && !/^(channel|c|user|show|shows|podcast|podcasts|in|p|reel|reels|watch|shorts|live|videos|episode|playlist)$/i.test(firstSeg)) {
-          handleFromUrl = firstSeg.replace(/^@/, '');
-        } else if (segments[1] && /^(c|user)$/i.test(firstSeg)) {
-          handleFromUrl = segments[1].replace(/^@/, '');
+        // Never treat a video/short/episode/reel ID as a creator handle
+        if (!isContentItemUrl) {
+          // Skip leading country codes (e.g. podcasts.apple.com/us/podcast/...) and generic path prefixes
+          const meaningful = segments.filter(
+            seg => !COUNTRY_SEGMENT_RX.test(seg) && !/^(channel|c|user|show|shows|podcast|podcasts|in|p|reel|reels|watch|shorts|live|videos|episode|playlist|playlists|about|contact)$/i.test(seg)
+          );
+          const firstSeg = meaningful[0] || '';
+          if (firstSeg && !/^id\d+$/i.test(firstSeg)) {
+            handleFromUrl = firstSeg.replace(/^@/, '');
+          }
         }
       } else {
         domainRoot = host.split('.')[0];
@@ -418,20 +441,22 @@ export function cleanCreatorName(rawTitle, url = '', email = '') {
   }
 
   if (domainRoot && !/^(www|linktr|beacons|stan|carrd|substack|patreon|youtube|tiktok|instagram|twitch|spotify|apple|podbean|buzzsprout|youtu)$/i.test(domainRoot)) {
-    const formatted = formatSlug(domainRoot);
-    if (isConfidentCreatorName(formatted)) return formatted;
+    if (domainRoot.includes('-')) {
+      const formatted = formatSlug(domainRoot);
+      if (isConfidentCreatorName(formatted)) return formatted;
+    }
   }
 
-  // Only derive a name from email when it is clearly separated First.Last / First_Last words
+  // Only derive a name from email when it is strictly First.Last / First_Last (never "Name Business" or middle-initial MD/DO handles)
   if (email && email.includes('@')) {
     const local = email.split('@')[0];
-    if (
-      /[._-]/.test(local) &&
-      !/^(info|hello|contact|collab|collabs|booking|bookings|business|inquiries|inquiry|press|media|mgmt|management|team|sponsor|sponsorships|podcast|pr|hi|hey)\b/i.test(local)
-    ) {
-      const parts = local.split(/[._-]+/).filter(p => /^[a-z]{2,15}$/i.test(p));
-      if (parts.length === 2) {
-        const candidate = parts.map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ');
+    if (/[._-]/.test(local)) {
+      const rawParts = local.split(/[._-]+/).filter(Boolean);
+      if (
+        rawParts.length === 2 &&
+        rawParts.every(p => /^[a-z]{2,12}$/i.test(p) && !EMAIL_ROLE_PART_RX.test(p))
+      ) {
+        const candidate = rawParts.map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ');
         if (isConfidentCreatorName(candidate)) return candidate;
       }
     }
@@ -493,9 +518,10 @@ function getAudienceCopy(creatorType = 'creator') {
 export function buildVideoLabSubject(creatorName, creatorType = 'creator') {
   const cleanName = isConfidentCreatorName(creatorName) ? String(creatorName).trim() : '';
   if (creatorType === 'podcaster') {
-    return cleanName
-      ? `Short-form clips from ${cleanName} episodes (pay per video)`
-      : 'Turning long podcast episodes into short clips (pay per video)';
+    if (!cleanName) return 'Turning long podcast episodes into short clips (pay per video)';
+    return /\bpodcast\b/i.test(cleanName)
+      ? `Short-form clips from ${cleanName} (pay per video)`
+      : `Short-form clips from ${cleanName} episodes (pay per video)`;
   }
   if (creatorType === 'streamer') {
     return cleanName

@@ -122,6 +122,24 @@ test('cleanCreatorName extracts confident creator names and rejects video/episod
     cleanCreatorName('“Random Video Title?”', 'https://www.youtube.com/watch?v=xyz', 'alex.rivera@gmail.com'),
     'Alex Rivera'
   );
+
+  // Real-world Mailjet regressions: contact/sponsor/welcome pages, Apple Podcasts /us/ country code,
+  // concatenated slugs, and .business emails must NOT leak into subjects or greetings
+  assert.equal(cleanCreatorName('Contact Steelers Realm', 'https://steelersrealm.com/contact', 'steelersrealm@gmail.com'), '');
+  assert.equal(cleanCreatorName('Contact us', 'https://www.stutterchats.com/contact-us', 'stutterchats@gmail.com'), '');
+  assert.equal(cleanCreatorName('Contact 3', 'https://www.dreamfulstories.com/contact', 'dreamfulpodcast@gmail.com'), '');
+  assert.equal(cleanCreatorName('Become A Podcast Sponsor', 'https://www.thechewjitsupodcast.com/become-a-podcast-sponsor-1', 'thechewjitsupodcast@gmail.com'), '');
+  assert.equal(cleanCreatorName('In Alignment with Jaz Turner', 'https://podcasts.apple.com/us/podcast/in-alignment-with-jaz-turner/id1886923578', 'inalignmentwithjaz@gmail.com'), '');
+  assert.equal(cleanCreatorName('FOOD ORIGINS PODCAST', 'https://www.foodoriginspodcast.com/contact', 'foodoriginspodcast@gmail.com'), '');
+  assert.equal(cleanCreatorName('Hinditechreview Business', 'https://www.youtube.com/watch', 'hinditechreview.business@gmail.com'), '');
+  assert.equal(cleanCreatorName('Sponsorship Opportunities', 'https://www.thefellowoncall.com/sponsorshipopportunities', 'thefellowoncall@gmail.com'), '');
+  assert.equal(cleanCreatorName('Welcome', 'https://www.austinbar.org', 'austinbar@austinbar.org'), '');
+  assert.equal(cleanCreatorName('projared.bsky.social', 'https://projared.bsky.social', 'projared@gmail.com'), '');
+  assert.equal(cleanCreatorName("ShinyaTheNinja's Videos", 'https://www.youtube.com/watch', 'shinya@gmail.com'), '');
+  assert.equal(cleanCreatorName('Cool Short', 'https://www.youtube.com/shorts/0Mnnlf61fBs', 'creator@gmail.com'), '');
+  assert.equal(cleanCreatorName('“Funny clip”', 'https://www.youtube.com/shorts/E2wv_h3RhQE', 'attahalilintar.business@gmail.com'), '');
+  assert.equal(cleanCreatorName('Sponsorship Opportunities', 'https://www.thefellowoncall.com/sponsorshipopportunities', 'ronak.h.mistrydo@gmail.com'), '');
+  assert.equal(cleanCreatorName('Contact Us', 'https://www.thecoopwithkit.com/contact', 'caseyladd.thecoopwithkit@gmail.com'), '');
 });
 
 test('Creator AI Video Lab drafts are clean, concise, accurate, and free of spam/AI-hype signals', () => {
@@ -129,10 +147,18 @@ test('Creator AI Video Lab drafts are clean, concise, accurate, and free of spam
   const text = buildVideoLabTextEmail('Alex Rivera', 'podcaster');
   const html = buildVideoLabHtmlEmail('Alex Rivera', subject, 'podcaster');
 
-  // Calm subject line (no dollar signs or hype words)
+  // Calm subject line (no dollar signs, hype words, or redundant "Podcast episodes")
   assert.match(subject, /Alex Rivera/);
   assert.doesNotMatch(subject, /\$/);
   assert.doesNotMatch(subject, /viral|no sub/i);
+  assert.equal(
+    buildVideoLabSubject('Beergasm The Podcast', 'podcaster'),
+    'Short-form clips from Beergasm The Podcast (pay per video)'
+  );
+  assert.equal(
+    buildVideoLabSubject('Contact Steelers Realm', 'podcaster'),
+    'Turning long podcast episodes into short clips (pay per video)'
+  );
 
   // Accurate current product info (direct upload only, $4.50/video, real presets, 3 aspect ratios)
   assert.match(text, /Hi Alex Rivera,/);
