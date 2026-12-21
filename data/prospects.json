@@ -13751,9 +13751,10 @@
     "storeUrl": "https://m.youtube.com/live/REbcyNBIhRA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-21T15:13:31.436Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T20:19:34.153Z"
   },
   {
     "id": "d3860932d873b74f8c03",
@@ -13766,9 +13767,10 @@
     "storeUrl": "https://www.youtube.com/channel/UCENKa4lVB6Hjw_MLcN1BV8A",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-21T15:13:31.438Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T20:19:34.153Z"
   },
   {
     "id": "e2858304aa42ef1b5e39",
@@ -13781,9 +13783,10 @@
     "storeUrl": "https://music.youtube.com/podcast/zhMxWZLZ4wA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-21T15:13:31.672Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T20:19:34.153Z"
   },
   {
     "id": "30d1dd22ab59fac3a18d",
@@ -13796,8 +13799,9 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-21T15:13:32.301Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-21T20:19:34.153Z"
   }
 ]
