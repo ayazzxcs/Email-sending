@@ -20,7 +20,7 @@ jobs:
           echo "🔍 Probing ModelScope GPU Worker health..."
 
           # Check health endpoint through Quvirl gateway
-          HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://quvirl.com/api/worker/health" || true)
+          HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 -H "Authorization: Bearer $MODELSCOPE_TOKEN" "https://studio-dkskskakw-workerzzz.api-inference.modelscope.ai/health" || true)
           echo "Quvirl Gateway Probe HTTP status: $HTTP_STATUS"
 
           if [ "$HTTP_STATUS" = "200" ]; then
