@@ -14154,9 +14154,10 @@
     "storeUrl": "https://www.youtube.com/@Retake",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T11:34:04.016Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-22T16:58:02.159Z"
   },
   {
     "id": "9bb8d22463cbc15d4183",
@@ -14169,9 +14170,10 @@
     "storeUrl": "https://www.youtube.com/c/UR2SLOW",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T11:34:04.018Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-22T16:58:02.159Z"
   },
   {
     "id": "5e2a1dd32342e8b01a30",
@@ -14184,8 +14186,9 @@
     "storeUrl": "https://www.youtube.com/@ToniBryanneTV",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T11:34:04.399Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-22T16:58:02.159Z"
   }
 ]
