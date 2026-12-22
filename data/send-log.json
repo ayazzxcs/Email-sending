@@ -5780,5 +5780,474 @@
     "status": "sent",
     "sentAt": "2026-12-21T23:32:23.826Z",
     "messageId": "<c00f0f20-2b59-a145-77e5-efaa14d417f9@quvirl.com>"
+  },
+  {
+    "prospectId": "4f6ee80ec602a5fdc9cc",
+    "email": "alexkaltsbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T03:59:15.361Z",
+    "messageId": "<f5c97955-378d-5dba-137e-47edd5e03928@quvirl.com>"
+  },
+  {
+    "prospectId": "712d7f9bb6e657919556",
+    "email": "diabeticandaesthetic@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:00:01.935Z",
+    "messageId": "<44528509-4078-9c74-a273-c8b291b8acd7@quvirl.com>"
+  },
+  {
+    "prospectId": "e66e6e54f8f65f7f96f6",
+    "email": "soueidenterprises@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:00:48.426Z",
+    "messageId": "<7eaf12c3-12db-9c4b-87fe-8cee13f4fc9d@quvirl.com>"
+  },
+  {
+    "prospectId": "97c691e870f0b57a6414",
+    "email": "bindassankitofficial@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:01:34.809Z",
+    "messageId": "<e427091d-eecc-8889-2e8f-f1408b08c541@quvirl.com>"
+  },
+  {
+    "prospectId": "f8fd2ccd279062d2ad1b",
+    "email": "hi@terareach.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:02:21.376Z",
+    "messageId": "<996411d1-67bb-5035-6c0e-8113659adc89@quvirl.com>"
+  },
+  {
+    "prospectId": "830aaa37ca7a85702035",
+    "email": "hi@qoruz.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:03:07.800Z",
+    "messageId": "<bf18ef36-e152-4342-93c9-c63e3c81fe72@quvirl.com>"
+  },
+  {
+    "prospectId": "581e246cd4fd9bc5b091",
+    "email": "info@123petproducts.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:03:54.374Z",
+    "messageId": "<b5b889d7-eef3-d0f8-1717-f3b12530feea@quvirl.com>"
+  },
+  {
+    "prospectId": "31016cc260dd4358f55a",
+    "email": "contact@shopscan.app",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:04:40.859Z",
+    "messageId": "<d9fe2edd-4564-c2ae-1b88-f180748e9a57@quvirl.com>"
+  },
+  {
+    "prospectId": "92307ff2f191bee22c5e",
+    "email": "shawnacischroeder@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:05:27.326Z",
+    "messageId": "<fb9cf4e0-0664-6b55-b496-5632e75535d1@quvirl.com>"
+  },
+  {
+    "prospectId": "ddb2b01fc148f3e55698",
+    "email": "freestuffbag@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:06:13.684Z",
+    "messageId": "<73c8b1e1-6de8-19ce-a090-69526e7730c6@quvirl.com>"
+  },
+  {
+    "prospectId": "cf801f99b82b05fc7db1",
+    "email": "yt.tauna@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:07:00.028Z",
+    "messageId": "<b386dff7-a044-be2a-66df-72b11c8ccc2c@quvirl.com>"
+  },
+  {
+    "prospectId": "005e22b56ad111185395",
+    "email": "liferedesignedrv@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:07:46.368Z",
+    "messageId": "<0081642b-9f04-c755-b913-718a791200d1@quvirl.com>"
+  },
+  {
+    "prospectId": "90f305527037522013b8",
+    "email": "the.real.ilinnuc@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:08:32.792Z",
+    "messageId": "<44b34b70-98e2-3f94-d5ca-e48052c98b97@quvirl.com>"
+  },
+  {
+    "prospectId": "ad75dbb35e8aaab64f39",
+    "email": "outreach@apify.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:09:19.269Z",
+    "messageId": "<41a7297f-17fa-1231-3b7b-70cded541854@quvirl.com>"
+  },
+  {
+    "prospectId": "58d31a3f85bd69fd7c4a",
+    "email": "hello@apify.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:10:05.776Z",
+    "messageId": "<a19c2e5e-eb5b-e69e-5949-8eb7cefbadec@quvirl.com>"
+  },
+  {
+    "prospectId": "68554879d46a3bc77b1c",
+    "email": "outreach@apify.com\\",
+    "status": "error",
+    "sentAt": "2026-12-22T04:10:51.841Z",
+    "error": "Can't send mail - all recipients were rejected: 501 5.1.3 Bad recipient address syntax"
+  },
+  {
+    "prospectId": "7bec1da21669d4343f7d",
+    "email": "reach@datacaptive.com\\",
+    "status": "error",
+    "sentAt": "2026-12-22T04:11:37.809Z",
+    "error": "Can't send mail - all recipients were rejected: 501 5.1.3 Bad recipient address syntax"
+  },
+  {
+    "prospectId": "edfc2e843063274e188f",
+    "email": "bark@muttsandco.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:12:24.343Z",
+    "messageId": "<b996d653-7431-0d6b-bbcb-64005d289618@quvirl.com>"
+  },
+  {
+    "prospectId": "9cc5f46a0e4a2a50b459",
+    "email": "ronbato2k@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:13:10.755Z",
+    "messageId": "<c9455777-a4a9-fa87-9cc9-57b4253d876d@quvirl.com>"
+  },
+  {
+    "prospectId": "0dd7de1b8d10d2b8eddc",
+    "email": "sum1gbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:13:57.265Z",
+    "messageId": "<51d5cb93-db0b-4fd5-a314-d32244bc70a9@quvirl.com>"
+  },
+  {
+    "prospectId": "a012609da273884c6f13",
+    "email": "dazandwilloffthehook@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:14:43.744Z",
+    "messageId": "<0bdfae0d-802b-a716-49a9-877ecf948dbe@quvirl.com>"
+  },
+  {
+    "prospectId": "0b498ddb9f1e7f325450",
+    "email": "krystinmyriexo@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:15:30.185Z",
+    "messageId": "<06c4273d-5350-df47-f3ce-ef5eb04ddc43@quvirl.com>"
+  },
+  {
+    "prospectId": "1a687b7188f174181e16",
+    "email": "davidcherwak1@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:16:16.734Z",
+    "messageId": "<a34bd3a9-b9c9-5ca2-d4cd-951a3cd24e8c@quvirl.com>"
+  },
+  {
+    "prospectId": "bcf461cd6c86a269a8bb",
+    "email": "loverosyhernandez@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:17:03.102Z",
+    "messageId": "<5f20b946-6f44-2b08-c115-259ecea54f99@quvirl.com>"
+  },
+  {
+    "prospectId": "bdc12468e3bcf7052acc",
+    "email": "hello@morrowandwick.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:17:49.526Z",
+    "messageId": "<49cb9660-4450-595e-941c-cc1cc3c91ba6@quvirl.com>"
+  },
+  {
+    "prospectId": "c84b7afe0ea00d957b40",
+    "email": "wholesale@morrowandwick.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:18:36.028Z",
+    "messageId": "<a99583ac-fa8d-1f31-179c-c116e70830cf@quvirl.com>"
+  },
+  {
+    "prospectId": "318330d21cfc0428c818",
+    "email": "contact.channelswu@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:19:22.382Z",
+    "messageId": "<52778e6e-98d6-94f4-0031-5ada15c34bc8@quvirl.com>"
+  },
+  {
+    "prospectId": "21e290861116127d9632",
+    "email": "ethanoneverything@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:20:08.825Z",
+    "messageId": "<5163cc5a-623c-019f-12cc-11f11a814c34@quvirl.com>"
+  },
+  {
+    "prospectId": "ac95aaee55b08a925f06",
+    "email": "hookedandrootedcollabs@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:20:55.291Z",
+    "messageId": "<8a539eb6-7edc-6165-4d62-c9cfce6ce926@quvirl.com>"
+  },
+  {
+    "prospectId": "2bacad9a14267203b37c",
+    "email": "garywoopr@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:21:41.748Z",
+    "messageId": "<77b30bf3-e116-6680-9fd7-e85acadedfd3@quvirl.com>"
+  },
+  {
+    "prospectId": "529cec394582d23cd60a",
+    "email": "attahalilintar.business@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:22:28.224Z",
+    "messageId": "<8bf57972-52ea-7f30-6943-fbc725986957@quvirl.com>"
+  },
+  {
+    "prospectId": "790837aa43c4272efb32",
+    "email": "carriedaytonproductions@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:23:14.727Z",
+    "messageId": "<a2318820-854f-81d0-7845-7e145e85c37e@quvirl.com>"
+  },
+  {
+    "prospectId": "d6d74069217591559851",
+    "email": "dominey@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:24:01.093Z",
+    "messageId": "<e573fd65-3cea-7b05-f79d-789cda425533@quvirl.com>"
+  },
+  {
+    "prospectId": "49a5cbb20d7dcbafc260",
+    "email": "diehardbarbiie@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:24:47.545Z",
+    "messageId": "<0d702769-f467-c8c7-d9f8-15130cb1413e@quvirl.com>"
+  },
+  {
+    "prospectId": "e0379311a1d74805626a",
+    "email": "yapssbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:25:34.015Z",
+    "messageId": "<717496da-0800-c9f7-c61c-3518e499d186@quvirl.com>"
+  },
+  {
+    "prospectId": "3bee2bd4ca8ea01cc076",
+    "email": "homewithkellyp@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:26:20.458Z",
+    "messageId": "<ce2986e4-5581-b2d3-6c0f-6dd25ce87572@quvirl.com>"
+  },
+  {
+    "prospectId": "b434699bbb7c8a290cf0",
+    "email": "lawsnation@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:27:06.830Z",
+    "messageId": "<005091d0-f62c-34d6-661a-951896d79047@quvirl.com>"
+  },
+  {
+    "prospectId": "065e0c3c1eb86034c7d8",
+    "email": "info@petspawt.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:27:53.295Z",
+    "messageId": "<e93491b2-5d34-812e-0c1d-1038e405a8cd@quvirl.com>"
+  },
+  {
+    "prospectId": "0f427f4e95734f513df2",
+    "email": "bigjoelwork@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:28:39.839Z",
+    "messageId": "<1c1d8e70-796c-3fc6-8e56-da0d5804d38c@quvirl.com>"
+  },
+  {
+    "prospectId": "3f58ffcc309da1720bb0",
+    "email": "thesortedguy@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:29:26.266Z",
+    "messageId": "<049caf5a-e114-0b1b-0e69-02c46cbad402@quvirl.com>"
+  },
+  {
+    "prospectId": "8e1de6af834f28dc8a3b",
+    "email": "skittlz54@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:30:12.799Z",
+    "messageId": "<4fb15b66-cde4-bfbf-08c9-b1711008218d@quvirl.com>"
+  },
+  {
+    "prospectId": "c10f80ea33409fd2ec68",
+    "email": "ttvchenchen53@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:30:59.267Z",
+    "messageId": "<1e5dd237-2bb4-b7f4-455d-e65f861b018b@quvirl.com>"
+  },
+  {
+    "prospectId": "d87368177df7deff2d25",
+    "email": "squallycodm@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:31:45.751Z",
+    "messageId": "<60f6f770-e81e-4db7-9796-f14699f4a2e2@quvirl.com>"
+  },
+  {
+    "prospectId": "c76495649a514658cc4f",
+    "email": "naturalreign1@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:32:32.321Z",
+    "messageId": "<ede22f95-c754-035c-3d5f-d028535fb851@quvirl.com>"
+  },
+  {
+    "prospectId": "c38b9e1b965f244aff85",
+    "email": "datsaintsfanyt@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:33:18.679Z",
+    "messageId": "<bbf695ee-c90f-3781-b329-b423c82a7657@quvirl.com>"
+  },
+  {
+    "prospectId": "1ee8d38337013251a021",
+    "email": "nachoinquiries@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:34:05.131Z",
+    "messageId": "<0fb33d7a-c746-90e1-f8a8-82c4d5ba081d@quvirl.com>"
+  },
+  {
+    "prospectId": "0a7b6874c9f31c9742b1",
+    "email": "sidestorieslpotl@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:34:51.607Z",
+    "messageId": "<9c62cd5a-8bf0-005d-af76-564aab64018c@quvirl.com>"
+  },
+  {
+    "prospectId": "911fdabd3a0c2c61ab0b",
+    "email": "ken@bstreete.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:35:38.016Z",
+    "messageId": "<e2b939b8-13cd-20f0-abff-0cf7fe658db8@quvirl.com>"
+  },
+  {
+    "prospectId": "6a2e1ab2f40d557aa52c",
+    "email": "mrl@wmeentertainment.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:36:24.453Z",
+    "messageId": "<a56574e3-a331-0e57-838d-b22d83a7789a@quvirl.com>"
+  },
+  {
+    "prospectId": "f79d663822b5e73ce44c",
+    "email": "hinditutorial2@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:37:11.017Z",
+    "messageId": "<c830fe9b-8a34-cf6a-a570-fc10e77f9b8d@quvirl.com>"
+  },
+  {
+    "prospectId": "2e9dc8b07ec0657832eb",
+    "email": "thaophuynhbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:37:57.388Z",
+    "messageId": "<9b564d93-3a61-63c3-ea85-e37269018b35@quvirl.com>"
+  },
+  {
+    "prospectId": "cd6b49c6632564211686",
+    "email": "izzitechng@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:38:43.911Z",
+    "messageId": "<5b010aa4-96fd-cc6c-31c5-02f126a3241a@quvirl.com>"
+  },
+  {
+    "prospectId": "b6ec27683b6a1b77501e",
+    "email": "northsideveterans201@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:39:30.359Z",
+    "messageId": "<2a047813-67b1-391f-fbc5-21d0ca2e932d@quvirl.com>"
+  },
+  {
+    "prospectId": "a530b74a34b159fb703b",
+    "email": "demaplaysbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:40:16.707Z",
+    "messageId": "<3f185411-2a62-1016-3924-1336fd4c01bc@quvirl.com>"
+  },
+  {
+    "prospectId": "0e6f0d58ae3730ecc495",
+    "email": "customersuccess@eva.guru",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:41:03.143Z",
+    "messageId": "<d3912846-26ab-f3ec-9d1b-398a71618fb3@quvirl.com>"
+  },
+  {
+    "prospectId": "147d890bfa9d6918fc55",
+    "email": "success@eva.guru",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:41:49.631Z",
+    "messageId": "<66bb093a-7706-d06b-7382-3a8bbc536673@quvirl.com>"
+  },
+  {
+    "prospectId": "5a57b20c5cb5e3b3ec3e",
+    "email": "podcast@eva.guru",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:42:36.171Z",
+    "messageId": "<92d0bb25-032d-e897-aa4b-e40e7467e2a7@quvirl.com>"
+  },
+  {
+    "prospectId": "2ee645bc75771e973fbb",
+    "email": "traragsbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:43:22.576Z",
+    "messageId": "<c20ebf75-4f32-a7bf-c1cc-c79baaea3511@quvirl.com>"
+  },
+  {
+    "prospectId": "2f849a26df36622da7c0",
+    "email": "thechromaticmusicteacher@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:44:09.120Z",
+    "messageId": "<7a7c55c3-88d6-adc3-eaa4-9056aa2ba6ff@quvirl.com>"
+  },
+  {
+    "prospectId": "ed659c9250b60e4182dd",
+    "email": "talkativetri@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:44:55.492Z",
+    "messageId": "<fac178b2-4634-d464-9cb2-2c296a275aa4@quvirl.com>"
+  },
+  {
+    "prospectId": "f62d965c8a7c220d2899",
+    "email": "sales@shopdowntowndogs.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:45:41.933Z",
+    "messageId": "<b7b130cd-2e97-f09f-5eee-f2f0aee04a48@quvirl.com>"
+  },
+  {
+    "prospectId": "44ff5ceacb9eabdb751e",
+    "email": "thechugsbiz@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:46:28.393Z",
+    "messageId": "<ba645270-83a3-c06a-227f-427aa84f7503@quvirl.com>"
+  },
+  {
+    "prospectId": "5e276f60f0938094e3c3",
+    "email": "kontaktyespar@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:47:14.937Z",
+    "messageId": "<75f7ebb1-bd17-cfc2-dd95-ba8cca192a67@quvirl.com>"
+  },
+  {
+    "prospectId": "f7d55b798f3bd340f908",
+    "email": "info@clevercrittersworld.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:48:01.303Z",
+    "messageId": "<96690273-ca8a-13a5-e7f9-08799aac546f@quvirl.com>"
+  },
+  {
+    "prospectId": "04a166a01b494d37557f",
+    "email": "hello@bawcreative.co.uk",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:48:47.814Z",
+    "messageId": "<46d09665-3e6d-331f-3fa5-33535456de75@quvirl.com>"
+  },
+  {
+    "prospectId": "4ed6bc6509229c2e9c59",
+    "email": "stowellkaito1@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:49:34.156Z",
+    "messageId": "<39b8d0a1-fa38-4ea1-ed81-02b892483fc4@quvirl.com>"
+  },
+  {
+    "prospectId": "469955290645b1fffc22",
+    "email": "bartbakerbiz@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-22T04:50:20.537Z",
+    "messageId": "<7316c6de-d4e0-855f-6f7b-9be6f7cb88da@quvirl.com>"
   }
 ]
