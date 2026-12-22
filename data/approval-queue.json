@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "153ac87e3fb9a083590f",
+    "email": "retake.pro@gmail.com",
+    "audience": "creator",
+    "creatorName": "Almyr",
+    "creatorUrl": "https://www.youtube.com/@Retake",
+    "creatorType": "youtuber",
+    "storeName": "Almyr",
+    "storeUrl": "https://www.youtube.com/@Retake",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-22T11:34:04.016Z"
+  },
+  {
+    "id": "9bb8d22463cbc15d4183",
+    "email": "ur2slow.yt@gmail.com",
+    "audience": "creator",
+    "creatorName": "UR2SLOW - YouTube",
+    "creatorUrl": "https://www.youtube.com/c/UR2SLOW",
+    "creatorType": "youtuber",
+    "storeName": "UR2SLOW - YouTube",
+    "storeUrl": "https://www.youtube.com/c/UR2SLOW",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-22T11:34:04.018Z"
+  },
+  {
+    "id": "5e2a1dd32342e8b01a30",
+    "email": "tonibryanne@gmail.com",
+    "audience": "creator",
+    "creatorName": "Toni Bryanne TV",
+    "creatorUrl": "https://www.youtube.com/@ToniBryanneTV",
+    "creatorType": "youtuber",
+    "storeName": "Toni Bryanne TV",
+    "storeUrl": "https://www.youtube.com/@ToniBryanneTV",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-22T11:34:04.399Z"
+  }
+]
