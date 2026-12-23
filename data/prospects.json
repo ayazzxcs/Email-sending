@@ -14406,9 +14406,10 @@
     "storeUrl": "https://www.youtube.com/shorts/7vDf8G6WK2E",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.093Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.145Z"
   },
   {
     "id": "587a860f1a8d9562b8b6",
@@ -14421,9 +14422,10 @@
     "storeUrl": "https://x.com/spokeishere",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.096Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.146Z"
   },
   {
     "id": "9969b34fb55d48a21cdc",
@@ -14436,9 +14438,10 @@
     "storeUrl": "https://www.youtube.com/@Roadrunnania",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.097Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.146Z"
   },
   {
     "id": "0664de9ea0061126a27d",
@@ -14451,9 +14454,10 @@
     "storeUrl": "https://www.instagram.com/bubsanddoee",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.349Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.146Z"
   },
   {
     "id": "13a429435ba636215ada",
@@ -14466,9 +14470,10 @@
     "storeUrl": "https://www.youtube.com/shorts/at9L4bihFWY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.580Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.146Z"
   },
   {
     "id": "f4cb485b5a6d2a6ce031",
@@ -14481,9 +14486,10 @@
     "storeUrl": "https://www.youtube.com/shorts/J6vNtEGQD8Y",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.815Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.146Z"
   },
   {
     "id": "196dc594bca7dbb877e3",
@@ -14496,9 +14502,10 @@
     "storeUrl": "https://www.youtube.com/shorts/HGJwifT2iBk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.816Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.146Z"
   },
   {
     "id": "e209e86feed04bb30a82",
@@ -14511,8 +14518,9 @@
     "storeUrl": "https://www.youtube.com/shorts/nnmUF4EWdXU",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T07:13:35.817Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T10:28:01.146Z"
   }
 ]
