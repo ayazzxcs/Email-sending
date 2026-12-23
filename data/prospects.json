@@ -14542,10 +14542,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.566Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T17:58:01.137Z"
+    "approvedAt": "2026-12-23T17:58:01.137Z",
+    "lastSentAt": "2026-12-23T20:44:07.941Z"
   },
   {
     "id": "5ad5113b32ad6579dbf3",
@@ -14558,10 +14559,11 @@
     "storeUrl": "https://x.com/DanielRPK",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.948Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T17:58:01.137Z"
+    "approvedAt": "2026-12-23T17:58:01.137Z",
+    "lastSentAt": "2026-12-23T20:44:54.854Z"
   },
   {
     "id": "0b27cb4965a3aad3f795",
@@ -14574,10 +14576,11 @@
     "storeUrl": "https://www.instagram.com/ernesto.lopezcomedy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.949Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T17:58:01.137Z"
+    "approvedAt": "2026-12-23T17:58:01.137Z",
+    "lastSentAt": "2026-12-23T20:45:41.704Z"
   },
   {
     "id": "a76f5fd8b1ff248fb665",
@@ -14590,10 +14593,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.949Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T17:58:01.137Z"
+    "approvedAt": "2026-12-23T17:58:01.137Z",
+    "lastSentAt": "2026-12-23T20:46:28.557Z"
   },
   {
     "id": "73e6c51e673c47440a97",
@@ -14606,10 +14610,11 @@
     "storeUrl": "https://www.logbase.io/blog/shopify-aov-strategies-pet-stores",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-23T14:56:44.893Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T17:58:01.137Z"
+    "approvedAt": "2026-12-23T17:58:01.137Z",
+    "lastSentAt": "2026-12-23T20:47:15.437Z"
   },
   {
     "id": "3e614f85d17b352a69e0",
@@ -14622,9 +14627,115 @@
     "storeUrl": "https://www.logbase.io/blog/shopify-aov-strategies-pet-stores",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-23T14:56:44.894Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T17:58:01.137Z"
+    "approvedAt": "2026-12-23T17:58:01.137Z",
+    "lastSentAt": "2026-12-23T20:48:02.312Z"
+  },
+  {
+    "id": "0701af1b5141521a52c4",
+    "email": "coreyeyring.business@gmail.com",
+    "creatorName": "Corey Eyring",
+    "creatorUrl": "https://www.youtube.com/@corey_eyring",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Corey Eyring",
+    "storeUrl": "https://www.youtube.com/@corey_eyring",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T20:40:33.606Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2e81d19c6d8f61819b59",
+    "email": "kswan1206@gmail.com",
+    "creatorName": "Kyle Swan",
+    "creatorUrl": "https://www.instagram.com/swan_kyle",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Kyle Swan",
+    "storeUrl": "https://www.instagram.com/swan_kyle",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T20:40:33.609Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "06ba025197278c89cb9b",
+    "email": "everythingamyyt@gmail.com",
+    "creatorName": "Everything Amy",
+    "creatorUrl": "https://www.youtube.com/c/EverythingAmyYouTube/shorts",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Everything Amy",
+    "storeUrl": "https://www.youtube.com/c/EverythingAmyYouTube/shorts",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T20:40:34.397Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "c4d7744a7cc351d8889f",
+    "email": "fatmirsufa94@gmail.com",
+    "creatorName": "Fatmir Sufa",
+    "creatorUrl": "https://www.youtube.com/channel/UCfsZ12vbpzre99oLlJXzgxA",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Fatmir Sufa",
+    "storeUrl": "https://www.youtube.com/channel/UCfsZ12vbpzre99oLlJXzgxA",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T20:40:34.398Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "40e1a3c152580487ce09",
+    "email": "mrbucsnation@gmail.com",
+    "creatorName": "MrBucsNation",
+    "creatorUrl": "https://www.youtube.com/channel/UC5YispWhGC-rHOgftin27JA",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "MrBucsNation",
+    "storeUrl": "https://www.youtube.com/channel/UC5YispWhGC-rHOgftin27JA",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T20:40:34.692Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "4c9b57f611c58c2ecbe6",
+    "email": "moidawg.biz@gmail.com",
+    "creatorName": "MoiDawg",
+    "creatorUrl": "https://www.youtube.com/MoiDawg",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "MoiDawg",
+    "storeUrl": "https://www.youtube.com/MoiDawg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T20:40:34.692Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "3b8a9e4d64f7246e5411",
+    "email": "janicasjourney@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Trying to find the Christmas spirit while living abroad - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T20:40:34.692Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

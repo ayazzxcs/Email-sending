@@ -6788,5 +6788,47 @@
     "status": "sent",
     "sentAt": "2026-12-23T15:03:46.241Z",
     "messageId": "<a6c89bb9-8aa5-7e64-5b71-e6030515fe10@quvirl.com>"
+  },
+  {
+    "prospectId": "c0899cba6ef9999b2f9d",
+    "email": "teacherandstudent0@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-23T20:44:07.941Z",
+    "messageId": "<17c22c8b-985d-79da-6b66-b2f2c7335abe@quvirl.com>"
+  },
+  {
+    "prospectId": "5ad5113b32ad6579dbf3",
+    "email": "danielrpk10@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-23T20:44:54.854Z",
+    "messageId": "<24b765ed-e1d6-f022-6cc5-02aea93fb0cf@quvirl.com>"
+  },
+  {
+    "prospectId": "0b27cb4965a3aad3f795",
+    "email": "ernestolopezcomedy77@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-23T20:45:41.704Z",
+    "messageId": "<ca54c670-1745-0f8f-85b6-a68e72e3b65d@quvirl.com>"
+  },
+  {
+    "prospectId": "a76f5fd8b1ff248fb665",
+    "email": "thesocialguidebrands@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-23T20:46:28.557Z",
+    "messageId": "<04f09828-c53e-1a78-a6af-fcee693ba183@quvirl.com>"
+  },
+  {
+    "prospectId": "73e6c51e673c47440a97",
+    "email": "connect@logbase.io",
+    "status": "sent",
+    "sentAt": "2026-12-23T20:47:15.437Z",
+    "messageId": "<8651e9c3-66d3-0359-dbd1-b92586903578@quvirl.com>"
+  },
+  {
+    "prospectId": "3e614f85d17b352a69e0",
+    "email": "indira@logbase.io",
+    "status": "sent",
+    "sentAt": "2026-12-23T20:48:02.312Z",
+    "messageId": "<1d76b4d7-ea9b-485c-56ef-a76eeeb5dc27@quvirl.com>"
   }
 ]
