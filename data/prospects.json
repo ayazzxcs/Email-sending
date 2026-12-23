@@ -14321,10 +14321,11 @@
     "storeUrl": "https://www.youtube.com/@Zo_Trapalot/posts",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T00:28:48.377Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T02:35:51.649Z"
+    "approvedAt": "2026-12-23T02:35:51.649Z",
+    "lastSentAt": "2026-12-23T07:17:40.879Z"
   },
   {
     "id": "8f061c3d648b04437e10",
@@ -14337,10 +14338,11 @@
     "storeUrl": "https://www.youtube.com/channel/UCyTc5CL7MnmK5LeBvbqIOvw",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T00:28:48.378Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T02:35:51.650Z"
+    "approvedAt": "2026-12-23T02:35:51.650Z",
+    "lastSentAt": "2026-12-23T07:18:27.030Z"
   },
   {
     "id": "e535fd57b3ea1a6f6901",
@@ -14353,10 +14355,11 @@
     "storeUrl": "https://www.youtube.com/Andrewagarcia",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T00:28:48.378Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T02:35:51.650Z"
+    "approvedAt": "2026-12-23T02:35:51.650Z",
+    "lastSentAt": "2026-12-23T07:19:13.167Z"
   },
   {
     "id": "5f58ed0735909bcf3077",
@@ -14369,10 +14372,11 @@
     "storeUrl": "https://www.youtube.com/shorts/2CSTJYE2zVA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T00:28:48.647Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T02:35:51.650Z"
+    "approvedAt": "2026-12-23T02:35:51.650Z",
+    "lastSentAt": "2026-12-23T07:19:59.306Z"
   },
   {
     "id": "afc1fe059aad657bde59",
@@ -14385,9 +14389,130 @@
     "storeUrl": "https://www.youtube.com/shorts/ox_-ck1k8SU",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T00:28:48.899Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T02:35:51.650Z"
+    "approvedAt": "2026-12-23T02:35:51.650Z",
+    "lastSentAt": "2026-12-23T07:20:45.464Z"
+  },
+  {
+    "id": "a4d9b176a10f4f7d0f3a",
+    "email": "angeladeniseyt@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/7vDf8G6WK2E",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Lip Combo Day 3 of 25 *LIP COMBO* Series - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/7vDf8G6WK2E",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.093Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "587a860f1a8d9562b8b6",
+    "email": "spokeisheremgmt@gmail.com",
+    "creatorName": "Spokeishere",
+    "creatorUrl": "https://x.com/spokeishere",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Spokeishere",
+    "storeUrl": "https://x.com/spokeishere",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.096Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "9969b34fb55d48a21cdc",
+    "email": "rrnia.mgmt@gmail.com",
+    "creatorName": "RoadRunna Nia",
+    "creatorUrl": "https://www.youtube.com/@Roadrunnania",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "RoadRunna Nia",
+    "storeUrl": "https://www.youtube.com/@Roadrunnania",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.097Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "0664de9ea0061126a27d",
+    "email": "bubsanddoe.entertainment@gmail.com",
+    "creatorName": "Bubs & Doe",
+    "creatorUrl": "https://www.instagram.com/bubsanddoee",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Bubs & Doe",
+    "storeUrl": "https://www.instagram.com/bubsanddoee",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.349Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "13a429435ba636215ada",
+    "email": "allshifted22@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/at9L4bihFWY",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Catching The NEW MINIGAME HUNT FISH In Fisch! - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/at9L4bihFWY",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.580Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f4cb485b5a6d2a6ce031",
+    "email": "lesfrenchiestravel@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/J6vNtEGQD8Y",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Locals Only Know This About Orsay #paris #travelprotips #hidden",
+    "storeUrl": "https://www.youtube.com/shorts/J6vNtEGQD8Y",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.815Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "196dc594bca7dbb877e3",
+    "email": "brettandlauren18@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/HGJwifT2iBk",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Dad Jokes With Stitch: Part 12 - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/HGJwifT2iBk",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.816Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "e209e86feed04bb30a82",
+    "email": "moidawgtv.biz@gmail.com",
+    "creatorName": "Moidawgtv Biz",
+    "creatorUrl": "https://www.youtube.com/shorts/nnmUF4EWdXU",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Moidawgtv Biz",
+    "storeUrl": "https://www.youtube.com/shorts/nnmUF4EWdXU",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T07:13:35.817Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
