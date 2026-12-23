@@ -14542,9 +14542,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.566Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T17:58:01.137Z"
   },
   {
     "id": "5ad5113b32ad6579dbf3",
@@ -14557,9 +14558,10 @@
     "storeUrl": "https://x.com/DanielRPK",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.948Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T17:58:01.137Z"
   },
   {
     "id": "0b27cb4965a3aad3f795",
@@ -14572,9 +14574,10 @@
     "storeUrl": "https://www.instagram.com/ernesto.lopezcomedy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.949Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T17:58:01.137Z"
   },
   {
     "id": "a76f5fd8b1ff248fb665",
@@ -14587,9 +14590,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T14:53:54.949Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T17:58:01.137Z"
   },
   {
     "id": "73e6c51e673c47440a97",
@@ -14602,9 +14606,10 @@
     "storeUrl": "https://www.logbase.io/blog/shopify-aov-strategies-pet-stores",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-23T14:56:44.893Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T17:58:01.137Z"
   },
   {
     "id": "3e614f85d17b352a69e0",
@@ -14617,8 +14622,9 @@
     "storeUrl": "https://www.logbase.io/blog/shopify-aov-strategies-pet-stores",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-23T14:56:44.894Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-23T17:58:01.137Z"
   }
 ]
