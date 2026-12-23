@@ -14205,10 +14205,11 @@
     "storeUrl": "https://x.com/SlackATK",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T19:18:29.833Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-22T22:10:52.565Z"
+    "approvedAt": "2026-12-22T22:10:52.565Z",
+    "lastSentAt": "2026-12-23T00:31:51.711Z"
   },
   {
     "id": "3629a0d0990d78add13d",
@@ -14221,10 +14222,11 @@
     "storeUrl": "https://music.youtube.com/podcast/6wfAyc3bZgQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T19:18:29.834Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-22T22:10:52.565Z"
+    "approvedAt": "2026-12-22T22:10:52.565Z",
+    "lastSentAt": "2026-12-23T00:32:38.556Z"
   },
   {
     "id": "e264e63b11edb72208fa",
@@ -14237,10 +14239,11 @@
     "storeUrl": "https://www.youtube.com/shorts/IqmWZhM5W9k",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T19:18:30.108Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-22T22:10:52.565Z"
+    "approvedAt": "2026-12-22T22:10:52.565Z",
+    "lastSentAt": "2026-12-23T00:33:25.369Z"
   },
   {
     "id": "0db5434370f18cb11640",
@@ -14253,10 +14256,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T19:18:30.382Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-22T22:10:52.565Z"
+    "approvedAt": "2026-12-22T22:10:52.565Z",
+    "lastSentAt": "2026-12-23T00:34:12.183Z"
   },
   {
     "id": "3c4f196691c4abe03f1f",
@@ -14269,10 +14273,11 @@
     "storeUrl": "https://www.youtube.com/shorts/ejZKLIRCOV4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T19:18:30.383Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-22T22:10:52.565Z"
+    "approvedAt": "2026-12-22T22:10:52.565Z",
+    "lastSentAt": "2026-12-23T00:34:59.202Z"
   },
   {
     "id": "1ab7a4b7c3f01d07c4f9",
@@ -14285,10 +14290,11 @@
     "storeUrl": "https://www.youtube.com/shorts/6l4jA_pjf8k",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-22T19:18:30.383Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-22T22:10:52.565Z"
+    "approvedAt": "2026-12-22T22:10:52.565Z",
+    "lastSentAt": "2026-12-23T00:35:46.020Z"
   },
   {
     "id": "b9b07661198191949a6f",
@@ -14298,9 +14304,85 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-22T19:21:03.794Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-22T22:10:52.565Z"
+    "approvedAt": "2026-12-22T22:10:52.565Z",
+    "lastSentAt": "2026-12-23T00:36:32.845Z"
+  },
+  {
+    "id": "96f32450ae9ad76f3005",
+    "email": "beats4zotrap@gmail.com",
+    "creatorName": "Zo Trapalot",
+    "creatorUrl": "https://www.youtube.com/@Zo_Trapalot/posts",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Zo Trapalot",
+    "storeUrl": "https://www.youtube.com/@Zo_Trapalot/posts",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T00:28:48.377Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "8f061c3d648b04437e10",
+    "email": "elekktro.business@gmail.com",
+    "creatorName": "LolElekktro",
+    "creatorUrl": "https://www.youtube.com/channel/UCyTc5CL7MnmK5LeBvbqIOvw",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "LolElekktro",
+    "storeUrl": "https://www.youtube.com/channel/UCyTc5CL7MnmK5LeBvbqIOvw",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T00:28:48.378Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "e535fd57b3ea1a6f6901",
+    "email": "andrewgarciabooking@gmail.com",
+    "creatorName": "Andrew Garcia",
+    "creatorUrl": "https://www.youtube.com/Andrewagarcia",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Andrew Garcia",
+    "storeUrl": "https://www.youtube.com/Andrewagarcia",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T00:28:48.378Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "5f58ed0735909bcf3077",
+    "email": "contact.zeuz@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/2CSTJYE2zVA",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "GTA 6 pool NPCs have zero respect - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/2CSTJYE2zVA",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T00:28:48.647Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "afc1fe059aad657bde59",
+    "email": "pranavjoshiworks@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/ox_-ck1k8SU",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "CSK might go for Ben Stokes #benstokes #csk #msdhoni #tataipl2027",
+    "storeUrl": "https://www.youtube.com/shorts/ox_-ck1k8SU",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-23T00:28:48.899Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
