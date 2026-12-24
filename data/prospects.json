@@ -14984,10 +14984,11 @@
     "storeUrl": "https://www.youtube.com/@bikerofatlantis",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.173Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T18:57:06.942Z"
+    "approvedAt": "2026-12-24T18:57:06.942Z",
+    "lastSentAt": "2026-12-24T22:02:25.037Z"
   },
   {
     "id": "368e36afdd94d5a4951d",
@@ -15000,10 +15001,11 @@
     "storeUrl": "https://www.youtube.com/@Bowietheuberdog",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.174Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T18:57:06.942Z"
+    "approvedAt": "2026-12-24T18:57:06.942Z",
+    "lastSentAt": "2026-12-24T22:03:11.922Z"
   },
   {
     "id": "2129c8545a59be22ce01",
@@ -15016,10 +15018,11 @@
     "storeUrl": "https://music.youtube.com/@phonkmashupmusic",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.592Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T18:57:06.942Z"
+    "approvedAt": "2026-12-24T18:57:06.942Z",
+    "lastSentAt": "2026-12-24T22:03:58.734Z"
   },
   {
     "id": "f314b7ac5de4b69dc739",
@@ -15032,10 +15035,11 @@
     "storeUrl": "https://music.youtube.com/@phonkmashupmusic",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.592Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T18:57:06.942Z"
+    "approvedAt": "2026-12-24T18:57:06.942Z",
+    "lastSentAt": "2026-12-24T22:04:45.546Z"
   },
   {
     "id": "9aefd56c5eac3e9aa07c",
@@ -15048,10 +15052,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.879Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T18:57:06.942Z"
+    "approvedAt": "2026-12-24T18:57:06.942Z",
+    "lastSentAt": "2026-12-24T22:05:32.366Z"
   },
   {
     "id": "1d9751a5c191b9089778",
@@ -15061,10 +15066,11 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-24T16:31:10.266Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T18:57:06.942Z"
+    "approvedAt": "2026-12-24T18:57:06.942Z",
+    "lastSentAt": "2026-12-24T22:06:19.138Z"
   },
   {
     "id": "d85132c4685158632e5f",
@@ -15074,9 +15080,85 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-24T16:31:10.266Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T18:57:06.942Z"
+    "approvedAt": "2026-12-24T18:57:06.942Z",
+    "lastSentAt": "2026-12-24T22:07:06.332Z"
+  },
+  {
+    "id": "0757e3c595d87d161da9",
+    "email": "matthewrobbtech@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/9Q3x-NlXjH0",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Never forget a song playing on your phone again - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/9Q3x-NlXjH0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T21:59:10.354Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d9ffd9c1ff99c9312acf",
+    "email": "tcrlsubmissions@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/B_Y6RmRo6UM",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "SWAT Arrives 5 Years Too Late #shorts - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/B_Y6RmRo6UM",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T21:59:10.354Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "4149e4a062b3207f6fe2",
+    "email": "teamcivilrightslawyer@oddprojects.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/B_Y6RmRo6UM",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "SWAT Arrives 5 Years Too Late #shorts - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/B_Y6RmRo6UM",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T21:59:10.354Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "ea0cb37541585e26986d",
+    "email": "relativelyrefined@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "My Favorite Little Escape: Hidden Objects - Seek It! - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T21:59:10.707Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "80eaa8c1b84631c9cb24",
+    "email": "lizaslocks@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/5FZoalpdWqo",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "This SHAG is Everything - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/5FZoalpdWqo",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T21:59:10.707Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
