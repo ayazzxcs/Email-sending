@@ -14763,9 +14763,10 @@
     "storeUrl": "https://prohibitchin.substack.com/p/a-prohibitchin-announcement",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T01:28:09.412Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T03:27:50.667Z"
   },
   {
     "id": "31ae555e0f0c0784b709",
@@ -14778,9 +14779,10 @@
     "storeUrl": "https://www.pawbrey.com/pages/contact-us",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-24T01:29:33.788Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T03:27:50.667Z"
   },
   {
     "id": "d5f4ca7dc530fc92f24a",
@@ -14793,8 +14795,9 @@
     "storeUrl": "https://www.pawbrey.com/pages/contact-us",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-24T01:29:33.789Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T03:27:50.667Z"
   }
 ]
