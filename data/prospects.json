@@ -14644,10 +14644,11 @@
     "storeUrl": "https://www.youtube.com/@corey_eyring",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T20:40:33.606Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T23:15:05.537Z"
+    "approvedAt": "2026-12-23T23:15:05.537Z",
+    "lastSentAt": "2026-12-24T01:33:27.573Z"
   },
   {
     "id": "2e81d19c6d8f61819b59",
@@ -14660,10 +14661,11 @@
     "storeUrl": "https://www.instagram.com/swan_kyle",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T20:40:33.609Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T23:15:05.537Z"
+    "approvedAt": "2026-12-23T23:15:05.537Z",
+    "lastSentAt": "2026-12-24T01:34:13.955Z"
   },
   {
     "id": "06ba025197278c89cb9b",
@@ -14676,10 +14678,11 @@
     "storeUrl": "https://www.youtube.com/c/EverythingAmyYouTube/shorts",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T20:40:34.397Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T23:15:05.537Z"
+    "approvedAt": "2026-12-23T23:15:05.537Z",
+    "lastSentAt": "2026-12-24T01:35:00.429Z"
   },
   {
     "id": "c4d7744a7cc351d8889f",
@@ -14692,10 +14695,11 @@
     "storeUrl": "https://www.youtube.com/channel/UCfsZ12vbpzre99oLlJXzgxA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T20:40:34.398Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T23:15:05.537Z"
+    "approvedAt": "2026-12-23T23:15:05.537Z",
+    "lastSentAt": "2026-12-24T01:35:47.000Z"
   },
   {
     "id": "40e1a3c152580487ce09",
@@ -14708,10 +14712,11 @@
     "storeUrl": "https://www.youtube.com/channel/UC5YispWhGC-rHOgftin27JA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T20:40:34.692Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T23:15:05.537Z"
+    "approvedAt": "2026-12-23T23:15:05.537Z",
+    "lastSentAt": "2026-12-24T01:36:33.375Z"
   },
   {
     "id": "4c9b57f611c58c2ecbe6",
@@ -14724,10 +14729,11 @@
     "storeUrl": "https://www.youtube.com/MoiDawg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T20:40:34.692Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T23:15:05.537Z"
+    "approvedAt": "2026-12-23T23:15:05.537Z",
+    "lastSentAt": "2026-12-24T01:37:19.765Z"
   },
   {
     "id": "3b8a9e4d64f7246e5411",
@@ -14740,9 +14746,55 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-23T20:40:34.692Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-23T23:15:05.537Z"
+    "approvedAt": "2026-12-23T23:15:05.537Z",
+    "lastSentAt": "2026-12-24T01:38:06.188Z"
+  },
+  {
+    "id": "f87806a255bb02746349",
+    "email": "beth.demmon.ivey@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://prohibitchin.substack.com/p/a-prohibitchin-announcement",
+    "creatorType": "creator",
+    "audience": "creator",
+    "storeName": "A Prohibitchin' Announcement - by Beth Demmon - Substack",
+    "storeUrl": "https://prohibitchin.substack.com/p/a-prohibitchin-announcement",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T01:28:09.412Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "31ae555e0f0c0784b709",
+    "email": "pureboxshelp@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.pawbrey.com/pages/contact-us",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Contact Us – Pawbrey | Pet Store",
+    "storeUrl": "https://www.pawbrey.com/pages/contact-us",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-24T01:29:33.788Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d5f4ca7dc530fc92f24a",
+    "email": "ppcmarketinginfo2021@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.pawbrey.com/pages/contact-us",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Contact Us – Pawbrey | Pet Store",
+    "storeUrl": "https://www.pawbrey.com/pages/contact-us",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-24T01:29:33.789Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

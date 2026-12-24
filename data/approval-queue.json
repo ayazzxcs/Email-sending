@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "f87806a255bb02746349",
+    "email": "beth.demmon.ivey@gmail.com",
+    "audience": "creator",
+    "creatorName": "A Prohibitchin' Announcement - by Beth Demmon - Substack",
+    "creatorUrl": "https://prohibitchin.substack.com/p/a-prohibitchin-announcement",
+    "creatorType": "creator",
+    "storeName": "A Prohibitchin' Announcement - by Beth Demmon - Substack",
+    "storeUrl": "https://prohibitchin.substack.com/p/a-prohibitchin-announcement",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T01:28:09.412Z"
+  },
+  {
+    "id": "31ae555e0f0c0784b709",
+    "email": "pureboxshelp@gmail.com",
+    "audience": "creator",
+    "creatorName": "Contact Us – Pawbrey | Pet Store",
+    "creatorUrl": "https://www.pawbrey.com/pages/contact-us",
+    "creatorType": "influencer",
+    "storeName": "Contact Us – Pawbrey | Pet Store",
+    "storeUrl": "https://www.pawbrey.com/pages/contact-us",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-24T01:29:33.788Z"
+  },
+  {
+    "id": "d5f4ca7dc530fc92f24a",
+    "email": "ppcmarketinginfo2021@gmail.com",
+    "audience": "creator",
+    "creatorName": "Contact Us – Pawbrey | Pet Store",
+    "creatorUrl": "https://www.pawbrey.com/pages/contact-us",
+    "creatorType": "influencer",
+    "storeName": "Contact Us – Pawbrey | Pet Store",
+    "storeUrl": "https://www.pawbrey.com/pages/contact-us",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-24T01:29:33.789Z"
+  }
+]
