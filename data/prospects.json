@@ -14984,9 +14984,10 @@
     "storeUrl": "https://www.youtube.com/@bikerofatlantis",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.173Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T18:57:06.942Z"
   },
   {
     "id": "368e36afdd94d5a4951d",
@@ -14999,9 +15000,10 @@
     "storeUrl": "https://www.youtube.com/@Bowietheuberdog",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.174Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T18:57:06.942Z"
   },
   {
     "id": "2129c8545a59be22ce01",
@@ -15014,9 +15016,10 @@
     "storeUrl": "https://music.youtube.com/@phonkmashupmusic",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.592Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T18:57:06.942Z"
   },
   {
     "id": "f314b7ac5de4b69dc739",
@@ -15029,9 +15032,10 @@
     "storeUrl": "https://music.youtube.com/@phonkmashupmusic",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.592Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T18:57:06.942Z"
   },
   {
     "id": "9aefd56c5eac3e9aa07c",
@@ -15044,9 +15048,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T16:29:27.879Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T18:57:06.942Z"
   },
   {
     "id": "1d9751a5c191b9089778",
@@ -15056,9 +15061,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-24T16:31:10.266Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T18:57:06.942Z"
   },
   {
     "id": "d85132c4685158632e5f",
@@ -15068,8 +15074,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-24T16:31:10.266Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-24T18:57:06.942Z"
   }
 ]
