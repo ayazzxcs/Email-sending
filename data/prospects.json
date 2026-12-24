@@ -14814,10 +14814,11 @@
     "storeUrl": "https://www.youtube.com/c/Cherdleys",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T08:51:58.777Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.764Z"
+    "approvedAt": "2026-12-24T11:42:24.764Z",
+    "lastSentAt": "2026-12-24T16:33:40.090Z"
   },
   {
     "id": "45410f91878fadacc094",
@@ -14830,10 +14831,11 @@
     "storeUrl": "https://www.tiktok.com/@jons.hobbyroom/video/7395433711954578718",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T08:51:58.779Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:34:26.936Z"
   },
   {
     "id": "441e61fb29ae51f2609d",
@@ -14846,10 +14848,11 @@
     "storeUrl": "https://www.youtube.com/c/Fanum",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T08:51:59.160Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:35:13.834Z"
   },
   {
     "id": "decde5010da9a07a7e25",
@@ -14862,10 +14865,11 @@
     "storeUrl": "https://www.youtube.com/@artchad",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T08:51:59.160Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:36:00.681Z"
   },
   {
     "id": "1529cb972ba1d0de3163",
@@ -14878,10 +14882,11 @@
     "storeUrl": "https://www.youtube.com/shorts/-4Q7sBThXQs",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T08:51:59.437Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:36:47.568Z"
   },
   {
     "id": "e596ed897f945f813b49",
@@ -14894,10 +14899,11 @@
     "storeUrl": "https://www.youtube.com/shorts/Jvw6erg4mXw",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T08:51:59.437Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:37:34.464Z"
   },
   {
     "id": "ce7ba19d302758d31370",
@@ -14910,10 +14916,11 @@
     "storeUrl": "https://www.youtube.com/shorts/EajWTh472bY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T08:51:59.690Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:38:21.348Z"
   },
   {
     "id": "f0d9f4c9853062de6b68",
@@ -14926,10 +14933,11 @@
     "storeUrl": "https://lukup.net/tools/shopify-store-email-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-24T08:52:36.762Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:39:08.279Z"
   },
   {
     "id": "8c9deaf874a0b2759a4f",
@@ -14942,10 +14950,11 @@
     "storeUrl": "https://lukup.net/tools/shopify-store-email-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-24T08:52:36.762Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:39:55.158Z"
   },
   {
     "id": "0fe0540fb33e24ee3119",
@@ -14958,9 +14967,109 @@
     "storeUrl": "https://lukup.net/tools/shopify-store-email-finder",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-24T08:52:36.763Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T11:42:24.765Z"
+    "approvedAt": "2026-12-24T11:42:24.765Z",
+    "lastSentAt": "2026-12-24T16:40:42.061Z"
+  },
+  {
+    "id": "08f32279241c7a655ab1",
+    "email": "bikerofatlantis@gmail.com",
+    "creatorName": "Biker of Atlantis",
+    "creatorUrl": "https://www.youtube.com/@bikerofatlantis",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Biker of Atlantis",
+    "storeUrl": "https://www.youtube.com/@bikerofatlantis",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T16:29:27.173Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "368e36afdd94d5a4951d",
+    "email": "kevinferman1994@gmail.com",
+    "creatorName": "the_uber_dog",
+    "creatorUrl": "https://www.youtube.com/@Bowietheuberdog",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "the_uber_dog",
+    "storeUrl": "https://www.youtube.com/@Bowietheuberdog",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T16:29:27.174Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2129c8545a59be22ce01",
+    "email": "itxrecordlabel@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://music.youtube.com/@phonkmashupmusic",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "PHONK MASHUP - YouTube Music",
+    "storeUrl": "https://music.youtube.com/@phonkmashupmusic",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T16:29:27.592Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f314b7ac5de4b69dc739",
+    "email": "phonkmashup.music@gmail.com",
+    "creatorName": "Phonkmashup Music",
+    "creatorUrl": "https://music.youtube.com/@phonkmashupmusic",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Phonkmashup Music",
+    "storeUrl": "https://music.youtube.com/@phonkmashupmusic",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T16:29:27.592Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "9aefd56c5eac3e9aa07c",
+    "email": "kcarlile17@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "YouTube changed my life when I stopped taking everyone's advice",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-24T16:29:27.879Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "1d9751a5c191b9089778",
+    "email": "info@powercommerce.com",
+    "storeName": "Power Commerce | AI-Powered eCommerce Growth & Shopify Experts",
+    "storeUrl": "https://powercommerce.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-24T16:31:10.266Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d85132c4685158632e5f",
+    "email": "sales@powercommerce.com",
+    "storeName": "Power Commerce | AI-Powered eCommerce Growth & Shopify Experts",
+    "storeUrl": "https://powercommerce.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-24T16:31:10.266Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
