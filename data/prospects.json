@@ -15182,10 +15182,11 @@
     "storeUrl": "https://open.spotify.com/show/2ZwHuIqEYYZ5HHRl7rMgW2",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.019Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T06:28:06.608Z"
+    "approvedAt": "2026-12-25T06:28:06.608Z",
+    "lastSentAt": "2026-12-25T10:31:28.395Z"
   },
   {
     "id": "2dc0c73bded71a201ec8",
@@ -15198,10 +15199,11 @@
     "storeUrl": "https://www.youtube.com/shorts/LNXjezAillc",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.020Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T06:28:06.608Z"
+    "approvedAt": "2026-12-25T06:28:06.608Z",
+    "lastSentAt": "2026-12-25T10:32:15.235Z"
   },
   {
     "id": "904cd72869e7b4c69213",
@@ -15214,10 +15216,11 @@
     "storeUrl": "https://www.instagram.com/caseythompson_",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.021Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T06:28:06.608Z"
+    "approvedAt": "2026-12-25T06:28:06.608Z",
+    "lastSentAt": "2026-12-25T10:33:02.038Z"
   },
   {
     "id": "bf71b6c1c3356034aac7",
@@ -15230,9 +15233,40 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.547Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T06:28:06.608Z"
+    "approvedAt": "2026-12-25T06:28:06.608Z",
+    "lastSentAt": "2026-12-25T10:33:48.852Z"
+  },
+  {
+    "id": "d3f87ae7ce1e66cd5b11",
+    "email": "bbpconnection@gmail.com",
+    "creatorName": "Brad's Brick Post",
+    "creatorUrl": "https://www.youtube.com/@bradsbrickpost",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Brad's Brick Post",
+    "storeUrl": "https://www.youtube.com/@bradsbrickpost",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T10:28:04.148Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "8803584064f68bb91242",
+    "email": "cookingwithrashee@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/g1tD3favg7c",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Katrina Kaif's Favorite Fruit!! - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/g1tD3favg7c",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T10:28:04.749Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
