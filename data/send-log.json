@@ -7082,5 +7082,19 @@
     "status": "sent",
     "sentAt": "2026-12-25T10:33:48.852Z",
     "messageId": "<2c59c368-1cfc-8c18-ed8f-8748eb5a30f5@quvirl.com>"
+  },
+  {
+    "prospectId": "d3f87ae7ce1e66cd5b11",
+    "email": "bbpconnection@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-25T17:47:01.403Z",
+    "messageId": "<5ec87a57-69fb-3f8e-9dfd-9d094b23ad9f@quvirl.com>"
+  },
+  {
+    "prospectId": "8803584064f68bb91242",
+    "email": "cookingwithrashee@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-25T17:47:47.551Z",
+    "messageId": "<1cf4a0ac-24c1-1abc-a96e-b4da5bf98190@quvirl.com>"
   }
 ]
