@@ -15250,9 +15250,10 @@
     "storeUrl": "https://www.youtube.com/@bradsbrickpost",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T10:28:04.148Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T14:54:00.387Z"
   },
   {
     "id": "8803584064f68bb91242",
@@ -15265,8 +15266,9 @@
     "storeUrl": "https://www.youtube.com/shorts/g1tD3favg7c",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T10:28:04.749Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T14:54:00.387Z"
   }
 ]
