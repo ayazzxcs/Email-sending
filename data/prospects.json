@@ -15284,9 +15284,10 @@
     "storeUrl": "https://www.youtube.com/@heyashleynoel",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.176Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T20:39:33.024Z"
   },
   {
     "id": "f7dbb879fb9d63de2ce1",
@@ -15299,9 +15300,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.177Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T20:39:33.025Z"
   },
   {
     "id": "68518f81dce32e4c6e26",
@@ -15314,9 +15316,10 @@
     "storeUrl": "https://x.com/arcanneJ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.179Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T20:39:33.025Z"
   },
   {
     "id": "8e2b8ca0d98d51897f0f",
@@ -15329,9 +15332,10 @@
     "storeUrl": "https://m.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.448Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T20:39:33.025Z"
   },
   {
     "id": "de3bade4a4f326f82442",
@@ -15344,9 +15348,10 @@
     "storeUrl": "https://www.youtube.com/shorts/xj0ZoK0WUtM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.728Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T20:39:33.025Z"
   },
   {
     "id": "0309aa6e89f19cc50ac2",
@@ -15359,8 +15364,9 @@
     "storeUrl": "https://www.favoree.io/channel/martijn_doolaard-637f92e0afe389b1ac38cf61",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-25T17:45:00.567Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T20:39:33.025Z"
   }
 ]
