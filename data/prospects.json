@@ -15284,10 +15284,11 @@
     "storeUrl": "https://www.youtube.com/@heyashleynoel",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.176Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T20:39:33.024Z"
+    "approvedAt": "2026-12-25T20:39:33.024Z",
+    "lastSentAt": "2026-12-25T22:55:29.544Z"
   },
   {
     "id": "f7dbb879fb9d63de2ce1",
@@ -15300,10 +15301,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.177Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T20:39:33.025Z"
+    "approvedAt": "2026-12-25T20:39:33.025Z",
+    "lastSentAt": "2026-12-25T22:56:15.694Z"
   },
   {
     "id": "68518f81dce32e4c6e26",
@@ -15316,10 +15318,11 @@
     "storeUrl": "https://x.com/arcanneJ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.179Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T20:39:33.025Z"
+    "approvedAt": "2026-12-25T20:39:33.025Z",
+    "lastSentAt": "2026-12-25T22:57:01.838Z"
   },
   {
     "id": "8e2b8ca0d98d51897f0f",
@@ -15332,10 +15335,11 @@
     "storeUrl": "https://m.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.448Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T20:39:33.025Z"
+    "approvedAt": "2026-12-25T20:39:33.025Z",
+    "lastSentAt": "2026-12-25T22:57:47.995Z"
   },
   {
     "id": "de3bade4a4f326f82442",
@@ -15348,10 +15352,11 @@
     "storeUrl": "https://www.youtube.com/shorts/xj0ZoK0WUtM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T17:43:52.728Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T20:39:33.025Z"
+    "approvedAt": "2026-12-25T20:39:33.025Z",
+    "lastSentAt": "2026-12-25T22:58:34.179Z"
   },
   {
     "id": "0309aa6e89f19cc50ac2",
@@ -15364,9 +15369,85 @@
     "storeUrl": "https://www.favoree.io/channel/martijn_doolaard-637f92e0afe389b1ac38cf61",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-25T17:45:00.567Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-25T20:39:33.025Z"
+    "approvedAt": "2026-12-25T20:39:33.025Z",
+    "lastSentAt": "2026-12-25T22:59:20.296Z"
+  },
+  {
+    "id": "0a7fdb630ad3ed6cac2d",
+    "email": "maddietaylorbusiness@gmail.com",
+    "creatorName": "Maddie Taylor",
+    "creatorUrl": "https://www.youtube.com/@Maddie.taylor",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Maddie Taylor",
+    "storeUrl": "https://www.youtube.com/@Maddie.taylor",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T22:52:18.045Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "332c2017519f133be8c7",
+    "email": "besuretocook@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/BzTp2YlKVG0",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "How To Season & Inject A Turkey (step by step guide) - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/BzTp2YlKVG0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T22:52:18.321Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "40cb6c5126810e1abf18",
+    "email": "nexusblissbusiness@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/h-YvLKK2hr4",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "The Minecraft Green Update - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/h-YvLKK2hr4",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T22:52:18.563Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f85d023c8d880c3bde13",
+    "email": "itechnicallyofficial@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/uC_1ej2D7wo",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Is This the Closest We'll Get to Physical GTA 6? - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/uC_1ej2D7wo",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T22:52:18.563Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "59f4c8df05bf8577b3d8",
+    "email": "arrrashgaming@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/uRfD37N3CdA",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Do NOT Miss this achievement/trophy in GTA VI #gta ... - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/uRfD37N3CdA",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T22:52:18.981Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
