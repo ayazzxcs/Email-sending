@@ -15182,9 +15182,10 @@
     "storeUrl": "https://open.spotify.com/show/2ZwHuIqEYYZ5HHRl7rMgW2",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.019Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T06:28:06.608Z"
   },
   {
     "id": "2dc0c73bded71a201ec8",
@@ -15197,9 +15198,10 @@
     "storeUrl": "https://www.youtube.com/shorts/LNXjezAillc",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.020Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T06:28:06.608Z"
   },
   {
     "id": "904cd72869e7b4c69213",
@@ -15212,9 +15214,10 @@
     "storeUrl": "https://www.instagram.com/caseythompson_",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.021Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T06:28:06.608Z"
   },
   {
     "id": "bf71b6c1c3356034aac7",
@@ -15227,8 +15230,9 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T02:33:35.547Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-25T06:28:06.608Z"
   }
 ]
