@@ -15097,10 +15097,11 @@
     "storeUrl": "https://www.youtube.com/shorts/9Q3x-NlXjH0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T21:59:10.354Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T23:36:04.379Z"
+    "approvedAt": "2026-12-24T23:36:04.379Z",
+    "lastSentAt": "2026-12-25T02:37:03.200Z"
   },
   {
     "id": "d9ffd9c1ff99c9312acf",
@@ -15113,10 +15114,11 @@
     "storeUrl": "https://www.youtube.com/shorts/B_Y6RmRo6UM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T21:59:10.354Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T23:36:04.380Z"
+    "approvedAt": "2026-12-24T23:36:04.380Z",
+    "lastSentAt": "2026-12-25T02:37:49.895Z"
   },
   {
     "id": "4149e4a062b3207f6fe2",
@@ -15129,10 +15131,11 @@
     "storeUrl": "https://www.youtube.com/shorts/B_Y6RmRo6UM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T21:59:10.354Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T23:36:04.380Z"
+    "approvedAt": "2026-12-24T23:36:04.380Z",
+    "lastSentAt": "2026-12-25T02:38:36.567Z"
   },
   {
     "id": "ea0cb37541585e26986d",
@@ -15145,10 +15148,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T21:59:10.707Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T23:36:04.380Z"
+    "approvedAt": "2026-12-24T23:36:04.380Z",
+    "lastSentAt": "2026-12-25T02:39:23.263Z"
   },
   {
     "id": "80eaa8c1b84631c9cb24",
@@ -15161,9 +15165,70 @@
     "storeUrl": "https://www.youtube.com/shorts/5FZoalpdWqo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-24T21:59:10.707Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-24T23:36:04.380Z"
+    "approvedAt": "2026-12-24T23:36:04.380Z",
+    "lastSentAt": "2026-12-25T02:40:09.942Z"
+  },
+  {
+    "id": "9c5ab9efb528512a6a11",
+    "email": "alexiaontiktok@gmail.com",
+    "creatorName": "One Take Wonder",
+    "creatorUrl": "https://open.spotify.com/show/2ZwHuIqEYYZ5HHRl7rMgW2",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "One Take Wonder",
+    "storeUrl": "https://open.spotify.com/show/2ZwHuIqEYYZ5HHRl7rMgW2",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T02:33:35.019Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "2dc0c73bded71a201ec8",
+    "email": "rgrpodcasts@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/LNXjezAillc",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Drue Tranquill sacks Tommy DeVito for a 12-yard loss - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/LNXjezAillc",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T02:33:35.020Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "904cd72869e7b4c69213",
+    "email": "caseythompson36.ct@gmail.com",
+    "creatorName": "Casey Thompson",
+    "creatorUrl": "https://www.instagram.com/caseythompson_",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Casey Thompson",
+    "storeUrl": "https://www.instagram.com/caseythompson_",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T02:33:35.021Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "bf71b6c1c3356034aac7",
+    "email": "fixedbychaq@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "How To See Saved Passwords In Google Account - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-25T02:33:35.547Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
