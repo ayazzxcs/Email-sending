@@ -7215,5 +7215,26 @@
     "status": "sent",
     "sentAt": "2026-12-26T10:02:39.756Z",
     "messageId": "<df92351a-46f5-f07e-d588-30382d398608@quvirl.com>"
+  },
+  {
+    "prospectId": "166ac72a942f26b8a323",
+    "email": "aishwaryakhajuria@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T16:25:47.262Z",
+    "messageId": "<b3fbeb53-b79a-f419-7c35-39545f551006@quvirl.com>"
+  },
+  {
+    "prospectId": "bad07c13dfeac9deb392",
+    "email": "lovelyertv@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T16:26:33.727Z",
+    "messageId": "<29a226f5-2bef-1a92-4147-7fc80eb3ee68@quvirl.com>"
+  },
+  {
+    "prospectId": "8cc3e378bb24027dc1fd",
+    "email": "pickyoucolor@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T16:27:20.227Z",
+    "messageId": "<1278ae59-57d0-c9f3-4f3f-648d563fbcdd@quvirl.com>"
   }
 ]
