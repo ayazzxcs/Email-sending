@@ -15386,10 +15386,11 @@
     "storeUrl": "https://www.youtube.com/@Maddie.taylor",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T22:52:18.045Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-26T01:21:29.241Z"
+    "approvedAt": "2026-12-26T01:21:29.241Z",
+    "lastSentAt": "2026-12-26T03:03:50.226Z"
   },
   {
     "id": "332c2017519f133be8c7",
@@ -15402,10 +15403,11 @@
     "storeUrl": "https://www.youtube.com/shorts/BzTp2YlKVG0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T22:52:18.321Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-26T01:21:29.241Z"
+    "approvedAt": "2026-12-26T01:21:29.241Z",
+    "lastSentAt": "2026-12-26T03:04:37.052Z"
   },
   {
     "id": "40cb6c5126810e1abf18",
@@ -15418,10 +15420,11 @@
     "storeUrl": "https://www.youtube.com/shorts/h-YvLKK2hr4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T22:52:18.563Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-26T01:21:29.241Z"
+    "approvedAt": "2026-12-26T01:21:29.241Z",
+    "lastSentAt": "2026-12-26T03:05:23.841Z"
   },
   {
     "id": "f85d023c8d880c3bde13",
@@ -15434,10 +15437,11 @@
     "storeUrl": "https://www.youtube.com/shorts/uC_1ej2D7wo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T22:52:18.563Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-26T01:21:29.241Z"
+    "approvedAt": "2026-12-26T01:21:29.241Z",
+    "lastSentAt": "2026-12-26T03:06:10.651Z"
   },
   {
     "id": "59f4c8df05bf8577b3d8",
@@ -15450,9 +15454,97 @@
     "storeUrl": "https://www.youtube.com/shorts/uRfD37N3CdA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-25T22:52:18.981Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-26T01:21:29.241Z"
+    "approvedAt": "2026-12-26T01:21:29.241Z",
+    "lastSentAt": "2026-12-26T03:06:57.462Z"
+  },
+  {
+    "id": "8fbce7e037a40c845f35",
+    "email": "ellenshomemadedelights@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/N73rTQ_KghA",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/N73rTQ_KghA",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T02:58:38.721Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "b64ac8c8ad1ba61ce438",
+    "email": "akidearest.mgmt@gmail.com",
+    "creatorName": "akidearest",
+    "creatorUrl": "https://www.youtube.com/c/akidearest/videos",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "akidearest",
+    "storeUrl": "https://www.youtube.com/c/akidearest/videos",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T02:58:39.048Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a467aced15d5a2d1b5c6",
+    "email": "circlethispod@gmail.com",
+    "creatorName": "Circle This",
+    "creatorUrl": "https://open.spotify.com/show/2vedOp5rp2h2IET51LhWBP",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Circle This",
+    "storeUrl": "https://open.spotify.com/show/2vedOp5rp2h2IET51LhWBP",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T02:58:41.737Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f802ac82a51b96295cac",
+    "email": "aleclewis54@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.iheart.com/podcast/1333-the-alec-lewis-show-199008165",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "The Alec Lewis Show Podcast - Listen Free - iHeart",
+    "storeUrl": "https://www.iheart.com/podcast/1333-the-alec-lewis-show-199008165",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T02:58:41.737Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "521098940da5e701b1cf",
+    "email": "ojnaboard@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://ojna.org/advertise-with-us",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Sponsorship & Advertising - Orthodox Jewish Nurses Association",
+    "storeUrl": "https://ojna.org/advertise-with-us",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T02:58:41.737Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "c5bef87e52ac8848ecbe",
+    "email": "hello@team90degree.com",
+    "storeName": "Pawzen Shopify Theme: 3 Pet Store Layouts",
+    "storeUrl": "https://team90degree.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-26T03:02:23.434Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
