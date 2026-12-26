@@ -15621,9 +15621,10 @@
     "storeUrl": "https://www.youtube.com/shorts/6WJ-wE8FhM0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T16:21:57.407Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T20:12:13.846Z"
   },
   {
     "id": "de81968be43de123b16c",
@@ -15636,9 +15637,10 @@
     "storeUrl": "https://www.youtube.com/oceansasmr",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T16:21:58.345Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T20:12:13.846Z"
   },
   {
     "id": "15cafdc74fd4dcb0d69a",
@@ -15651,9 +15653,10 @@
     "storeUrl": "https://www.youtube.com/shorts/GrCKL7b9pY0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T16:21:58.345Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T20:12:13.846Z"
   },
   {
     "id": "7a5bbe0ab690e56e29b4",
@@ -15666,9 +15669,10 @@
     "storeUrl": "https://music.youtube.com/podcast/tfmxa6g1MdM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T16:21:58.345Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T20:12:13.846Z"
   },
   {
     "id": "7a5484e0dce5e1c77845",
@@ -15681,9 +15685,10 @@
     "storeUrl": "https://x.com/KevinFagaragan",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T16:21:58.346Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T20:12:13.846Z"
   },
   {
     "id": "d42722392040acaffb87",
@@ -15696,8 +15701,9 @@
     "storeUrl": "https://myvirtualtalent.com/blog/how-to-contact-shopify-support",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-26T16:22:18.026Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T20:12:13.846Z"
   }
 ]
