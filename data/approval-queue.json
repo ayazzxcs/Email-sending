@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "166ac72a942f26b8a323",
+    "email": "aishwaryakhajuria@gmail.com",
+    "audience": "creator",
+    "creatorName": "Bags haul ft. Lafoli - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/aGmRal_eluA",
+    "creatorType": "youtuber",
+    "storeName": "Bags haul ft. Lafoli - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/aGmRal_eluA",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T09:55:23.396Z"
+  },
+  {
+    "id": "bad07c13dfeac9deb392",
+    "email": "lovelyertv@gmail.com",
+    "audience": "creator",
+    "creatorName": "Llovelyer",
+    "creatorUrl": "https://x.com/llovelyer/status/2122505959021158473",
+    "creatorType": "creator",
+    "storeName": "Llovelyer",
+    "storeUrl": "https://x.com/llovelyer/status/2122505959021158473",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T09:55:23.685Z"
+  },
+  {
+    "id": "8cc3e378bb24027dc1fd",
+    "email": "pickyoucolor@gmail.com",
+    "audience": "creator",
+    "creatorName": "Acrylic Nails | Doing the Thumb -#shorts - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/2tUVeNAg10I",
+    "creatorType": "youtuber",
+    "storeName": "Acrylic Nails | Doing the Thumb -#shorts - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/2tUVeNAg10I",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-26T09:55:24.306Z"
+  }
+]
