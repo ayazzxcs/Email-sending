@@ -7236,5 +7236,47 @@
     "status": "sent",
     "sentAt": "2026-12-26T16:27:20.227Z",
     "messageId": "<1278ae59-57d0-c9f3-4f3f-648d563fbcdd@quvirl.com>"
+  },
+  {
+    "prospectId": "a6a4abc6781af1e218e8",
+    "email": "umair.iqbale@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T20:55:33.885Z",
+    "messageId": "<cb844c33-5379-dd1c-d2c4-6c632e23e6c6@quvirl.com>"
+  },
+  {
+    "prospectId": "de81968be43de123b16c",
+    "email": "ofayantbarz@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T20:56:19.995Z",
+    "messageId": "<692abe0f-d2d5-2876-0515-111a1abd744a@quvirl.com>"
+  },
+  {
+    "prospectId": "15cafdc74fd4dcb0d69a",
+    "email": "richiemollura98@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T20:57:06.170Z",
+    "messageId": "<002fc47c-c1ff-82d2-2092-5f1ecc417a4d@quvirl.com>"
+  },
+  {
+    "prospectId": "7a5bbe0ab690e56e29b4",
+    "email": "kuntesang@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T20:57:52.311Z",
+    "messageId": "<1c23688d-2cd2-0f47-dc76-eaeaebeac4a6@quvirl.com>"
+  },
+  {
+    "prospectId": "7a5484e0dce5e1c77845",
+    "email": "kevinfagaraganart@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T20:58:38.471Z",
+    "messageId": "<bd8e178f-08ae-5247-67f4-ec0ad63ac0a2@quvirl.com>"
+  },
+  {
+    "prospectId": "d42722392040acaffb87",
+    "email": "info@myvirtualtalent.com",
+    "status": "sent",
+    "sentAt": "2026-12-26T20:59:24.580Z",
+    "messageId": "<09027a16-7532-6d5b-1429-097db5c9f530@quvirl.com>"
   }
 ]
