@@ -15570,9 +15570,10 @@
     "storeUrl": "https://www.youtube.com/shorts/aGmRal_eluA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T09:55:23.396Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T15:45:38.504Z"
   },
   {
     "id": "bad07c13dfeac9deb392",
@@ -15585,9 +15586,10 @@
     "storeUrl": "https://x.com/llovelyer/status/2122505959021158473",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T09:55:23.685Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T15:45:38.505Z"
   },
   {
     "id": "8cc3e378bb24027dc1fd",
@@ -15600,8 +15602,9 @@
     "storeUrl": "https://www.youtube.com/shorts/2tUVeNAg10I",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T09:55:24.306Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T15:45:38.505Z"
   }
 ]
