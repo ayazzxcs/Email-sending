@@ -15471,9 +15471,10 @@
     "storeUrl": "https://www.youtube.com/shorts/N73rTQ_KghA",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T02:58:38.721Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T08:48:07.072Z"
   },
   {
     "id": "b64ac8c8ad1ba61ce438",
@@ -15486,9 +15487,10 @@
     "storeUrl": "https://www.youtube.com/c/akidearest/videos",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T02:58:39.048Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T08:48:07.072Z"
   },
   {
     "id": "a467aced15d5a2d1b5c6",
@@ -15501,9 +15503,10 @@
     "storeUrl": "https://open.spotify.com/show/2vedOp5rp2h2IET51LhWBP",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T02:58:41.737Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T08:48:07.072Z"
   },
   {
     "id": "f802ac82a51b96295cac",
@@ -15516,9 +15519,10 @@
     "storeUrl": "https://www.iheart.com/podcast/1333-the-alec-lewis-show-199008165",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T02:58:41.737Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T08:48:07.072Z"
   },
   {
     "id": "521098940da5e701b1cf",
@@ -15531,9 +15535,10 @@
     "storeUrl": "https://ojna.org/advertise-with-us",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-26T02:58:41.737Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T08:48:07.072Z"
   },
   {
     "id": "c5bef87e52ac8848ecbe",
@@ -15543,8 +15548,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-26T03:02:23.434Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-26T08:48:07.072Z"
   }
 ]
