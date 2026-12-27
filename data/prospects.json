@@ -15859,9 +15859,10 @@
     "storeUrl": "https://www.youtube.com/shorts/l1FdY2pS2NY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T14:32:50.327Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T18:57:05.172Z"
   },
   {
     "id": "4f7f8ab8464bf9b7b330",
@@ -15874,9 +15875,10 @@
     "storeUrl": "https://music.youtube.com/podcast/MtrQokmWupo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T14:32:50.963Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T18:57:05.172Z"
   },
   {
     "id": "d5147359792a546c05e8",
@@ -15889,9 +15891,10 @@
     "storeUrl": "https://apify.com/merkmal/shopify-store-leads",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-27T14:34:22.578Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T18:57:05.172Z"
   },
   {
     "id": "32e132aa7f59ea949d6c",
@@ -15901,9 +15904,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-27T14:34:53.086Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T18:57:05.172Z"
   },
   {
     "id": "8cd6e3f4f6d53c24b62e",
@@ -15913,9 +15917,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-27T14:34:53.086Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T18:57:05.172Z"
   },
   {
     "id": "e1b881ee203e679ba78f",
@@ -15925,8 +15930,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-27T14:34:53.086Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T18:57:05.172Z"
   }
 ]
