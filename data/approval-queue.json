@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "id": "6ac89f6450ad58e4badc",
+    "email": "pr.kiunb@gmail.com",
+    "audience": "creator",
+    "creatorName": "64°C(−84°F)? Life in Yakutsk #azarpartner #azar - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/l1FdY2pS2NY",
+    "creatorType": "youtuber",
+    "storeName": "64°C(−84°F)? Life in Yakutsk #azarpartner #azar - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/l1FdY2pS2NY",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T14:32:50.327Z"
+  },
+  {
+    "id": "4f7f8ab8464bf9b7b330",
+    "email": "info.utaubouzuzuma@gmail.com",
+    "audience": "creator",
+    "creatorName": "『ローリンガール』-wowaka feat.初音ミク - YouTube Music",
+    "creatorUrl": "https://music.youtube.com/podcast/MtrQokmWupo",
+    "creatorType": "youtuber",
+    "storeName": "『ローリンガール』-wowaka feat.初音ミク - YouTube Music",
+    "storeUrl": "https://music.youtube.com/podcast/MtrQokmWupo",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T14:32:50.963Z"
+  },
+  {
+    "id": "d5147359792a546c05e8",
+    "email": "events@apify.com",
+    "audience": "creator",
+    "creatorName": "Shopify Store Leads & Contact Scraper · Apify",
+    "creatorUrl": "https://apify.com/merkmal/shopify-store-leads",
+    "creatorType": "podcaster",
+    "storeName": "Shopify Store Leads & Contact Scraper · Apify",
+    "storeUrl": "https://apify.com/merkmal/shopify-store-leads",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:22.578Z"
+  },
+  {
+    "id": "32e132aa7f59ea949d6c",
+    "email": "hello@apify.com)\\u003cbr\\u003e\\",
+    "audience": "ecommerce",
+    "storeName": "Shopify Store List & Leads: 2.5M Stores, Emails & Apps · Apify",
+    "storeUrl": "https://apify.com",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:53.086Z"
+  },
+  {
+    "id": "8cd6e3f4f6d53c24b62e",
+    "email": "info@dynavin.de",
+    "audience": "ecommerce",
+    "storeName": "Shopify Store List & Leads: 2.5M Stores, Emails & Apps · Apify",
+    "storeUrl": "https://apify.com",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:53.086Z"
+  },
+  {
+    "id": "e1b881ee203e679ba78f",
+    "email": "support@dynavin.de",
+    "audience": "ecommerce",
+    "storeName": "Shopify Store List & Leads: 2.5M Stores, Emails & Apps · Apify",
+    "storeUrl": "https://apify.com",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:53.086Z"
+  }
+]

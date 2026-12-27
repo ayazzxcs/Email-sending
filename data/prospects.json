@@ -15757,10 +15757,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T07:11:48.822Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T13:39:12.714Z"
+    "approvedAt": "2026-12-27T13:39:12.714Z",
+    "lastSentAt": "2026-12-27T14:37:23.778Z"
   },
   {
     "id": "6c09e8f21f96e692d6c0",
@@ -15773,10 +15774,11 @@
     "storeUrl": "https://linktr.ee/thatsimschick",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T07:11:49.069Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T13:39:12.715Z"
+    "approvedAt": "2026-12-27T13:39:12.715Z",
+    "lastSentAt": "2026-12-27T14:38:10.648Z"
   },
   {
     "id": "befe6c7f9b790acd241c",
@@ -15789,10 +15791,11 @@
     "storeUrl": "https://www.tiktok.com/@artnyethescienceguy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T07:11:49.070Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T13:39:12.715Z"
+    "approvedAt": "2026-12-27T13:39:12.715Z",
+    "lastSentAt": "2026-12-27T14:38:57.605Z"
   },
   {
     "id": "f7c657dbc14029ea8db1",
@@ -15805,10 +15808,11 @@
     "storeUrl": "https://x.com/TheMainMan_SWE",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T07:11:49.651Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T13:39:12.715Z"
+    "approvedAt": "2026-12-27T13:39:12.715Z",
+    "lastSentAt": "2026-12-27T14:39:44.507Z"
   },
   {
     "id": "6cf5dad83da8c5bd5c53",
@@ -15821,10 +15825,11 @@
     "storeUrl": "https://www.instagram.com/riskyregg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T07:11:49.652Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T13:39:12.715Z"
+    "approvedAt": "2026-12-27T13:39:12.715Z",
+    "lastSentAt": "2026-12-27T14:40:31.385Z"
   },
   {
     "id": "8c912d679b305c2b6055",
@@ -15837,9 +15842,91 @@
     "storeUrl": "https://www.youtube.com/shorts/b5hFfwFALkQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T07:11:49.908Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T13:39:12.715Z"
+    "approvedAt": "2026-12-27T13:39:12.715Z",
+    "lastSentAt": "2026-12-27T14:41:18.287Z"
+  },
+  {
+    "id": "6ac89f6450ad58e4badc",
+    "email": "pr.kiunb@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/l1FdY2pS2NY",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "64°C(−84°F)? Life in Yakutsk #azarpartner #azar - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/l1FdY2pS2NY",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T14:32:50.327Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "4f7f8ab8464bf9b7b330",
+    "email": "info.utaubouzuzuma@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://music.youtube.com/podcast/MtrQokmWupo",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "『ローリンガール』-wowaka feat.初音ミク - YouTube Music",
+    "storeUrl": "https://music.youtube.com/podcast/MtrQokmWupo",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T14:32:50.963Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d5147359792a546c05e8",
+    "email": "events@apify.com",
+    "creatorName": "",
+    "creatorUrl": "https://apify.com/merkmal/shopify-store-leads",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Shopify Store Leads & Contact Scraper · Apify",
+    "storeUrl": "https://apify.com/merkmal/shopify-store-leads",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:22.578Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "32e132aa7f59ea949d6c",
+    "email": "hello@apify.com)\\u003cbr\\u003e\\",
+    "storeName": "Shopify Store List & Leads: 2.5M Stores, Emails & Apps · Apify",
+    "storeUrl": "https://apify.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:53.086Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "8cd6e3f4f6d53c24b62e",
+    "email": "info@dynavin.de",
+    "storeName": "Shopify Store List & Leads: 2.5M Stores, Emails & Apps · Apify",
+    "storeUrl": "https://apify.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:53.086Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "e1b881ee203e679ba78f",
+    "email": "support@dynavin.de",
+    "storeName": "Shopify Store List & Leads: 2.5M Stores, Emails & Apps · Apify",
+    "storeUrl": "https://apify.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2026-12-27T14:34:53.086Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
