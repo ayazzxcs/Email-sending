@@ -15711,5 +15711,35 @@
     "legalBasis": "Batch reviewed and approved by repository owner",
     "approvedAt": "2026-12-26T20:12:13.846Z",
     "lastSentAt": "2026-12-26T20:59:24.580Z"
+  },
+  {
+    "id": "47c8b97cba71d94c592c",
+    "email": "cwe.gaming.yt@gmail.com",
+    "creatorName": "EricOneHive",
+    "creatorUrl": "https://x.com/EricOneHive/status/1993572063504920832",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "EricOneHive",
+    "storeUrl": "https://x.com/EricOneHive/status/1993572063504920832",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T00:44:55.736Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "1bdb544beac0cb4cbccb",
+    "email": "efguchannel@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "SCARY Minecraft Mods English Listening Practice for Beginners",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T00:44:56.054Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
