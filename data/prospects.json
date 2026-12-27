@@ -15723,9 +15723,10 @@
     "storeUrl": "https://x.com/EricOneHive/status/1993572063504920832",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T00:44:55.736Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T06:00:52.046Z"
   },
   {
     "id": "1bdb544beac0cb4cbccb",
@@ -15738,8 +15739,9 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T00:44:56.054Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-27T06:00:52.046Z"
   }
 ]
