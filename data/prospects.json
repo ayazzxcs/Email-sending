@@ -15859,10 +15859,11 @@
     "storeUrl": "https://www.youtube.com/shorts/l1FdY2pS2NY",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T14:32:50.327Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T18:57:05.172Z"
+    "approvedAt": "2026-12-27T18:57:05.172Z",
+    "lastSentAt": "2026-12-27T19:48:08.498Z"
   },
   {
     "id": "4f7f8ab8464bf9b7b330",
@@ -15875,10 +15876,11 @@
     "storeUrl": "https://music.youtube.com/podcast/MtrQokmWupo",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T14:32:50.963Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T18:57:05.172Z"
+    "approvedAt": "2026-12-27T18:57:05.172Z",
+    "lastSentAt": "2026-12-27T19:48:55.386Z"
   },
   {
     "id": "d5147359792a546c05e8",
@@ -15891,10 +15893,11 @@
     "storeUrl": "https://apify.com/merkmal/shopify-store-leads",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-27T14:34:22.578Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T18:57:05.172Z"
+    "approvedAt": "2026-12-27T18:57:05.172Z",
+    "lastSentAt": "2026-12-27T19:49:42.237Z"
   },
   {
     "id": "32e132aa7f59ea949d6c",
@@ -15904,10 +15907,11 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-27T14:34:53.086Z",
-    "status": "new",
+    "status": "error",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T18:57:05.172Z"
+    "approvedAt": "2026-12-27T18:57:05.172Z",
+    "lastError": "Can't send mail - all recipients were rejected: 501 5.1.3 Bad recipient address syntax"
   },
   {
     "id": "8cd6e3f4f6d53c24b62e",
@@ -15917,10 +15921,11 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-27T14:34:53.086Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T18:57:05.172Z"
+    "approvedAt": "2026-12-27T18:57:05.172Z",
+    "lastSentAt": "2026-12-27T19:51:15.473Z"
   },
   {
     "id": "e1b881ee203e679ba78f",
@@ -15930,9 +15935,100 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2026-12-27T14:34:53.086Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T18:57:05.172Z"
+    "approvedAt": "2026-12-27T18:57:05.172Z",
+    "lastSentAt": "2026-12-27T19:52:02.377Z"
+  },
+  {
+    "id": "43d2f00fb6c891d96222",
+    "email": "youbrewkombucha@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youbrewkombucha.com/about.html",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "About Angelica & YBK — You Brew Kombucha",
+    "storeUrl": "https://www.youbrewkombucha.com/about.html",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T19:44:39.883Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f3658bc201e1f6cfac6c",
+    "email": "ellakatherine777@gmail.com",
+    "creatorName": "Ella Katherine",
+    "creatorUrl": "https://www.youtube.com/c/ellakatherine",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Ella Katherine",
+    "storeUrl": "https://www.youtube.com/c/ellakatherine",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T19:44:40.194Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "7c7ceb6ee82b15c4f710",
+    "email": "ajayiibusiness@gmail.com",
+    "creatorName": "AJay Deluxe",
+    "creatorUrl": "https://www.youtube.com/channel/UC6EkU9ytxtY6AEk1U4jhWbg",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "AJay Deluxe",
+    "storeUrl": "https://www.youtube.com/channel/UC6EkU9ytxtY6AEk1U4jhWbg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T19:44:40.194Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "38057cb945dcf7ae5005",
+    "email": "jdwbizz@gmail.com",
+    "creatorName": "J.D. Witherspoon",
+    "creatorUrl": "https://www.youtube.com/@JDWitherspoon",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "J.D. Witherspoon",
+    "storeUrl": "https://www.youtube.com/@JDWitherspoon",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T19:44:40.596Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "346627e7dd935e49d66b",
+    "email": "craig@ctrlagency.com",
+    "creatorName": "J.D. Witherspoon",
+    "creatorUrl": "https://www.youtube.com/@JDWitherspoon",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "J.D. Witherspoon",
+    "storeUrl": "https://www.youtube.com/@JDWitherspoon",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T19:44:40.597Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "1131a6f348ccd5ba3d7e",
+    "email": "mainstreetorlando@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "DISNEY SPRINGS New Merch Update! November 2026 - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T19:44:40.974Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
