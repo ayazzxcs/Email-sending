@@ -15952,10 +15952,11 @@
     "storeUrl": "https://www.youbrewkombucha.com/about.html",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T19:44:39.883Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T22:58:09.487Z"
+    "approvedAt": "2026-12-27T22:58:09.487Z",
+    "lastSentAt": "2026-12-27T23:54:02.995Z"
   },
   {
     "id": "f3658bc201e1f6cfac6c",
@@ -15968,10 +15969,11 @@
     "storeUrl": "https://www.youtube.com/c/ellakatherine",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T19:44:40.194Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T22:58:09.487Z"
+    "approvedAt": "2026-12-27T22:58:09.487Z",
+    "lastSentAt": "2026-12-27T23:54:49.503Z"
   },
   {
     "id": "7c7ceb6ee82b15c4f710",
@@ -15984,10 +15986,11 @@
     "storeUrl": "https://www.youtube.com/channel/UC6EkU9ytxtY6AEk1U4jhWbg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T19:44:40.194Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T22:58:09.487Z"
+    "approvedAt": "2026-12-27T22:58:09.487Z",
+    "lastSentAt": "2026-12-27T23:55:35.847Z"
   },
   {
     "id": "38057cb945dcf7ae5005",
@@ -16000,10 +16003,11 @@
     "storeUrl": "https://www.youtube.com/@JDWitherspoon",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T19:44:40.596Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T22:58:09.487Z"
+    "approvedAt": "2026-12-27T22:58:09.487Z",
+    "lastSentAt": "2026-12-27T23:56:22.412Z"
   },
   {
     "id": "346627e7dd935e49d66b",
@@ -16016,10 +16020,11 @@
     "storeUrl": "https://www.youtube.com/@JDWitherspoon",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T19:44:40.597Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T22:58:09.487Z"
+    "approvedAt": "2026-12-27T22:58:09.487Z",
+    "lastSentAt": "2026-12-27T23:57:08.976Z"
   },
   {
     "id": "1131a6f348ccd5ba3d7e",
@@ -16032,9 +16037,40 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T19:44:40.974Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-27T22:58:09.487Z"
+    "approvedAt": "2026-12-27T22:58:09.487Z",
+    "lastSentAt": "2026-12-27T23:57:55.419Z"
+  },
+  {
+    "id": "4ff119967a89631f6168",
+    "email": "maxfluffy.business@gmail.com",
+    "creatorName": "MaxFluffy",
+    "creatorUrl": "https://www.twitch.tv/maxfluffy",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "MaxFluffy",
+    "storeUrl": "https://www.twitch.tv/maxfluffy",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T23:50:30.170Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "8aeeb5a4c6086b3a3763",
+    "email": "oatsngoatsbusiness@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/X1IQ0WgWTeQ",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Samus' WHAT?? - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/X1IQ0WgWTeQ",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T23:50:30.927Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

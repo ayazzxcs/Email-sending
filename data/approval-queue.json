@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "4ff119967a89631f6168",
+    "email": "maxfluffy.business@gmail.com",
+    "audience": "creator",
+    "creatorName": "MaxFluffy",
+    "creatorUrl": "https://www.twitch.tv/maxfluffy",
+    "creatorType": "streamer",
+    "storeName": "MaxFluffy",
+    "storeUrl": "https://www.twitch.tv/maxfluffy",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T23:50:30.170Z"
+  },
+  {
+    "id": "8aeeb5a4c6086b3a3763",
+    "email": "oatsngoatsbusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "Samus' WHAT?? - YouTube",
+    "creatorUrl": "https://www.youtube.com/shorts/X1IQ0WgWTeQ",
+    "creatorType": "youtuber",
+    "storeName": "Samus' WHAT?? - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/X1IQ0WgWTeQ",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-27T23:50:30.927Z"
+  }
+]
