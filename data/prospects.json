@@ -16054,10 +16054,11 @@
     "storeUrl": "https://www.twitch.tv/maxfluffy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T23:50:30.170Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-28T02:56:52.045Z"
+    "approvedAt": "2026-12-28T02:56:52.045Z",
+    "lastSentAt": "2026-12-28T06:29:24.444Z"
   },
   {
     "id": "8aeeb5a4c6086b3a3763",
@@ -16070,9 +16071,40 @@
     "storeUrl": "https://www.youtube.com/shorts/X1IQ0WgWTeQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T23:50:30.927Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-28T02:56:52.045Z"
+    "approvedAt": "2026-12-28T02:56:52.045Z",
+    "lastSentAt": "2026-12-28T06:30:10.699Z"
+  },
+  {
+    "id": "22591f33e4ef8e8a6d12",
+    "email": "therealsaberspark@gmail.com",
+    "creatorName": "Saberspark",
+    "creatorUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "Saberspark",
+    "storeUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T06:24:59.209Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "fe5c6acf1590e50d3216",
+    "email": "paulo.rubio@gmail.com",
+    "creatorName": "Paulo Rubio",
+    "creatorUrl": "https://www.youtube.com/shorts/pH6t2jA8SBk",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Paulo Rubio",
+    "storeUrl": "https://www.youtube.com/shorts/pH6t2jA8SBk",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T06:24:59.778Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

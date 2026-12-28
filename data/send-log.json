@@ -7418,5 +7418,19 @@
     "status": "sent",
     "sentAt": "2026-12-27T23:57:55.419Z",
     "messageId": "<b79a623c-28c9-c109-f084-3f03d0b0aa41@quvirl.com>"
+  },
+  {
+    "prospectId": "4ff119967a89631f6168",
+    "email": "maxfluffy.business@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-28T06:29:24.444Z",
+    "messageId": "<c5956776-d6bf-f3d2-58b2-253b29d14742@quvirl.com>"
+  },
+  {
+    "prospectId": "8aeeb5a4c6086b3a3763",
+    "email": "oatsngoatsbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-28T06:30:10.699Z",
+    "messageId": "<af170f2a-7fa3-65c6-8ffe-ac968d4febc6@quvirl.com>"
   }
 ]
