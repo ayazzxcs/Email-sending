@@ -16122,9 +16122,10 @@
     "storeUrl": "https://x.com/FeileacanCu",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T17:46:28.326Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-28T22:43:21.664Z"
   },
   {
     "id": "99abb3665791764f5243",
@@ -16137,9 +16138,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T17:46:29.011Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-28T22:43:21.664Z"
   },
   {
     "id": "99415cd6f42080361b3b",
@@ -16152,8 +16154,9 @@
     "storeUrl": "https://www.youtube.com/shorts/5STVoo-uzvI",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T17:46:29.012Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-28T22:43:21.664Z"
   }
 ]
