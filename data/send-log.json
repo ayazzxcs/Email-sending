@@ -7432,5 +7432,19 @@
     "status": "sent",
     "sentAt": "2026-12-28T06:30:10.699Z",
     "messageId": "<af170f2a-7fa3-65c6-8ffe-ac968d4febc6@quvirl.com>"
+  },
+  {
+    "prospectId": "22591f33e4ef8e8a6d12",
+    "email": "therealsaberspark@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-28T17:50:20.433Z",
+    "messageId": "<4036b5f2-1a13-f9d0-ba02-c79fed6f2529@quvirl.com>"
+  },
+  {
+    "prospectId": "fe5c6acf1590e50d3216",
+    "email": "paulo.rubio@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-28T17:51:07.254Z",
+    "messageId": "<c8c8e677-5665-37fe-533e-5abb573bec39@quvirl.com>"
   }
 ]

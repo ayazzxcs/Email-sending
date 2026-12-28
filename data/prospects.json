@@ -16088,10 +16088,11 @@
     "storeUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T06:24:59.209Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-28T11:53:50.266Z"
+    "approvedAt": "2026-12-28T11:53:50.266Z",
+    "lastSentAt": "2026-12-28T17:50:20.433Z"
   },
   {
     "id": "fe5c6acf1590e50d3216",
@@ -16104,9 +16105,55 @@
     "storeUrl": "https://www.youtube.com/shorts/pH6t2jA8SBk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T06:24:59.778Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-28T11:53:50.266Z"
+    "approvedAt": "2026-12-28T11:53:50.266Z",
+    "lastSentAt": "2026-12-28T17:51:07.254Z"
+  },
+  {
+    "id": "dd261941b1de7fe5e792",
+    "email": "feileacancu@gmail.com",
+    "creatorName": "FeileacanCu",
+    "creatorUrl": "https://x.com/FeileacanCu",
+    "creatorType": "creator",
+    "audience": "creator",
+    "storeName": "FeileacanCu",
+    "storeUrl": "https://x.com/FeileacanCu",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T17:46:28.326Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "99abb3665791764f5243",
+    "email": "sirdbusiness@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "I hate ARC Raiders, it's my favorite game - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T17:46:29.011Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "99415cd6f42080361b3b",
+    "email": "madsfcmob@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/5STVoo-uzvI",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Is Level 3 Deflector Kahn ACTUALLY OP or just overhyped?",
+    "storeUrl": "https://www.youtube.com/shorts/5STVoo-uzvI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T17:46:29.012Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

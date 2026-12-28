@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "dd261941b1de7fe5e792",
+    "email": "feileacancu@gmail.com",
+    "audience": "creator",
+    "creatorName": "FeileacanCu",
+    "creatorUrl": "https://x.com/FeileacanCu",
+    "creatorType": "creator",
+    "storeName": "FeileacanCu",
+    "storeUrl": "https://x.com/FeileacanCu",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T17:46:28.326Z"
+  },
+  {
+    "id": "99abb3665791764f5243",
+    "email": "sirdbusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "I hate ARC Raiders, it's my favorite game - YouTube",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "storeName": "I hate ARC Raiders, it's my favorite game - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T17:46:29.011Z"
+  },
+  {
+    "id": "99415cd6f42080361b3b",
+    "email": "madsfcmob@gmail.com",
+    "audience": "creator",
+    "creatorName": "Is Level 3 Deflector Kahn ACTUALLY OP or just overhyped?",
+    "creatorUrl": "https://www.youtube.com/shorts/5STVoo-uzvI",
+    "creatorType": "youtuber",
+    "storeName": "Is Level 3 Deflector Kahn ACTUALLY OP or just overhyped?",
+    "storeUrl": "https://www.youtube.com/shorts/5STVoo-uzvI",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-28T17:46:29.012Z"
+  }
+]
