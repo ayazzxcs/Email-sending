@@ -16088,9 +16088,10 @@
     "storeUrl": "https://open.spotify.com/show/05qwWD8dge9QMDMEmV5REF",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T06:24:59.209Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-28T11:53:50.266Z"
   },
   {
     "id": "fe5c6acf1590e50d3216",
@@ -16103,8 +16104,9 @@
     "storeUrl": "https://www.youtube.com/shorts/pH6t2jA8SBk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T06:24:59.778Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-28T11:53:50.266Z"
   }
 ]
