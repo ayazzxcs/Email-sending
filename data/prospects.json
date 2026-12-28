@@ -16054,9 +16054,10 @@
     "storeUrl": "https://www.twitch.tv/maxfluffy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T23:50:30.170Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-28T02:56:52.045Z"
   },
   {
     "id": "8aeeb5a4c6086b3a3763",
@@ -16069,8 +16070,9 @@
     "storeUrl": "https://www.youtube.com/shorts/X1IQ0WgWTeQ",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-27T23:50:30.927Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-28T02:56:52.045Z"
   }
 ]
