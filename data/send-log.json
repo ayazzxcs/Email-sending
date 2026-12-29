@@ -7446,5 +7446,26 @@
     "status": "sent",
     "sentAt": "2026-12-28T17:51:07.254Z",
     "messageId": "<c8c8e677-5665-37fe-533e-5abb573bec39@quvirl.com>"
+  },
+  {
+    "prospectId": "dd261941b1de7fe5e792",
+    "email": "feileacancu@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T01:56:24.395Z",
+    "messageId": "<30e51eb9-eaf2-557c-236e-e82239ef1765@quvirl.com>"
+  },
+  {
+    "prospectId": "99abb3665791764f5243",
+    "email": "sirdbusiness@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T01:57:10.754Z",
+    "messageId": "<a41f03fd-0225-1b70-dd16-86b59c0a73c5@quvirl.com>"
+  },
+  {
+    "prospectId": "99415cd6f42080361b3b",
+    "email": "madsfcmob@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T01:57:57.087Z",
+    "messageId": "<06cecc73-cd26-351f-6b1d-14743afe21a0@quvirl.com>"
   }
 ]

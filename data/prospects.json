@@ -16122,10 +16122,11 @@
     "storeUrl": "https://x.com/FeileacanCu",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T17:46:28.326Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-28T22:43:21.664Z"
+    "approvedAt": "2026-12-28T22:43:21.664Z",
+    "lastSentAt": "2026-12-29T01:56:24.395Z"
   },
   {
     "id": "99abb3665791764f5243",
@@ -16138,10 +16139,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T17:46:29.011Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-28T22:43:21.664Z"
+    "approvedAt": "2026-12-28T22:43:21.664Z",
+    "lastSentAt": "2026-12-29T01:57:10.754Z"
   },
   {
     "id": "99415cd6f42080361b3b",
@@ -16154,9 +16156,25 @@
     "storeUrl": "https://www.youtube.com/shorts/5STVoo-uzvI",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-28T17:46:29.012Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-28T22:43:21.664Z"
+    "approvedAt": "2026-12-28T22:43:21.664Z",
+    "lastSentAt": "2026-12-29T01:57:57.087Z"
+  },
+  {
+    "id": "7bee1245d85707ac3769",
+    "email": "carterandersoncomedy@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://linktr.ee/carterandersoncomedy",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "carterandersoncomedy Official: TikTok, Instagram, Facebook | Linktree",
+    "storeUrl": "https://linktr.ee/carterandersoncomedy",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-29T01:52:29.082Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
