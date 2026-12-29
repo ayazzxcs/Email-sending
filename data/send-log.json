@@ -7467,5 +7467,12 @@
     "status": "sent",
     "sentAt": "2026-12-29T01:57:57.087Z",
     "messageId": "<06cecc73-cd26-351f-6b1d-14743afe21a0@quvirl.com>"
+  },
+  {
+    "prospectId": "7bee1245d85707ac3769",
+    "email": "carterandersoncomedy@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T09:34:42.684Z",
+    "messageId": "<9868fe04-38f1-0fe0-f80d-892b61461a6f@quvirl.com>"
   }
 ]
