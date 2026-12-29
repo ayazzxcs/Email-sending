@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "id": "1830bfc1138ffb4bf427",
+    "email": "wolfheartfps@gmail.com",
+    "audience": "creator",
+    "creatorName": "WolfheartFPS",
+    "creatorUrl": "https://www.youtube.com/@WolfheartFPS",
+    "creatorType": "youtuber",
+    "storeName": "WolfheartFPS",
+    "storeUrl": "https://www.youtube.com/@WolfheartFPS",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-29T17:58:44.668Z"
+  },
+  {
+    "id": "82efb8c794324dafe340",
+    "email": "sumitmusicmgmt@gmail.com",
+    "audience": "creator",
+    "creatorName": "SUMiT",
+    "creatorUrl": "https://youtube.com/@sumitmusicofficialchannel",
+    "creatorType": "youtuber",
+    "storeName": "SUMiT",
+    "storeUrl": "https://youtube.com/@sumitmusicofficialchannel",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-29T17:58:44.669Z"
+  },
+  {
+    "id": "75e191460a8e0a08628c",
+    "email": "humanitarians.business@gmail.com",
+    "audience": "creator",
+    "creatorName": "Mehranhashmi",
+    "creatorUrl": "https://youtube.com/@mehranhashmi",
+    "creatorType": "youtuber",
+    "storeName": "Mehranhashmi",
+    "storeUrl": "https://youtube.com/@mehranhashmi",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-29T17:58:45.088Z"
+  },
+  {
+    "id": "c855acaebb63a66d1c8b",
+    "email": "davidmichaud6917@gmail.com",
+    "audience": "creator",
+    "creatorName": "DavidCast JRPGs (@DavidCast6917) / X",
+    "creatorUrl": "https://x.com/DavidCast6917",
+    "creatorType": "creator",
+    "storeName": "DavidCast JRPGs (@DavidCast6917) / X",
+    "storeUrl": "https://x.com/DavidCast6917",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-29T17:58:45.088Z"
+  },
+  {
+    "id": "cfd618de72695bebd4fd",
+    "email": "kwingreviewsbusiness@gmail.com",
+    "audience": "creator",
+    "creatorName": "KwingReviews",
+    "creatorUrl": "https://x.com/KwingReviews",
+    "creatorType": "creator",
+    "storeName": "KwingReviews",
+    "storeUrl": "https://x.com/KwingReviews",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-29T17:58:45.698Z"
+  },
+  {
+    "id": "bf7b235fe0f72636a7bb",
+    "email": "publicfile@fox10tv.com",
+    "audience": "creator",
+    "creatorName": "FOX10 WALA News and Weather for Mobile Alabama, Pensacola Florida, Gulf Coast",
+    "creatorUrl": "https://www.fox10tv.com",
+    "creatorType": "podcaster",
+    "storeName": "FOX10 WALA News and Weather for Mobile Alabama, Pensacola Florida, Gulf Coast",
+    "storeUrl": "https://www.fox10tv.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-29T17:59:44.023Z"
+  },
+  {
+    "id": "ac798501e3c39d000023",
+    "email": "news@fox10tv.com",
+    "audience": "creator",
+    "creatorName": "FOX10 WALA News and Weather for Mobile Alabama, Pensacola Florida, Gulf Coast",
+    "creatorUrl": "https://www.fox10tv.com",
+    "creatorType": "podcaster",
+    "storeName": "FOX10 WALA News and Weather for Mobile Alabama, Pensacola Florida, Gulf Coast",
+    "storeUrl": "https://www.fox10tv.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-29T17:59:44.024Z"
+  },
+  {
+    "id": "e85809302a36a1ef873a",
+    "email": "john.smith@wmctv.com",
+    "audience": "creator",
+    "creatorName": "John Smith",
+    "creatorUrl": "https://www.fox10tv.com",
+    "creatorType": "podcaster",
+    "storeName": "John Smith",
+    "storeUrl": "https://www.fox10tv.com",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-29T17:59:44.024Z"
+  },
+  {
+    "id": "fa4949e30d3b1b9f37b7",
+    "email": "hello@creatordb.app",
+    "audience": "creator",
+    "creatorName": "@cruz YouTube Stats: 3.3M Followers & Audience | CreatorDB",
+    "creatorUrl": "https://creatordb.app/creatorstats/cruz",
+    "creatorType": "influencer",
+    "storeName": "@cruz YouTube Stats: 3.3M Followers & Audience | CreatorDB",
+    "storeUrl": "https://creatordb.app/creatorstats/cruz",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-29T17:59:51.125Z"
+  },
+  {
+    "id": "526923551c66fdf18ea9",
+    "email": "noah@creatordb.app",
+    "audience": "creator",
+    "creatorName": "@cruz YouTube Stats: 3.3M Followers & Audience | CreatorDB",
+    "creatorUrl": "https://creatordb.app/creatorstats/cruz",
+    "creatorType": "influencer",
+    "storeName": "@cruz YouTube Stats: 3.3M Followers & Audience | CreatorDB",
+    "storeUrl": "https://creatordb.app/creatorstats/cruz",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-29T17:59:51.125Z"
+  }
+]

@@ -7474,5 +7474,33 @@
     "status": "sent",
     "sentAt": "2026-12-29T09:34:42.684Z",
     "messageId": "<9868fe04-38f1-0fe0-f80d-892b61461a6f@quvirl.com>"
+  },
+  {
+    "prospectId": "8701cc815923cb2b6c6c",
+    "email": "assistmedoom@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T18:01:37.934Z",
+    "messageId": "<6597b470-0551-3097-596c-eccb8dd87507@quvirl.com>"
+  },
+  {
+    "prospectId": "e91cf6b07335a9fd6637",
+    "email": "zaneandheathpodcast@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T18:02:24.087Z",
+    "messageId": "<c1ba30b5-6fae-9d3f-de55-3cae8aa89afb@quvirl.com>"
+  },
+  {
+    "prospectId": "f9a64b6c6ee81daef9ed",
+    "email": "podcastwithvashisht@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T18:03:10.229Z",
+    "messageId": "<8afbbabd-0dda-ba13-cc05-11296bb0e088@quvirl.com>"
+  },
+  {
+    "prospectId": "4ce1887818998004bcd2",
+    "email": "thespikefeeders@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-29T18:03:56.455Z",
+    "messageId": "<ff9c6558-2ea0-3fd4-00db-d30def5036ea@quvirl.com>"
   }
 ]
