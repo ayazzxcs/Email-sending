@@ -16173,8 +16173,9 @@
     "storeUrl": "https://linktr.ee/carterandersoncomedy",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-29T01:52:29.082Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-29T04:42:54.712Z"
   }
 ]
