@@ -16547,9 +16547,10 @@
     "storeUrl": "https://www.youtube.com/@wrong_trousers",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:42.121Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T18:33:16.085Z"
   },
   {
     "id": "8e515789eeadd665481e",
@@ -16562,9 +16563,10 @@
     "storeUrl": "https://www.youtube.com/@FennekYT",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:42.389Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T18:33:16.085Z"
   },
   {
     "id": "0f8c73e6431979ae728d",
@@ -16577,9 +16579,10 @@
     "storeUrl": "https://www.youtube.com/c/Lelitaskitchen",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:42.642Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T18:33:16.085Z"
   },
   {
     "id": "c124611cbcc4fa563836",
@@ -16592,9 +16595,10 @@
     "storeUrl": "https://www.youtube.com/shorts/jYDPmJfWvW0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:43.063Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T18:33:16.085Z"
   },
   {
     "id": "a6e4ef4105b57dfa0545",
@@ -16607,8 +16611,9 @@
     "storeUrl": "https://www.instagram.com/actionkidtv",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:43.064Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T18:33:16.085Z"
   }
 ]
