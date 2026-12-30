@@ -7572,5 +7572,26 @@
     "status": "sent",
     "sentAt": "2026-12-29T23:46:17.314Z",
     "messageId": "<1efb0ead-3c0f-451d-43e3-5b1c8e0caa41@quvirl.com>"
+  },
+  {
+    "prospectId": "eccf5459af24cb7e61dc",
+    "email": "tarvould@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-30T06:23:47.371Z",
+    "messageId": "<b0f60dd2-9ce2-c437-5e4a-6f7da1ed6698@quvirl.com>"
+  },
+  {
+    "prospectId": "354c63731913e78370b1",
+    "email": "vikingnilsen.business@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-30T06:24:34.211Z",
+    "messageId": "<b6260e69-d112-17bf-6332-0f25017ce072@quvirl.com>"
+  },
+  {
+    "prospectId": "c7a5f895e09af5d71661",
+    "email": "jdraibycontact@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-30T06:25:21.029Z",
+    "messageId": "<f3102739-5a8e-1ede-edc2-11804772f330@quvirl.com>"
   }
 ]

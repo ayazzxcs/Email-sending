@@ -16428,10 +16428,11 @@
     "storeUrl": "https://bsky.app/profile/projared.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-29T23:35:45.307Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T02:47:46.897Z"
+    "approvedAt": "2026-12-30T02:47:46.897Z",
+    "lastSentAt": "2026-12-30T06:23:47.371Z"
   },
   {
     "id": "354c63731913e78370b1",
@@ -16444,10 +16445,11 @@
     "storeUrl": "https://www.youtube.com/shorts/TDQx402d-0o",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-29T23:35:45.541Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T02:47:46.897Z"
+    "approvedAt": "2026-12-30T02:47:46.897Z",
+    "lastSentAt": "2026-12-30T06:24:34.211Z"
   },
   {
     "id": "c7a5f895e09af5d71661",
@@ -16460,9 +16462,70 @@
     "storeUrl": "https://www.youtube.com/jdraiby",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-29T23:35:45.839Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T02:47:46.897Z"
+    "approvedAt": "2026-12-30T02:47:46.897Z",
+    "lastSentAt": "2026-12-30T06:25:21.029Z"
+  },
+  {
+    "id": "be20a0d07224107f26bb",
+    "email": "dankwheeliefl@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "What 5,000 Hours Of Wheelies Looks Like - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T06:20:16.230Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d1e0b64da50955c81d7d",
+    "email": "contacttetpod@gmail.com",
+    "creatorName": "The Encounter Table",
+    "creatorUrl": "https://open.spotify.com/show/1ZnKk0fDzKaQlgb34SBOMa",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "The Encounter Table",
+    "storeUrl": "https://open.spotify.com/show/1ZnKk0fDzKaQlgb34SBOMa",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T06:20:16.232Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "360c0b7e1b95378411fe",
+    "email": "sale@okeypets.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "How to Start a Pet Business with Shopify and Social Media | OKEYPETS | OKEYPETS",
+    "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-30T06:22:31.769Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "bfd43519a5066753cfb9",
+    "email": "sale@okeypets.com.html",
+    "creatorName": "",
+    "creatorUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "How to Start a Pet Business with Shopify and Social Media | OKEYPETS | OKEYPETS",
+    "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
+    "source": "public creator page via SearXNG",
+    "discoveredAt": "2026-12-30T06:22:31.770Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
