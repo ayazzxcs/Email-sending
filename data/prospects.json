@@ -16547,10 +16547,11 @@
     "storeUrl": "https://www.youtube.com/@wrong_trousers",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:42.121Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T18:33:16.085Z"
+    "approvedAt": "2026-12-30T18:33:16.085Z",
+    "lastSentAt": "2026-12-30T21:24:51.291Z"
   },
   {
     "id": "8e515789eeadd665481e",
@@ -16563,10 +16564,11 @@
     "storeUrl": "https://www.youtube.com/@FennekYT",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:42.389Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T18:33:16.085Z"
+    "approvedAt": "2026-12-30T18:33:16.085Z",
+    "lastSentAt": "2026-12-30T21:25:37.840Z"
   },
   {
     "id": "0f8c73e6431979ae728d",
@@ -16579,10 +16581,11 @@
     "storeUrl": "https://www.youtube.com/c/Lelitaskitchen",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:42.642Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T18:33:16.085Z"
+    "approvedAt": "2026-12-30T18:33:16.085Z",
+    "lastSentAt": "2026-12-30T21:26:24.322Z"
   },
   {
     "id": "c124611cbcc4fa563836",
@@ -16595,10 +16598,11 @@
     "storeUrl": "https://www.youtube.com/shorts/jYDPmJfWvW0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:43.063Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T18:33:16.085Z"
+    "approvedAt": "2026-12-30T18:33:16.085Z",
+    "lastSentAt": "2026-12-30T21:27:10.807Z"
   },
   {
     "id": "a6e4ef4105b57dfa0545",
@@ -16611,9 +16615,70 @@
     "storeUrl": "https://www.instagram.com/actionkidtv",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T15:06:43.064Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T18:33:16.085Z"
+    "approvedAt": "2026-12-30T18:33:16.085Z",
+    "lastSentAt": "2026-12-30T21:27:57.351Z"
+  },
+  {
+    "id": "2098ccc8702a86f5c2d3",
+    "email": "teamgmhikaru@gmail.com",
+    "creatorName": "GMHikaru",
+    "creatorUrl": "https://www.twitch.tv/gmhikaru",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "GMHikaru",
+    "storeUrl": "https://www.twitch.tv/gmhikaru",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T21:21:06.439Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "8b1194ba493f3dd2a120",
+    "email": "kagandunlapbusiness@gmail.comjoin",
+    "creatorName": "",
+    "creatorUrl": "https://videos.feedspot.com/military_youtube_channels",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "100 Military YouTube Channels You Must Follow in 2026",
+    "storeUrl": "https://videos.feedspot.com/military_youtube_channels",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T21:21:06.440Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "634886113a9a4193174f",
+    "email": "fastflowkc@gmail.com",
+    "creatorName": "Fastflowkc",
+    "creatorUrl": "https://www.instagram.com/fastflowkc",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Fastflowkc",
+    "storeUrl": "https://www.instagram.com/fastflowkc",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T21:21:06.747Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "d2a6b8170cb35fafb01b",
+    "email": "nicholejacklyneyt@gmail.com",
+    "creatorName": "Nichole Jacklyne",
+    "creatorUrl": "https://www.youtube.com/channel/UCXuAhkWUnlteuQGgfKwAz5Q",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Nichole Jacklyne",
+    "storeUrl": "https://www.youtube.com/channel/UCXuAhkWUnlteuQGgfKwAz5Q",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T21:21:07.047Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
