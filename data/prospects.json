@@ -16428,9 +16428,10 @@
     "storeUrl": "https://bsky.app/profile/projared.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-29T23:35:45.307Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T02:47:46.897Z"
   },
   {
     "id": "354c63731913e78370b1",
@@ -16443,9 +16444,10 @@
     "storeUrl": "https://www.youtube.com/shorts/TDQx402d-0o",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-29T23:35:45.541Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T02:47:46.897Z"
   },
   {
     "id": "c7a5f895e09af5d71661",
@@ -16458,8 +16460,9 @@
     "storeUrl": "https://www.youtube.com/jdraiby",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-29T23:35:45.839Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T02:47:46.897Z"
   }
 ]
