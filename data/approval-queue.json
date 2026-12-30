@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "066d283bfed70b635609",
+    "email": "wrongtrouserscontact@gmail.com",
+    "audience": "creator",
+    "creatorName": "wrong trousers",
+    "creatorUrl": "https://www.youtube.com/@wrong_trousers",
+    "creatorType": "youtuber",
+    "storeName": "wrong trousers",
+    "storeUrl": "https://www.youtube.com/@wrong_trousers",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:42.121Z"
+  },
+  {
+    "id": "8e515789eeadd665481e",
+    "email": "fennekyoutube@gmail.com",
+    "audience": "creator",
+    "creatorName": "Fennek",
+    "creatorUrl": "https://www.youtube.com/@FennekYT",
+    "creatorType": "youtuber",
+    "storeName": "Fennek",
+    "storeUrl": "https://www.youtube.com/@FennekYT",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:42.389Z"
+  },
+  {
+    "id": "0f8c73e6431979ae728d",
+    "email": "diazlelita@gmail.com",
+    "audience": "creator",
+    "creatorName": "Cocinera Lele / Lelita's Cuban kitchen - YouTube",
+    "creatorUrl": "https://www.youtube.com/c/Lelitaskitchen",
+    "creatorType": "youtuber",
+    "storeName": "Cocinera Lele / Lelita's Cuban kitchen - YouTube",
+    "storeUrl": "https://www.youtube.com/c/Lelitaskitchen",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:42.642Z"
+  },
+  {
+    "id": "c124611cbcc4fa563836",
+    "email": "willmacgta@gmail.com",
+    "audience": "creator",
+    "creatorName": "Team Mandy vs Team Vicki split GTA 6 in half #gta6 #gtavi #gaming",
+    "creatorUrl": "https://www.youtube.com/shorts/jYDPmJfWvW0",
+    "creatorType": "youtuber",
+    "storeName": "Team Mandy vs Team Vicki split GTA 6 in half #gta6 #gtavi #gaming",
+    "storeUrl": "https://www.youtube.com/shorts/jYDPmJfWvW0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:43.063Z"
+  },
+  {
+    "id": "a6e4ef4105b57dfa0545",
+    "email": "actionkidtv@gmail.com",
+    "audience": "creator",
+    "creatorName": "ActionKid",
+    "creatorUrl": "https://www.instagram.com/actionkidtv",
+    "creatorType": "influencer",
+    "storeName": "ActionKid",
+    "storeUrl": "https://www.instagram.com/actionkidtv",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:43.064Z"
+  }
+]

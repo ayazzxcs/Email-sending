@@ -16479,10 +16479,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T06:20:16.230Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T10:56:42.018Z"
+    "approvedAt": "2026-12-30T10:56:42.018Z",
+    "lastSentAt": "2026-12-30T15:10:45.022Z"
   },
   {
     "id": "d1e0b64da50955c81d7d",
@@ -16495,10 +16496,11 @@
     "storeUrl": "https://open.spotify.com/show/1ZnKk0fDzKaQlgb34SBOMa",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T06:20:16.232Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T10:56:42.018Z"
+    "approvedAt": "2026-12-30T10:56:42.018Z",
+    "lastSentAt": "2026-12-30T15:11:31.847Z"
   },
   {
     "id": "360c0b7e1b95378411fe",
@@ -16511,10 +16513,11 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-30T06:22:31.769Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T10:56:42.018Z"
+    "approvedAt": "2026-12-30T10:56:42.018Z",
+    "lastSentAt": "2026-12-30T15:12:18.668Z"
   },
   {
     "id": "bfd43519a5066753cfb9",
@@ -16527,9 +16530,85 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-30T06:22:31.770Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-30T10:56:42.018Z"
+    "approvedAt": "2026-12-30T10:56:42.018Z",
+    "lastSentAt": "2026-12-30T15:13:05.508Z"
+  },
+  {
+    "id": "066d283bfed70b635609",
+    "email": "wrongtrouserscontact@gmail.com",
+    "creatorName": "wrong trousers",
+    "creatorUrl": "https://www.youtube.com/@wrong_trousers",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "wrong trousers",
+    "storeUrl": "https://www.youtube.com/@wrong_trousers",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:42.121Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "8e515789eeadd665481e",
+    "email": "fennekyoutube@gmail.com",
+    "creatorName": "Fennek",
+    "creatorUrl": "https://www.youtube.com/@FennekYT",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Fennek",
+    "storeUrl": "https://www.youtube.com/@FennekYT",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:42.389Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "0f8c73e6431979ae728d",
+    "email": "diazlelita@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/c/Lelitaskitchen",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Cocinera Lele / Lelita's Cuban kitchen - YouTube",
+    "storeUrl": "https://www.youtube.com/c/Lelitaskitchen",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:42.642Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "c124611cbcc4fa563836",
+    "email": "willmacgta@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/jYDPmJfWvW0",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Team Mandy vs Team Vicki split GTA 6 in half #gta6 #gtavi #gaming",
+    "storeUrl": "https://www.youtube.com/shorts/jYDPmJfWvW0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:43.063Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a6e4ef4105b57dfa0545",
+    "email": "actionkidtv@gmail.com",
+    "creatorName": "ActionKid",
+    "creatorUrl": "https://www.instagram.com/actionkidtv",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "ActionKid",
+    "storeUrl": "https://www.instagram.com/actionkidtv",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-30T15:06:43.064Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
