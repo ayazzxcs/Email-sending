@@ -16479,9 +16479,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T06:20:16.230Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T10:56:42.018Z"
   },
   {
     "id": "d1e0b64da50955c81d7d",
@@ -16494,9 +16495,10 @@
     "storeUrl": "https://open.spotify.com/show/1ZnKk0fDzKaQlgb34SBOMa",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T06:20:16.232Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T10:56:42.018Z"
   },
   {
     "id": "360c0b7e1b95378411fe",
@@ -16509,9 +16511,10 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-30T06:22:31.769Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T10:56:42.018Z"
   },
   {
     "id": "bfd43519a5066753cfb9",
@@ -16524,8 +16527,9 @@
     "storeUrl": "https://www.okeypets.com/how-to-start-a-pet-business-with-shopify-and-social-media.html",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2026-12-30T06:22:31.770Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-30T10:56:42.018Z"
   }
 ]
