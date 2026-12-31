@@ -16632,10 +16632,11 @@
     "storeUrl": "https://www.twitch.tv/gmhikaru",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:06.439Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T00:30:20.268Z"
+    "approvedAt": "2026-12-31T00:30:20.268Z",
+    "lastSentAt": "2026-12-31T02:43:54.799Z"
   },
   {
     "id": "8b1194ba493f3dd2a120",
@@ -16648,10 +16649,11 @@
     "storeUrl": "https://videos.feedspot.com/military_youtube_channels",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:06.440Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T00:30:20.268Z"
+    "approvedAt": "2026-12-31T00:30:20.268Z",
+    "lastSentAt": "2026-12-31T02:44:41.276Z"
   },
   {
     "id": "634886113a9a4193174f",
@@ -16664,10 +16666,11 @@
     "storeUrl": "https://www.instagram.com/fastflowkc",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:06.747Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T00:30:20.268Z"
+    "approvedAt": "2026-12-31T00:30:20.268Z",
+    "lastSentAt": "2026-12-31T02:45:27.779Z"
   },
   {
     "id": "d2a6b8170cb35fafb01b",
@@ -16680,9 +16683,25 @@
     "storeUrl": "https://www.youtube.com/channel/UCXuAhkWUnlteuQGgfKwAz5Q",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:07.047Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T00:30:20.268Z"
+    "approvedAt": "2026-12-31T00:30:20.268Z",
+    "lastSentAt": "2026-12-31T02:46:14.341Z"
+  },
+  {
+    "id": "898854a29f9071406391",
+    "email": "contact.johnstone@gmail.com",
+    "creatorName": "JohnstoneYT",
+    "creatorUrl": "https://x.com/JohnstoneYT",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "JohnstoneYT",
+    "storeUrl": "https://x.com/JohnstoneYT",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T02:40:07.351Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
