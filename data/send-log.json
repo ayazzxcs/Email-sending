@@ -7684,5 +7684,12 @@
     "status": "sent",
     "sentAt": "2026-12-31T02:46:14.341Z",
     "messageId": "<68243ded-fa26-a512-32c8-faf04b049339@quvirl.com>"
+  },
+  {
+    "prospectId": "898854a29f9071406391",
+    "email": "contact.johnstone@gmail.com",
+    "status": "sent",
+    "sentAt": "2026-12-31T10:54:31.717Z",
+    "messageId": "<8f0047f9-f93c-2b45-3a08-ff2feb887279@quvirl.com>"
   }
 ]
