@@ -16717,9 +16717,10 @@
     "storeUrl": "https://www.youtube.com/shorts/tNIfWuEAOh4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T10:50:37.895Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T16:31:20.842Z"
   },
   {
     "id": "0a41dbb9371601963691",
@@ -16732,9 +16733,10 @@
     "storeUrl": "https://x.com/not_mynes",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T10:50:38.222Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T16:31:20.842Z"
   },
   {
     "id": "4e477511f42dbf9c78c3",
@@ -16747,8 +16749,9 @@
     "storeUrl": "https://music.youtube.com/podcast/iVpZ56xSy04",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T10:50:38.906Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T16:31:20.842Z"
   }
 ]
