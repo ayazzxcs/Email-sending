@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "4abb44ceb34b1af33260",
+    "email": "stonejen.business@gmail.com",
+    "audience": "creator",
+    "creatorName": "Jen Stone",
+    "creatorUrl": "https://www.instagram.com/justjenstone",
+    "creatorType": "influencer",
+    "storeName": "Jen Stone",
+    "storeUrl": "https://www.instagram.com/justjenstone",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:30.600Z"
+  },
+  {
+    "id": "e8148dad5ec2508bb627",
+    "email": "kyostinvrc@gmail.com",
+    "audience": "creator",
+    "creatorName": "KyoStinV",
+    "creatorUrl": "https://www.youtube.com/channel/UCWwuijyo4x78iXup5hOvkbw",
+    "creatorType": "youtuber",
+    "storeName": "KyoStinV",
+    "storeUrl": "https://www.youtube.com/channel/UCWwuijyo4x78iXup5hOvkbw",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:31.296Z"
+  },
+  {
+    "id": "ae90289a41fb0995473f",
+    "email": "adhyayan13@gmail.com",
+    "audience": "creator",
+    "creatorName": "Shekhar Suman",
+    "creatorUrl": "https://www.instagram.com/shekhusuman",
+    "creatorType": "influencer",
+    "storeName": "Shekhar Suman",
+    "storeUrl": "https://www.instagram.com/shekhusuman",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:32.003Z"
+  },
+  {
+    "id": "941baf9afb2cde4c3c59",
+    "email": "inmyoppod@gmail.com",
+    "audience": "creator",
+    "creatorName": "IN MY OPINION PODCAST | Listen to the Podcast on Spotify",
+    "creatorUrl": "https://open.spotify.com/show/7x50Plf67FhEyfENg72ca0",
+    "creatorType": "podcaster",
+    "storeName": "IN MY OPINION PODCAST | Listen to the Podcast on Spotify",
+    "storeUrl": "https://open.spotify.com/show/7x50Plf67FhEyfENg72ca0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:32.003Z"
+  }
+]

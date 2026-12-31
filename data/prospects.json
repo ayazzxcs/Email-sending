@@ -16717,10 +16717,11 @@
     "storeUrl": "https://www.youtube.com/shorts/tNIfWuEAOh4",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T10:50:37.895Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T16:31:20.842Z"
+    "approvedAt": "2026-12-31T16:31:20.842Z",
+    "lastSentAt": "2026-12-31T18:47:03.670Z"
   },
   {
     "id": "0a41dbb9371601963691",
@@ -16733,10 +16734,11 @@
     "storeUrl": "https://x.com/not_mynes",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T10:50:38.222Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T16:31:20.842Z"
+    "approvedAt": "2026-12-31T16:31:20.842Z",
+    "lastSentAt": "2026-12-31T18:47:50.375Z"
   },
   {
     "id": "4e477511f42dbf9c78c3",
@@ -16749,9 +16751,70 @@
     "storeUrl": "https://music.youtube.com/podcast/iVpZ56xSy04",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T10:50:38.906Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T16:31:20.842Z"
+    "approvedAt": "2026-12-31T16:31:20.842Z",
+    "lastSentAt": "2026-12-31T18:48:37.098Z"
+  },
+  {
+    "id": "4abb44ceb34b1af33260",
+    "email": "stonejen.business@gmail.com",
+    "creatorName": "Jen Stone",
+    "creatorUrl": "https://www.instagram.com/justjenstone",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Jen Stone",
+    "storeUrl": "https://www.instagram.com/justjenstone",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:30.600Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "e8148dad5ec2508bb627",
+    "email": "kyostinvrc@gmail.com",
+    "creatorName": "KyoStinV",
+    "creatorUrl": "https://www.youtube.com/channel/UCWwuijyo4x78iXup5hOvkbw",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "KyoStinV",
+    "storeUrl": "https://www.youtube.com/channel/UCWwuijyo4x78iXup5hOvkbw",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:31.296Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "ae90289a41fb0995473f",
+    "email": "adhyayan13@gmail.com",
+    "creatorName": "Shekhar Suman",
+    "creatorUrl": "https://www.instagram.com/shekhusuman",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Shekhar Suman",
+    "storeUrl": "https://www.instagram.com/shekhusuman",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:32.003Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "941baf9afb2cde4c3c59",
+    "email": "inmyoppod@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://open.spotify.com/show/7x50Plf67FhEyfENg72ca0",
+    "creatorType": "podcaster",
+    "audience": "creator",
+    "storeName": "IN MY OPINION PODCAST | Listen to the Podcast on Spotify",
+    "storeUrl": "https://open.spotify.com/show/7x50Plf67FhEyfENg72ca0",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2026-12-31T18:43:32.003Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
