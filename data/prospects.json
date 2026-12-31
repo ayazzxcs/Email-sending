@@ -16700,8 +16700,9 @@
     "storeUrl": "https://x.com/JohnstoneYT",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T02:40:07.351Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T08:01:23.681Z"
   }
 ]
