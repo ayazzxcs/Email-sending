@@ -16768,9 +16768,10 @@
     "storeUrl": "https://www.instagram.com/justjenstone",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:30.600Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T22:42:44.117Z"
   },
   {
     "id": "e8148dad5ec2508bb627",
@@ -16783,9 +16784,10 @@
     "storeUrl": "https://www.youtube.com/channel/UCWwuijyo4x78iXup5hOvkbw",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:31.296Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T22:42:44.117Z"
   },
   {
     "id": "ae90289a41fb0995473f",
@@ -16798,9 +16800,10 @@
     "storeUrl": "https://www.instagram.com/shekhusuman",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:32.003Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T22:42:44.117Z"
   },
   {
     "id": "941baf9afb2cde4c3c59",
@@ -16813,8 +16816,9 @@
     "storeUrl": "https://open.spotify.com/show/7x50Plf67FhEyfENg72ca0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:32.003Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T22:42:44.117Z"
   }
 ]
