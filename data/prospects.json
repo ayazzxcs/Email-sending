@@ -16632,9 +16632,10 @@
     "storeUrl": "https://www.twitch.tv/gmhikaru",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:06.439Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T00:30:20.268Z"
   },
   {
     "id": "8b1194ba493f3dd2a120",
@@ -16647,9 +16648,10 @@
     "storeUrl": "https://videos.feedspot.com/military_youtube_channels",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:06.440Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T00:30:20.268Z"
   },
   {
     "id": "634886113a9a4193174f",
@@ -16662,9 +16664,10 @@
     "storeUrl": "https://www.instagram.com/fastflowkc",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:06.747Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T00:30:20.268Z"
   },
   {
     "id": "d2a6b8170cb35fafb01b",
@@ -16677,8 +16680,9 @@
     "storeUrl": "https://www.youtube.com/channel/UCXuAhkWUnlteuQGgfKwAz5Q",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-30T21:21:07.047Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2026-12-31T00:30:20.268Z"
   }
 ]
