@@ -16870,9 +16870,10 @@
     "storeUrl": "https://x.com/Onepeg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T08:15:28.865Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-01T12:57:17.773Z"
   },
   {
     "id": "77054b5b2ac201aeef30",
@@ -16885,9 +16886,10 @@
     "storeUrl": "https://www.instagram.com/zoe2tuff",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T08:15:29.236Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-01T12:57:17.773Z"
   },
   {
     "id": "87664013880d6e302912",
@@ -16900,8 +16902,9 @@
     "storeUrl": "https://m.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T08:15:29.654Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-01T12:57:17.773Z"
   }
 ]
