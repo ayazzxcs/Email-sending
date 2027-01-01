@@ -16836,10 +16836,11 @@
     "storeUrl": "https://www.youtube.com/@RyanReevesM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T00:31:53.660Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-01T03:51:20.560Z"
+    "approvedAt": "2027-01-01T03:51:20.560Z",
+    "lastSentAt": "2027-01-01T08:19:20.722Z"
   },
   {
     "id": "c0ae9616ce512becdbdf",
@@ -16852,9 +16853,55 @@
     "storeUrl": "https://www.youtube.com/user/racso20000",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T00:31:53.963Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-01T03:51:20.560Z"
+    "approvedAt": "2027-01-01T03:51:20.560Z",
+    "lastSentAt": "2027-01-01T08:20:07.204Z"
+  },
+  {
+    "id": "615cf66b9cdc28151ae5",
+    "email": "onepegmg@gmail.com",
+    "creatorName": "Onepeg",
+    "creatorUrl": "https://x.com/Onepeg",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Onepeg",
+    "storeUrl": "https://x.com/Onepeg",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T08:15:28.865Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "77054b5b2ac201aeef30",
+    "email": "zoe2tuffbiz@gmail.com",
+    "creatorName": "Matt",
+    "creatorUrl": "https://www.instagram.com/zoe2tuff",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Matt",
+    "storeUrl": "https://www.instagram.com/zoe2tuff",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T08:15:29.236Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "87664013880d6e302912",
+    "email": "photowalkstv@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://m.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "How to Take Postcard-Worthy Photos With Your Phone - YouTube",
+    "storeUrl": "https://m.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T08:15:29.654Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
