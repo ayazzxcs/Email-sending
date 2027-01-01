@@ -16870,10 +16870,11 @@
     "storeUrl": "https://x.com/Onepeg",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T08:15:28.865Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-01T12:57:17.773Z"
+    "approvedAt": "2027-01-01T12:57:17.773Z",
+    "lastSentAt": "2027-01-01T22:49:12.722Z"
   },
   {
     "id": "77054b5b2ac201aeef30",
@@ -16886,10 +16887,11 @@
     "storeUrl": "https://www.instagram.com/zoe2tuff",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T08:15:29.236Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-01T12:57:17.773Z"
+    "approvedAt": "2027-01-01T12:57:17.773Z",
+    "lastSentAt": "2027-01-01T22:49:59.532Z"
   },
   {
     "id": "87664013880d6e302912",
@@ -16902,10 +16904,11 @@
     "storeUrl": "https://m.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T08:15:29.654Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-01T12:57:17.773Z"
+    "approvedAt": "2027-01-01T12:57:17.773Z",
+    "lastSentAt": "2027-01-01T22:50:46.340Z"
   },
   {
     "id": "85944e64079997298559",
@@ -16978,6 +16981,75 @@
     "storeUrl": "https://www.avexdesigns.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2027-01-01T16:45:32.532Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a82b7325077286f74122",
+    "email": "aryanonflame@gmail.com",
+    "creatorName": "vel0city",
+    "creatorUrl": "https://www.youtube.com/@vel0citybeast/videos",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "vel0city",
+    "storeUrl": "https://www.youtube.com/@vel0citybeast/videos",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T22:44:31.138Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "9ddd2bcdbaa42006761c",
+    "email": "neutor22@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/shorts/Tujsq52Ccuk",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Where Is Baby Monkey's MOM In I Am Monkey? - YouTube",
+    "storeUrl": "https://www.youtube.com/shorts/Tujsq52Ccuk",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T22:44:31.138Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "39ec20be90c7a3e780fc",
+    "email": "nothingbutbags2023@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://m.youtube.com/shorts/f2Ho5H_FZuM",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "What is YOUR Idyl? #idyl - YouTube",
+    "storeUrl": "https://m.youtube.com/shorts/f2Ho5H_FZuM",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T22:44:31.635Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "a7860f569f468da8061c",
+    "email": "info@blackbeltcommerce.com",
+    "storeName": "Shopify Customer Service | Blackbelt Commerce",
+    "storeUrl": "https://www.blackbeltcommerce.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2027-01-01T22:46:09.949Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "f23f6c606f27e3179fba",
+    "email": "contact@blackbeltcommerce.com",
+    "storeName": "Shopify Customer Service | Blackbelt Commerce",
+    "storeUrl": "https://www.blackbeltcommerce.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2027-01-01T22:46:09.949Z",
     "status": "review_required",
     "eligible": false,
     "legalBasis": ""
