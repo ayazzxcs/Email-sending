@@ -16836,9 +16836,10 @@
     "storeUrl": "https://www.youtube.com/@RyanReevesM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T00:31:53.660Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-01T03:51:20.560Z"
   },
   {
     "id": "c0ae9616ce512becdbdf",
@@ -16851,8 +16852,9 @@
     "storeUrl": "https://www.youtube.com/user/racso20000",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T00:31:53.963Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-01T03:51:20.560Z"
   }
 ]
