@@ -16768,10 +16768,11 @@
     "storeUrl": "https://www.instagram.com/justjenstone",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:30.600Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T22:42:44.117Z"
+    "approvedAt": "2026-12-31T22:42:44.117Z",
+    "lastSentAt": "2027-01-01T00:36:08.476Z"
   },
   {
     "id": "e8148dad5ec2508bb627",
@@ -16784,10 +16785,11 @@
     "storeUrl": "https://www.youtube.com/channel/UCWwuijyo4x78iXup5hOvkbw",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:31.296Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T22:42:44.117Z"
+    "approvedAt": "2026-12-31T22:42:44.117Z",
+    "lastSentAt": "2027-01-01T00:36:55.167Z"
   },
   {
     "id": "ae90289a41fb0995473f",
@@ -16800,10 +16802,11 @@
     "storeUrl": "https://www.instagram.com/shekhusuman",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:32.003Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T22:42:44.117Z"
+    "approvedAt": "2026-12-31T22:42:44.117Z",
+    "lastSentAt": "2027-01-01T00:37:41.861Z"
   },
   {
     "id": "941baf9afb2cde4c3c59",
@@ -16816,9 +16819,40 @@
     "storeUrl": "https://open.spotify.com/show/7x50Plf67FhEyfENg72ca0",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2026-12-31T18:43:32.003Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2026-12-31T22:42:44.117Z"
+    "approvedAt": "2026-12-31T22:42:44.117Z",
+    "lastSentAt": "2027-01-01T00:38:28.532Z"
+  },
+  {
+    "id": "282de5f6a0a65bba16f1",
+    "email": "reeves.ryan.m@gmail.com",
+    "creatorName": "Ryan M Reeves",
+    "creatorUrl": "https://www.youtube.com/@RyanReevesM",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Ryan M Reeves",
+    "storeUrl": "https://www.youtube.com/@RyanReevesM",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T00:31:53.660Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "c0ae9616ce512becdbdf",
+    "email": "flamebird20000@gmail.com",
+    "creatorName": "rubysay",
+    "creatorUrl": "https://www.youtube.com/user/racso20000",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "rubysay",
+    "storeUrl": "https://www.youtube.com/user/racso20000",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-01T00:31:53.963Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
