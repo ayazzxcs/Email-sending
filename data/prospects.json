@@ -17085,9 +17085,10 @@
     "storeUrl": "https://bsky.app/profile/natspresso.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:16.283Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T09:20:46.311Z"
   },
   {
     "id": "37e81044deaa9ba0fac3",
@@ -17100,9 +17101,10 @@
     "storeUrl": "https://bsky.app/profile/natspresso.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:16.284Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T09:20:46.312Z"
   },
   {
     "id": "0ac52ad69711ca2a621c",
@@ -17115,9 +17117,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:17.213Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T09:20:46.312Z"
   },
   {
     "id": "bb37e72802ed65dc4724",
@@ -17130,9 +17133,10 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:17.213Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T09:20:46.312Z"
   },
   {
     "id": "ccb724fe5565d2fbf9ea",
@@ -17142,9 +17146,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-02T03:28:25.197Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T09:20:46.312Z"
   },
   {
     "id": "5e53e889b5fa05205918",
@@ -17154,8 +17159,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-02T03:29:55.392Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T09:20:46.312Z"
   }
 ]
