@@ -7845,5 +7845,47 @@
     "status": "sent",
     "sentAt": "2027-01-02T03:38:20.728Z",
     "messageId": "<32ddae4c-ad3e-740d-621c-98eeb847fc87@quvirl.com>"
+  },
+  {
+    "prospectId": "c17002da186d23799f05",
+    "email": "giantbomb@realxrare.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T11:31:32.173Z",
+    "messageId": "<4b8d6909-e700-d4ce-d750-0a29e7b94019@quvirl.com>"
+  },
+  {
+    "prospectId": "37e81044deaa9ba0fac3",
+    "email": "media@giantbomb.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T11:32:18.335Z",
+    "messageId": "<304d1883-6eb8-f3a2-dbf4-5d5fb512c6c7@quvirl.com>"
+  },
+  {
+    "prospectId": "0ac52ad69711ca2a621c",
+    "email": "kscreationskristen@gmail.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T11:33:04.490Z",
+    "messageId": "<24630361-347f-9cf4-3d78-bd154cdc6cf4@quvirl.com>"
+  },
+  {
+    "prospectId": "bb37e72802ed65dc4724",
+    "email": "alteredrcrds@gmail.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T11:33:50.658Z",
+    "messageId": "<5110a572-7064-9c2e-815c-8258d0b667cf@quvirl.com>"
+  },
+  {
+    "prospectId": "ccb724fe5565d2fbf9ea",
+    "email": "info@whymatters.co.uk",
+    "status": "sent",
+    "sentAt": "2027-01-02T11:34:36.807Z",
+    "messageId": "<1b683c53-a870-8ff0-4a6b-996d58410888@quvirl.com>"
+  },
+  {
+    "prospectId": "5e53e889b5fa05205918",
+    "email": "support@mypetduka.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T11:35:22.947Z",
+    "messageId": "<ad0e18a9-17c1-20a1-5c90-26aba3f90927@quvirl.com>"
   }
 ]

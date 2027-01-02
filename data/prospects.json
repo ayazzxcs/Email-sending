@@ -17085,10 +17085,11 @@
     "storeUrl": "https://bsky.app/profile/natspresso.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:16.283Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T09:20:46.311Z"
+    "approvedAt": "2027-01-02T09:20:46.311Z",
+    "lastSentAt": "2027-01-02T11:31:32.173Z"
   },
   {
     "id": "37e81044deaa9ba0fac3",
@@ -17101,10 +17102,11 @@
     "storeUrl": "https://bsky.app/profile/natspresso.bsky.social",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:16.284Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T09:20:46.312Z"
+    "approvedAt": "2027-01-02T09:20:46.312Z",
+    "lastSentAt": "2027-01-02T11:32:18.335Z"
   },
   {
     "id": "0ac52ad69711ca2a621c",
@@ -17117,10 +17119,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:17.213Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T09:20:46.312Z"
+    "approvedAt": "2027-01-02T09:20:46.312Z",
+    "lastSentAt": "2027-01-02T11:33:04.490Z"
   },
   {
     "id": "bb37e72802ed65dc4724",
@@ -17133,10 +17136,11 @@
     "storeUrl": "https://www.youtube.com/watch",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-02T03:28:17.213Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T09:20:46.312Z"
+    "approvedAt": "2027-01-02T09:20:46.312Z",
+    "lastSentAt": "2027-01-02T11:33:50.658Z"
   },
   {
     "id": "ccb724fe5565d2fbf9ea",
@@ -17146,10 +17150,11 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-02T03:28:25.197Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T09:20:46.312Z"
+    "approvedAt": "2027-01-02T09:20:46.312Z",
+    "lastSentAt": "2027-01-02T11:34:36.807Z"
   },
   {
     "id": "5e53e889b5fa05205918",
@@ -17159,9 +17164,40 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-02T03:29:55.392Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T09:20:46.312Z"
+    "approvedAt": "2027-01-02T09:20:46.312Z",
+    "lastSentAt": "2027-01-02T11:35:22.947Z"
+  },
+  {
+    "id": "a2945a69b84742c4237a",
+    "email": "xgremlynnx@gmail.com",
+    "creatorName": "ProJared",
+    "creatorUrl": "https://bsky.app/profile/projared.bsky.social",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "ProJared",
+    "storeUrl": "https://bsky.app/profile/projared.bsky.social",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-02T11:28:11.604Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "03f01cfeb5382d0d9079",
+    "email": "hustlewithfleet@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://creatordb.app/creatorstats/gamer-fleet",
+    "creatorType": "influencer",
+    "audience": "creator",
+    "storeName": "Gamer Fleet Stats: Gaming Audience & Rate Card | CreatorDB",
+    "storeUrl": "https://creatordb.app/creatorstats/gamer-fleet",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-02T11:28:11.902Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]
