@@ -16921,10 +16921,11 @@
     "storeUrl": "https://music.youtube.com/@AjjuBhaiOfficial24",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T16:44:08.533Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:31:25.753Z"
   },
   {
     "id": "01466a4f2a46b9e6605c",
@@ -16937,10 +16938,11 @@
     "storeUrl": "https://bsky.app/profile/andou.gay",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T16:44:08.832Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:32:11.933Z"
   },
   {
     "id": "6e29fd9b443a234d0969",
@@ -16953,10 +16955,11 @@
     "storeUrl": "https://www.avexdesigns.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2027-01-01T16:45:32.532Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:32:58.061Z"
   },
   {
     "id": "030dc720420b5a9825e0",
@@ -16969,10 +16972,11 @@
     "storeUrl": "https://www.avexdesigns.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2027-01-01T16:45:32.532Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:33:44.203Z"
   },
   {
     "id": "8d22775000e25d06ecca",
@@ -16985,10 +16989,11 @@
     "storeUrl": "https://www.avexdesigns.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2027-01-01T16:45:32.532Z",
-    "status": "new",
+    "status": "error",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastError": "Can't send mail - all recipients were rejected: 501 5.1.3 Bad recipient address syntax"
   },
   {
     "id": "a82b7325077286f74122",
@@ -17001,10 +17006,11 @@
     "storeUrl": "https://www.youtube.com/@vel0citybeast/videos",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T22:44:31.138Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:35:16.176Z"
   },
   {
     "id": "9ddd2bcdbaa42006761c",
@@ -17017,10 +17023,11 @@
     "storeUrl": "https://www.youtube.com/shorts/Tujsq52Ccuk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T22:44:31.138Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:36:02.308Z"
   },
   {
     "id": "39ec20be90c7a3e780fc",
@@ -17033,10 +17040,11 @@
     "storeUrl": "https://m.youtube.com/shorts/f2Ho5H_FZuM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T22:44:31.635Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:36:48.438Z"
   },
   {
     "id": "a7860f569f468da8061c",
@@ -17046,10 +17054,11 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-01T22:46:09.949Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:37:34.568Z"
   },
   {
     "id": "f23f6c606f27e3179fba",
@@ -17059,9 +17068,94 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-01T22:46:09.949Z",
-    "status": "new",
+    "status": "sent",
     "eligible": true,
     "legalBasis": "Batch reviewed and approved by repository owner",
-    "approvedAt": "2027-01-02T02:01:34.107Z"
+    "approvedAt": "2027-01-02T02:01:34.107Z",
+    "lastSentAt": "2027-01-02T03:38:20.728Z"
+  },
+  {
+    "id": "c17002da186d23799f05",
+    "email": "giantbomb@realxrare.com",
+    "creatorName": "",
+    "creatorUrl": "https://bsky.app/profile/natspresso.bsky.social",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "natspresso.bsky.social",
+    "storeUrl": "https://bsky.app/profile/natspresso.bsky.social",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-02T03:28:16.283Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "37e81044deaa9ba0fac3",
+    "email": "media@giantbomb.com",
+    "creatorName": "",
+    "creatorUrl": "https://bsky.app/profile/natspresso.bsky.social",
+    "creatorType": "streamer",
+    "audience": "creator",
+    "storeName": "natspresso.bsky.social",
+    "storeUrl": "https://bsky.app/profile/natspresso.bsky.social",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-02T03:28:16.284Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "0ac52ad69711ca2a621c",
+    "email": "kscreationskristen@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Tour my Scrapbook Store! - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-02T03:28:17.213Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "bb37e72802ed65dc4724",
+    "email": "alteredrcrds@gmail.com",
+    "creatorName": "",
+    "creatorUrl": "https://www.youtube.com/watch",
+    "creatorType": "youtuber",
+    "audience": "creator",
+    "storeName": "Zihao Fang - Same Time Tomorrow - YouTube",
+    "storeUrl": "https://www.youtube.com/watch",
+    "source": "public creator snippet via SearXNG",
+    "discoveredAt": "2027-01-02T03:28:17.213Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "ccb724fe5565d2fbf9ea",
+    "email": "info@whymatters.co.uk",
+    "storeName": "Shopify Support: How to Contact Shopify Customer Service",
+    "storeUrl": "https://whymatters.co.uk",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2027-01-02T03:28:25.197Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
+  },
+  {
+    "id": "5e53e889b5fa05205918",
+    "email": "support@mypetduka.com",
+    "storeName": "Contact Us – My Pet Duka",
+    "storeUrl": "https://mypetduka.com",
+    "audience": "ecommerce",
+    "source": "public website via SearXNG",
+    "discoveredAt": "2027-01-02T03:29:55.392Z",
+    "status": "review_required",
+    "eligible": false,
+    "legalBasis": ""
   }
 ]

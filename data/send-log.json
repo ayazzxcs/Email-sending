@@ -7775,5 +7775,75 @@
     "status": "sent",
     "sentAt": "2027-01-01T22:50:46.340Z",
     "messageId": "<9d4e69c8-6d25-e73f-3d0d-295fe11a82ab@quvirl.com>"
+  },
+  {
+    "prospectId": "85944e64079997298559",
+    "email": "ajjubhaigaming046@gmail.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:31:25.753Z",
+    "messageId": "<e323b357-3954-83ba-cba9-bced77816813@quvirl.com>"
+  },
+  {
+    "prospectId": "01466a4f2a46b9e6605c",
+    "email": "andouasmr@gmail.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:32:11.933Z",
+    "messageId": "<21f21707-6574-5b06-75a4-61e87ec82294@quvirl.com>"
+  },
+  {
+    "prospectId": "6e29fd9b443a234d0969",
+    "email": "newbusiness@avexdesigns.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:32:58.061Z",
+    "messageId": "<82db7d52-09d1-a773-ab9f-f0b2dca92101@quvirl.com>"
+  },
+  {
+    "prospectId": "030dc720420b5a9825e0",
+    "email": "info@avexdesigns.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:33:44.203Z",
+    "messageId": "<8aeb9407-b77d-1797-21e4-fab07f509983@quvirl.com>"
+  },
+  {
+    "prospectId": "8d22775000e25d06ecca",
+    "email": "info@avexdesigns.com).\\n\\n",
+    "status": "error",
+    "sentAt": "2027-01-02T03:34:30.017Z",
+    "error": "Can't send mail - all recipients were rejected: 501 5.1.3 Bad recipient address syntax"
+  },
+  {
+    "prospectId": "a82b7325077286f74122",
+    "email": "aryanonflame@gmail.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:35:16.176Z",
+    "messageId": "<9289593f-0b63-c478-fd85-252b153e2ff5@quvirl.com>"
+  },
+  {
+    "prospectId": "9ddd2bcdbaa42006761c",
+    "email": "neutor22@gmail.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:36:02.308Z",
+    "messageId": "<6f00b5ef-909f-83df-92d5-bc8b2dd3ee52@quvirl.com>"
+  },
+  {
+    "prospectId": "39ec20be90c7a3e780fc",
+    "email": "nothingbutbags2023@gmail.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:36:48.438Z",
+    "messageId": "<dd314e01-c378-90e1-0811-519712166889@quvirl.com>"
+  },
+  {
+    "prospectId": "a7860f569f468da8061c",
+    "email": "info@blackbeltcommerce.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:37:34.568Z",
+    "messageId": "<925e6882-35d1-7376-23a1-b41ce20c76e3@quvirl.com>"
+  },
+  {
+    "prospectId": "f23f6c606f27e3179fba",
+    "email": "contact@blackbeltcommerce.com",
+    "status": "sent",
+    "sentAt": "2027-01-02T03:38:20.728Z",
+    "messageId": "<32ddae4c-ad3e-740d-621c-98eeb847fc87@quvirl.com>"
   }
 ]
