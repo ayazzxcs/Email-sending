@@ -16921,9 +16921,10 @@
     "storeUrl": "https://music.youtube.com/@AjjuBhaiOfficial24",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T16:44:08.533Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "01466a4f2a46b9e6605c",
@@ -16936,9 +16937,10 @@
     "storeUrl": "https://bsky.app/profile/andou.gay",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T16:44:08.832Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "6e29fd9b443a234d0969",
@@ -16951,9 +16953,10 @@
     "storeUrl": "https://www.avexdesigns.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2027-01-01T16:45:32.532Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "030dc720420b5a9825e0",
@@ -16966,9 +16969,10 @@
     "storeUrl": "https://www.avexdesigns.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2027-01-01T16:45:32.532Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "8d22775000e25d06ecca",
@@ -16981,9 +16985,10 @@
     "storeUrl": "https://www.avexdesigns.com/contact",
     "source": "public creator page via SearXNG",
     "discoveredAt": "2027-01-01T16:45:32.532Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "a82b7325077286f74122",
@@ -16996,9 +17001,10 @@
     "storeUrl": "https://www.youtube.com/@vel0citybeast/videos",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T22:44:31.138Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "9ddd2bcdbaa42006761c",
@@ -17011,9 +17017,10 @@
     "storeUrl": "https://www.youtube.com/shorts/Tujsq52Ccuk",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T22:44:31.138Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "39ec20be90c7a3e780fc",
@@ -17026,9 +17033,10 @@
     "storeUrl": "https://m.youtube.com/shorts/f2Ho5H_FZuM",
     "source": "public creator snippet via SearXNG",
     "discoveredAt": "2027-01-01T22:44:31.635Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "a7860f569f468da8061c",
@@ -17038,9 +17046,10 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-01T22:46:09.949Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   },
   {
     "id": "f23f6c606f27e3179fba",
@@ -17050,8 +17059,9 @@
     "audience": "ecommerce",
     "source": "public website via SearXNG",
     "discoveredAt": "2027-01-01T22:46:09.949Z",
-    "status": "review_required",
-    "eligible": false,
-    "legalBasis": ""
+    "status": "new",
+    "eligible": true,
+    "legalBasis": "Batch reviewed and approved by repository owner",
+    "approvedAt": "2027-01-02T02:01:34.107Z"
   }
 ]
